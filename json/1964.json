@@ -1,0 +1,197 @@
+{
+  "competition": "Formula 1",
+  "season": 1964,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-05-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-05-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-06-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Rouen-Les-Essarts",
+      "location": "Orival",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-06-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Gurney",
+        "team": "Brabham-Climax"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Brands Hatch",
+      "location": "West Kingsdown",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-07-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-08-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "John Surtees",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Zeltweg Air Base",
+      "location": "Styria",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-08-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lorenzo Bandini",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-09-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "John Surtees",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-10-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Mexican Grand Prix",
+      "circuit": "Magdalena Mixhuca",
+      "location": "Mexico City",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1964-10-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Gurney",
+        "team": "Brabham-Climax"
+      }
+    }
+  ]
+}

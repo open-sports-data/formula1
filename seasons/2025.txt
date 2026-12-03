@@ -1,0 +1,168 @@
+# 2025 FIA Formula One World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, results and session times compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
+# Coverage: race dates, results and session times where published. FP2/FP3 are missing for many Grands Prix (Wikipedia does not state them); Japan 2022 has no session times at all.
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
+
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
+2025-03-14 01:30 UTC | Free Practice 1
+2025-03-14 05:00 UTC | Free Practice 2
+2025-03-15 01:30 UTC | Free Practice 3
+2025-03-15 05:00 UTC | Qualifying
+2025-03-16 TBD | Race | Winner: Lando Norris | Team: McLaren-Mercedes
+
+Round 2 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: yes
+2025-03-21 03:30 UTC | Free Practice 1
+2025-03-21 07:30 UTC | Sprint Qualifying
+2025-03-22 03:00 UTC | Sprint
+2025-03-22 07:00 UTC | Qualifying
+2025-03-23 07:00 UTC | Race | Winner: Oscar Piastri | Team: McLaren-Mercedes
+
+Round 3 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
+2025-04-04 02:30 UTC | Free Practice 1
+2025-04-04 06:00 UTC | Free Practice 2
+2025-04-05 02:30 UTC | Free Practice 3
+2025-04-05 06:00 UTC | Qualifying
+2025-04-06 05:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+
+Round 4 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
+2025-04-11 11:30 UTC | Free Practice 1
+2025-04-11 15:00 UTC | Free Practice 2
+2025-04-12 12:30 UTC | Free Practice 3
+2025-04-12 16:00 UTC | Qualifying
+2025-04-13 15:00 UTC | Race | Winner: Oscar Piastri | Team: McLaren-Mercedes
+
+Round 5 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: no
+2025-04-18 13:30 UTC | Free Practice 1
+2025-04-18 17:00 UTC | Free Practice 2
+2025-04-19 13:30 UTC | Free Practice 3
+2025-04-19 17:00 UTC | Qualifying
+2025-04-20 17:00 UTC | Race | Winner: Oscar Piastri | Team: McLaren-Mercedes
+
+Round 6 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: yes
+2025-05-02 16:30 UTC | Free Practice 1
+2025-05-02 20:30 UTC | Sprint Qualifying
+2025-05-04 20:00 UTC | Race | Winner: Oscar Piastri | Team: McLaren-Mercedes
+
+Round 7 | Emilia Romagna Grand Prix | Imola Circuit | Imola | Sprint: no
+2025-05-16 11:30 UTC | Free Practice 1
+2025-05-16 15:00 UTC | Free Practice 2
+2025-05-17 10:30 UTC | Free Practice 3
+2025-05-17 14:00 UTC | Qualifying
+2025-05-18 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+
+Round 8 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: no
+2025-05-23 11:30 UTC | Free Practice 1
+2025-05-24 14:00 UTC | Qualifying
+2025-05-25 13:00 UTC | Race | Winner: Lando Norris | Team: McLaren-Mercedes
+
+Round 9 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
+2025-05-30 11:30 UTC | Free Practice 1
+2025-05-30 15:00 UTC | Free Practice 2
+2025-05-31 10:30 UTC | Free Practice 3
+2025-05-31 14:00 UTC | Qualifying
+2025-06-01 13:00 UTC | Race | Winner: Oscar Piastri | Team: McLaren-Mercedes
+
+Round 10 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
+2025-06-13 17:30 UTC | Free Practice 1
+2025-06-13 21:00 UTC | Free Practice 2
+2025-06-14 16:30 UTC | Free Practice 3
+2025-06-14 20:00 UTC | Qualifying
+2025-06-15 18:00 UTC | Race | Winner: George Russell | Team: Mercedes
+
+Round 11 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
+2025-06-27 11:30 UTC | Free Practice 1
+2025-06-27 15:00 UTC | Free Practice 2
+2025-06-28 10:30 UTC | Free Practice 3
+2025-06-29 TBD | Race | Winner: Lando Norris | Team: McLaren-Mercedes
+
+Round 12 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+2025-07-04 11:30 UTC | Free Practice 1
+2025-07-04 15:00 UTC | Free Practice 2
+2025-07-05 14:00 UTC | Qualifying
+2025-07-06 14:00 UTC | Race | Winner: Lando Norris | Team: McLaren-Mercedes
+
+Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes
+2025-07-25 10:30 UTC | Free Practice 1
+2025-07-25 14:30 UTC | Sprint Qualifying
+2025-07-26 10:00 UTC | Sprint
+2025-07-26 14:00 UTC | Qualifying
+2025-07-27 TBD | Race | Winner: Oscar Piastri | Team: McLaren-Mercedes
+
+Round 14 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
+2025-08-01 11:30 UTC | Free Practice 1
+2025-08-02 14:00 UTC | Qualifying
+2025-08-03 13:00 UTC | Race | Winner: Lando Norris | Team: McLaren-Mercedes
+
+Round 15 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
+2025-08-29 10:30 UTC | Free Practice 1
+2025-08-29 14:00 UTC | Free Practice 2
+2025-08-30 09:30 UTC | Free Practice 3
+2025-08-30 13:00 UTC | Qualifying
+2025-08-31 13:00 UTC | Race | Winner: Oscar Piastri | Team: McLaren-Mercedes
+
+Round 16 | Italian Grand Prix | Monza Circuit | Monza | Sprint: no
+2025-09-05 11:30 UTC | Free Practice 1
+2025-09-05 15:00 UTC | Free Practice 2
+2025-09-06 10:30 UTC | Free Practice 3
+2025-09-06 14:00 UTC | Qualifying
+2025-09-07 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+
+Round 17 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no
+2025-09-19 08:30 UTC | Free Practice 1
+2025-09-19 12:00 UTC | Free Practice 2
+2025-09-20 08:30 UTC | Free Practice 3
+2025-09-20 12:00 UTC | Qualifying
+2025-09-21 11:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+
+Round 18 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
+2025-10-03 09:30 UTC | Free Practice 1
+2025-10-03 13:00 UTC | Free Practice 2
+2025-10-04 09:30 UTC | Free Practice 3
+2025-10-04 13:00 UTC | Qualifying
+2025-10-05 12:00 UTC | Race | Winner: George Russell | Team: Mercedes
+
+Round 19 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: yes
+2025-10-17 17:30 UTC | Free Practice 1
+2025-10-17 21:30 UTC | Sprint Qualifying
+2025-10-18 17:00 UTC | Sprint
+2025-10-18 21:00 UTC | Qualifying
+2025-10-19 19:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+
+Round 20 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
+2025-10-24 18:30 UTC | Free Practice 1
+2025-10-24 22:00 UTC | Free Practice 2
+2025-10-25 17:30 UTC | Free Practice 3
+2025-10-25 21:00 UTC | Qualifying
+2025-10-26 20:00 UTC | Race | Winner: Lando Norris | Team: McLaren-Mercedes
+
+Round 21 | São Paulo Grand Prix | Interlagos Circuit | São Paulo | Sprint: yes
+2025-11-07 18:30 UTC | Sprint Qualifying
+2025-11-08 14:00 UTC | Sprint
+2025-11-09 17:00 UTC | Race | Winner: Lando Norris | Team: McLaren-Mercedes
+
+Round 22 | Las Vegas Grand Prix | Las Vegas Strip Circuit | Paradise, Nevada | Sprint: no
+2025-11-21 00:30 UTC | Free Practice 1
+2025-11-21 04:00 UTC | Free Practice 2
+2025-11-22 00:30 UTC | Free Practice 3
+2025-11-22 04:00 UTC | Qualifying
+2025-11-23 04:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+
+Round 23 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes
+2025-11-28 13:30 UTC | Free Practice 1
+2025-11-28 17:30 UTC | Sprint Qualifying
+2025-11-29 14:00 UTC | Sprint
+2025-11-29 18:00 UTC | Qualifying
+2025-11-30 16:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+
+Round 24 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
+2025-12-05 09:30 UTC | Free Practice 1
+2025-12-05 13:00 UTC | Free Practice 2
+2025-12-06 10:30 UTC | Free Practice 3
+2025-12-06 14:00 UTC | Qualifying
+2025-12-07 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP

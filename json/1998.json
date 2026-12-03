@@ -1,0 +1,311 @@
+{
+  "competition": "Formula 1",
+  "season": 1998,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-03-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-03-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-04-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-04-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "David Coulthard",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-05-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-06-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-06-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "A1-Ring",
+      "location": "Spielberg, Styria",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-07-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-08-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-08-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-08-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Damon Hill",
+        "team": "Jordan-Mugen-Honda"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-09-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Luxembourg Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-09-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1998-11-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    }
+  ]
+}

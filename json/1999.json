@@ -1,0 +1,311 @@
+{
+  "competition": "Formula 1",
+  "season": 1999,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-03-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Irvine",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-04-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-05-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte-Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-05-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-06-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-06-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Heinz-Harald Frentzen",
+        "team": "Jordan-Mugen-Honda"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-07-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "David Coulthard",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "A1-Ring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-07-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Irvine",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-08-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Irvine",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-08-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-08-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "David Coulthard",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-09-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Heinz-Harald Frentzen",
+        "team": "Jordan-Mugen-Honda"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-09-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Johnny Herbert",
+        "team": "Stewart-Ford"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Kuala Lumpur",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-10-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Eddie Irvine",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1999-10-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    }
+  ]
+}

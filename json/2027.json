@@ -1,0 +1,967 @@
+{
+  "competition": "Formula 1",
+  "season": 2027,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-03-12",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-03-12",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-03-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-03-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-03-14",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-03-19",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-03-19",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-03-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-03-20",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-03-21",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-04-02",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-04-02",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-04-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-04-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-04-04",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-04-09",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-04-09",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-04-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-04-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-04-11",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-04-16",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-04-16",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-04-17",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-04-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-04-18",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Miami Grand Prix",
+      "circuit": "Miami International Autodrome",
+      "location": "Miami Gardens, Florida",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-04-30",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-04-30",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-05-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-05-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-05-02",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-05-21",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-05-21",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-05-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-05-22",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-05-23",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-06-04",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-06-04",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-06-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-06-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-06-06",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Algarve International Circuit",
+      "location": "Portimão",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-06-18",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-06-18",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-06-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-06-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-06-20",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-07-02",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-07-02",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-07-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-07-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-07-04",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-07-09",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-07-09",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-07-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-07-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-07-11",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-07-23",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-07-23",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-07-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-07-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-07-25",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-07-30",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-07-30",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-07-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-07-31",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-08-01",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Monza Circuit",
+      "location": "Monza",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-09-03",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-09-03",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-09-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-09-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-09-05",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Madring",
+      "location": "Madrid",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-09-10",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-09-10",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-09-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-09-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-09-12",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 16,
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-09-24",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-09-24",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-09-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-09-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-09-26",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 17,
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-10-01",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-10-01",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-10-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-10-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-10-03",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 18,
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-10-08",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-10-08",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-10-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-10-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-10-10",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 19,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin, Texas",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-10-22",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-10-22",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-10-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-10-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-10-24",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 20,
+      "grand_prix": "Mexico City Grand Prix",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-10-29",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-10-29",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-10-30",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-10-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-10-31",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 21,
+      "grand_prix": "São Paulo Grand Prix",
+      "circuit": "Interlagos Circuit",
+      "location": "São Paulo",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-11-05",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-11-05",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-11-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-11-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-11-07",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 22,
+      "grand_prix": "Las Vegas Grand Prix",
+      "circuit": "Las Vegas Strip Circuit",
+      "location": "Paradise, Nevada",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-11-18",
+          "time": null
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2027-11-18",
+          "time": null
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2027-11-19",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-11-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-11-20",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 23,
+      "grand_prix": "Qatar Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-12-03",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-12-03",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-12-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-12-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-12-05",
+          "time": null
+        }
+      ],
+      "result": null
+    },
+    {
+      "round": 24,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2027-12-10",
+          "time": null
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2027-12-10",
+          "time": null
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2027-12-11",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2027-12-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2027-12-12",
+          "time": null
+        }
+      ],
+      "result": null
+    }
+  ]
+}

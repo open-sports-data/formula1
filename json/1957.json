@@ -1,0 +1,159 @@
+{
+  "competition": "Formula 1",
+  "season": 1957,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1957-01-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Maserati"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1957-05-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Maserati"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1957-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sam Hanks",
+        "team": "Salih-Offenhauser"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Rouen-Les-Essarts",
+      "location": "Orival",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1957-07-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Maserati"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Aintree Motor Racing Circuit",
+      "location": "Merseyside",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1957-07-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Brooks Stirling Moss",
+        "team": "Vanwall"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1957-08-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Maserati"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Pescara Grand Prix",
+      "circuit": "Pescara Circuit",
+      "location": "Pescara",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1957-08-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Vanwall"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1957-09-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Vanwall"
+      }
+    }
+  ]
+}

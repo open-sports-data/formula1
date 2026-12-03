@@ -1,0 +1,569 @@
+{
+  "competition": "Formula 1",
+  "season": 2022,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2022-03-18",
+          "time": "12:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-03-19",
+          "time": "15:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-03-20",
+          "time": "15:00"
+        }
+      ],
+      "result": {
+        "winner": "Charles Leclerc",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-03-26",
+          "time": "17:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-03-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-04-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Charles Leclerc",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Emilia Romagna Grand Prix",
+      "circuit": "Imola Circuit",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2022-04-22",
+          "time": "10:30"
+        },
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2022-04-22",
+          "time": "11:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-04-23",
+          "time": "15:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-04-24",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Miami Grand Prix",
+      "circuit": "Miami International Autodrome",
+      "location": "Miami Gardens, Florida",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2022-05-06",
+          "time": "18:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2022-05-06",
+          "time": "21:30"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2022-05-07",
+          "time": "17:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-05-07",
+          "time": "20:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-05-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2022-05-20",
+          "time": "12:00"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2022-05-20",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2022-05-21",
+          "time": "11:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-05-21",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-05-22",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-05-28",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-05-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sergio Pérez",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-06-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2022-06-17",
+          "time": "18:00"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2022-06-17",
+          "time": "21:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-06-18",
+          "time": "20:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-06-19",
+          "time": "18:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2022-07-01",
+          "time": "12:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2022-07-02",
+          "time": "11:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-07-02",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-07-03",
+          "time": "14:00"
+        }
+      ],
+      "result": {
+        "winner": "Carlos Sainz Jr.",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-07-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Charles Leclerc",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-07-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2022-07-29",
+          "time": "12:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2022-07-30",
+          "time": "11:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2022-07-30",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-07-31",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-09-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Monza Circuit",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-09-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-10-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sergio Pérez",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-10-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 19,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin, Texas",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-10-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 20,
+      "grand_prix": "Mexico City Grand Prix",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-10-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    },
+    {
+      "round": 21,
+      "grand_prix": "São Paulo Grand Prix",
+      "circuit": "Interlagos Circuit",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-11-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "George Russell",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 22,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2022-11-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-RBPT"
+      }
+    }
+  ]
+}

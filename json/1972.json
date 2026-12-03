@@ -1,0 +1,235 @@
+{
+  "competition": "Formula 1",
+  "season": 1972,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo de Buenos Aires",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-01-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Tyrrell-Ford"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-03-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Denny Hulme",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "Madrid",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-05-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-05-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jean-Pierre Beltoise",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Nivelles-Baulers",
+      "location": "Nivelles",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-06-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Charade",
+      "location": "Clermont-Ferrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-07-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Tyrrell-Ford"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Brands Hatch",
+      "location": "Kent",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-07-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-07-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacky Ickx",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Österreichring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-08-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-09-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Mosport Park",
+      "location": "Bowmanville",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-09-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Tyrrell-Ford"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1972-10-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Tyrrell-Ford"
+      }
+    }
+  ]
+}

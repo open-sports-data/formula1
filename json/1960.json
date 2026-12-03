@@ -1,0 +1,197 @@
+{
+  "competition": "Formula 1",
+  "season": 1960,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-02-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Bruce McLaren",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-05-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Rathmann",
+        "team": "Watson-Offenhauser"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-06-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jack Brabham",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-06-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jack Brabham",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Reims-Gueux",
+      "location": "Gueux",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-07-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jack Brabham",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-07-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jack Brabham",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Circuito da Boavista",
+      "location": "Porto",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-08-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jack Brabham",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-09-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Phil Hill",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Riverside International Raceway",
+      "location": "California",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1960-11-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Lotus-Climax"
+      }
+    }
+  ]
+}

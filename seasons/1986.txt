@@ -1,0 +1,58 @@
+# 1986 FIA Formula One World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
+# Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
+
+Round 1 | Brazilian Grand Prix | Autódromo de Jacarepaguá | Rio de Janeiro | Sprint: no
+1986-03-23 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+
+Round 2 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: no
+1986-04-13 TBD | Race | Winner: Ayrton Senna | Team: Lotus-Renault
+
+Round 3 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no
+1986-04-27 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+
+Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
+1986-05-11 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+
+Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
+1986-05-25 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no
+1986-06-15 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 7 | Detroit Grand Prix | Detroit Street Circuit | Downtown Detroit, Michigan | Sprint: no
+1986-06-22 TBD | Race | Winner: Ayrton Senna | Team: Lotus-Renault
+
+Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
+1986-07-06 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 9 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no
+1986-07-13 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
+1986-07-27 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
+1986-08-10 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+
+Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
+1986-08-17 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
+1986-09-07 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+
+Round 14 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no
+1986-09-21 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 15 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
+1986-10-12 TBD | Race | Winner: Gerhard Berger | Team: Benetton-BMW
+
+Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no
+1986-10-26 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG

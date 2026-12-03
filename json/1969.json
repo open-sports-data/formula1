@@ -1,0 +1,216 @@
+{
+  "competition": "Formula 1",
+  "season": 1969,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-03-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Matra-Ford"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Montjuïc Circuit",
+      "location": "Barcelona",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-05-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Matra-Ford"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-05-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-06-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Matra-Ford"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Charade",
+      "location": "Clermont-Ferrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-07-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Matra-Ford"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-07-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Matra-Ford"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-08-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacky Ickx",
+        "team": "Brabham-Ford"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-09-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "Matra-Ford"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Mosport Park",
+      "location": "Bowmanville",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-09-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacky Ickx",
+        "team": "Brabham-Ford"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-10-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jochen Rindt",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Mexican Grand Prix",
+      "circuit": "Autódromo Magdalena Mixhuca",
+      "location": "Mexico City",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1969-10-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Denny Hulme",
+        "team": "McLaren-Ford"
+      }
+    }
+  ]
+}

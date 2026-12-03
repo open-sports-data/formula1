@@ -1,0 +1,330 @@
+{
+  "competition": "Formula 1",
+  "season": 2009,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-03-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "Brawn-Mercedes"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Selangor",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-04-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "Brawn-Mercedes"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-04-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull-Renault"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-04-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "Brawn-Mercedes"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-05-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "Brawn-Mercedes"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-05-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "Brawn-Mercedes"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-06-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "Brawn-Mercedes"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-06-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull-Renault"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-07-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mark Webber",
+        "team": "Red Bull-Renault"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-07-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Valencia Street Circuit",
+      "location": "Valencia",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-08-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Rubens Barrichello",
+        "team": "Brawn-Mercedes"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-08-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kimi Räikkönen",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-09-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Rubens Barrichello",
+        "team": "Brawn-Mercedes"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-09-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-10-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull-Renault"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-10-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mark Webber",
+        "team": "Red Bull-Renault"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2009-11-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull-Renault"
+      }
+    }
+  ]
+}

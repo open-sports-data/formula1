@@ -1,0 +1,349 @@
+{
+  "competition": "Formula 1",
+  "season": 2004,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-03-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Sepang",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-03-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-04-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-04-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-05-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-05-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jarno Trulli",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-06-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-06-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny Cours",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-07-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-08-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kimi Räikkönen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-09-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Rubens Barrichello",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-09-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Rubens Barrichello",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-10-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2004-10-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Pablo Montoya",
+        "team": "Williams-BMW"
+      }
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "competition": "Formula 1",
+  "season": 1995,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-03-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-04-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Damon Hill",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-04-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Damon Hill",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-05-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-05-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-06-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jean Alesi",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Johnny Herbert",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-07-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-08-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Damon Hill",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-08-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-09-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Johnny Herbert",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Autódromo do Estoril",
+      "location": "Estoril",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-09-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "David Coulthard",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-10-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Pacific Grand Prix",
+      "circuit": "TI Circuit",
+      "location": "Aida",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-10-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-10-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Adelaide Street Circuit",
+      "location": "Adelaide",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1995-11-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Damon Hill",
+        "team": "Williams-Renault"
+      }
+    }
+  ]
+}

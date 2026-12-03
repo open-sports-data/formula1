@@ -1,0 +1,292 @@
+{
+  "competition": "Formula 1",
+  "season": 1979,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autodromo de Buenos Aires",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-01-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Laffite",
+        "team": "Ligier-Ford"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autodromo de Interlagos",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-02-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Laffite",
+        "team": "Ligier-Ford"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-03-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gilles Villeneuve",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "United States Grand Prix West",
+      "circuit": "Long Beach Street Circuit",
+      "location": "Long Beach",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-04-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gilles Villeneuve",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "Madrid",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-04-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Patrick Depailler",
+        "team": "Ligier-Ford"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit Zolder",
+      "location": "Heusden-Zolder",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-05-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-05-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Dijon-Prenois",
+      "location": "Prenois",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-07-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jean-Pierre Jabouille",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-07-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Clay Regazzoni",
+        "team": "Williams-Ford"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-07-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alan Jones",
+        "team": "Williams-Ford"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Österreichring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-08-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alan Jones",
+        "team": "Williams-Ford"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-08-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alan Jones",
+        "team": "Williams-Ford"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-09-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Île Notre-Dame Circuit",
+      "location": "Montréal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-09-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alan Jones",
+        "team": "Williams-Ford"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen Grand Prix Course",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1979-10-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gilles Villeneuve",
+        "team": "Ferrari"
+      }
+    }
+  ]
+}

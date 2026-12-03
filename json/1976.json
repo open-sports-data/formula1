@@ -1,0 +1,311 @@
+{
+  "competition": "Formula 1",
+  "season": 1976,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autodromo de Interlagos",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-01-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-03-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "United States Grand Prix West",
+      "circuit": "Long Beach Street Circuit",
+      "location": "Los Angeles, California",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-03-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Clay Regazzoni",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "Madrid",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-05-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit Zolder",
+      "location": "Heusden-Zolder",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-05-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Scandinavian Raceway",
+      "location": "Anderstorp",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-06-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Tyrrell-Ford"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-07-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Brands Hatch",
+      "location": "Kent",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-07-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-08-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Österreichring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-08-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "John Watson",
+        "team": "Penske-Ford"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-08-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-09-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ronnie Peterson",
+        "team": "March-Ford"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Mosport Park",
+      "location": "Bowmanville, Ontario",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-10-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen Grand Prix Course",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-10-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Fuji Speedway",
+      "location": "Oyama, Shizuoka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1976-10-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Lotus-Ford"
+      }
+    }
+  ]
+}

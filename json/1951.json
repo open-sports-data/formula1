@@ -1,0 +1,159 @@
+{
+  "competition": "Formula 1",
+  "season": 1951,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Swiss Grand Prix",
+      "circuit": "Circuit Bremgarten",
+      "location": "Bern",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-05-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Alfa Romeo"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lee Wallard",
+        "team": "Kurtis Kraft-Offenhauser"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-06-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Giuseppe Farina",
+        "team": "Alfa Romeo"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Reims-Gueux",
+      "location": "Gueux",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-07-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio Luigi Fagioli",
+        "team": "Alfa Ro"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-07-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "José Froilán González",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-07-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alberto Ascari",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-09-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alberto Ascari",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Pedralbes Circuit",
+      "location": "Barcelona",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-10-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Alfa Romeo"
+      }
+    }
+  ]
+}

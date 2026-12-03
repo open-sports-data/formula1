@@ -1,0 +1,311 @@
+{
+  "competition": "Formula 1",
+  "season": 1984,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autodromo Jacarepaguá",
+      "location": "Rio de Janeiro",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-03-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-04-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit Zolder",
+      "location": "Heusden-Zolder",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-04-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michele Alboreto",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Dino Ferrari",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-05-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Dijon-Prenois",
+      "location": "Dijon",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-05-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-06-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-06-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet",
+        "team": "Brabham-BMW"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Detroit Grand Prix",
+      "circuit": "Detroit Street Circuit",
+      "location": "Michigan",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-06-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet",
+        "team": "Brabham-BMW"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Dallas Grand Prix",
+      "circuit": "Fair Park Street Circuit",
+      "location": "Dallas",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-07-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Keke Rosberg",
+        "team": "Williams-Honda"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Brands Hatch",
+      "location": "West Kingsdown",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-07-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-08-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Österreichring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-08-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-08-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-09-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-10-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "McLaren-TAG"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Autodromo do Estoril",
+      "location": "Estoril",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-10-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "McLaren-TAG"
+      }
+    }
+  ]
+}

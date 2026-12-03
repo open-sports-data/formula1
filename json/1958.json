@@ -1,0 +1,216 @@
+{
+  "competition": "Formula 1",
+  "season": 1958,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-01-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-05-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Maurice Trintignant",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Vanwall"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jimmy Bryan",
+        "team": "Salih-Offenhauser"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-06-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Brooks",
+        "team": "Vanwall"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Reims-Gueux",
+      "location": "Gueux",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-07-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mike Hawthorn",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-07-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Peter Collins",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-08-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Brooks",
+        "team": "Vanwall"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Portuguese Grand Prix",
+      "circuit": "Circuito da Boavista",
+      "location": "Porto",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-08-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Vanwall"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-09-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Tony Brooks",
+        "team": "Vanwall"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Moroccan Grand Prix",
+      "circuit": "Ain-Diab Circuit",
+      "location": "Casablanca",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1958-10-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Vanwall"
+      }
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "competition": "Formula 1",
+  "season": 1983,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autodromo Jacarepaguá",
+      "location": "Rio de Janeiro",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-03-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet",
+        "team": "Brabham-BMW"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "United States Grand Prix West",
+      "circuit": "Long Beach Street Circuit",
+      "location": "California",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-03-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "John Watson",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-04-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Dino Ferrari",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-05-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Patrick Tambay",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-05-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Keke Rosberg",
+        "team": "Williams-Ford"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-05-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Detroit Grand Prix",
+      "circuit": "Detroit Street Circuit",
+      "location": "Michigan",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-06-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michele Alboreto",
+        "team": "Tyrrell-Ford"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-06-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "René Arnoux",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-07-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-08-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "René Arnoux",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Österreichring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-08-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alain Prost",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "René Arnoux",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-09-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet",
+        "team": "Brabham-BMW"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Brands Hatch",
+      "location": "West Kingsdown",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-09-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nelson Piquet",
+        "team": "Brabham-BMW"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1983-10-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Riccardo Patrese",
+        "team": "Brabham-BMW"
+      }
+    }
+  ]
+}

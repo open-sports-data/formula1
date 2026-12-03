@@ -1,0 +1,159 @@
+{
+  "competition": "Formula 1",
+  "season": 1961,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1961-05-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1961-05-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Wolfgang von Trips",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1961-06-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Phil Hill",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Reims-Gueux",
+      "location": "Gueux",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1961-07-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Giancarlo Baghetti",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Aintree Motor Racing Circuit",
+      "location": "Merseyside",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1961-07-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Wolfgang von Trips",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1961-08-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1961-09-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Phil Hill",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1961-10-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Innes Ireland",
+        "team": "Lotus-Climax"
+      }
+    }
+  ]
+}

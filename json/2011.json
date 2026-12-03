@@ -1,0 +1,368 @@
+{
+  "competition": "Formula 1",
+  "season": 2011,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-03-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Kuala Lumpur",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-04-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-04-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-05-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-05-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-05-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-06-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Valencia Street Circuit",
+      "location": "Valencia",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-06-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-07-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-07-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-07-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-09-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-09-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-10-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Korean Grand Prix",
+      "circuit": "Korea International Circuit",
+      "location": "Yeongam",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-10-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Indian Grand Prix",
+      "circuit": "Buddh International Circuit",
+      "location": "Greater Noida",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-10-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Red Bull Racing-Renault"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-11-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 19,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2011-11-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mark Webber",
+        "team": "Red Bull Racing-Renault"
+      }
+    }
+  ]
+}

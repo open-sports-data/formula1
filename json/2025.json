@@ -1,0 +1,979 @@
+{
+  "competition": "Formula 1",
+  "season": 2025,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-03-14",
+          "time": "01:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-03-14",
+          "time": "05:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-03-15",
+          "time": "01:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-03-15",
+          "time": "05:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-03-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lando Norris",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-03-21",
+          "time": "03:30"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2025-03-21",
+          "time": "07:30"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-03-22",
+          "time": "03:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-03-22",
+          "time": "07:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-03-23",
+          "time": "07:00"
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-04-04",
+          "time": "02:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-04-04",
+          "time": "06:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-04-05",
+          "time": "02:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-04-05",
+          "time": "06:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-04-06",
+          "time": "05:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Honda RBP"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-04-11",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-04-11",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-04-12",
+          "time": "12:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-04-12",
+          "time": "16:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-04-13",
+          "time": "15:00"
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Saudi Arabian Grand Prix",
+      "circuit": "Jeddah Corniche Circuit",
+      "location": "Jeddah",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-04-18",
+          "time": "13:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-04-18",
+          "time": "17:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-04-19",
+          "time": "13:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-04-19",
+          "time": "17:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-04-20",
+          "time": "17:00"
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Miami Grand Prix",
+      "circuit": "Miami International Autodrome",
+      "location": "Miami Gardens, Florida",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-05-02",
+          "time": "16:30"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2025-05-02",
+          "time": "20:30"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-05-04",
+          "time": "20:00"
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Emilia Romagna Grand Prix",
+      "circuit": "Imola Circuit",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-05-16",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-05-16",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-05-17",
+          "time": "10:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-17",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-05-18",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Honda RBP"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monaco",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-05-23",
+          "time": "11:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-24",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-05-25",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Lando Norris",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-05-30",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-05-30",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-05-31",
+          "time": "10:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-31",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-06-01",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-06-13",
+          "time": "17:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-06-13",
+          "time": "21:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-06-14",
+          "time": "16:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-06-14",
+          "time": "20:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-06-15",
+          "time": "18:00"
+        }
+      ],
+      "result": {
+        "winner": "George Russell",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-06-27",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-06-27",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-06-28",
+          "time": "10:30"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-06-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lando Norris",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-07-04",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-07-04",
+          "time": "15:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-07-05",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-07-06",
+          "time": "14:00"
+        }
+      ],
+      "result": {
+        "winner": "Lando Norris",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-07-25",
+          "time": "10:30"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2025-07-25",
+          "time": "14:30"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-07-26",
+          "time": "10:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-07-26",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-07-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-08-01",
+          "time": "11:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-08-02",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-08-03",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Lando Norris",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-08-29",
+          "time": "10:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-08-29",
+          "time": "14:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-08-30",
+          "time": "09:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-08-30",
+          "time": "13:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-08-31",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Oscar Piastri",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Monza Circuit",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-09-05",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-09-05",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-09-06",
+          "time": "10:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-09-06",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-09-07",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Honda RBP"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Azerbaijan Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-09-19",
+          "time": "08:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-09-19",
+          "time": "12:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-09-20",
+          "time": "08:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-09-20",
+          "time": "12:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-09-21",
+          "time": "11:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Honda RBP"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-10-03",
+          "time": "09:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-10-03",
+          "time": "13:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-10-04",
+          "time": "09:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-10-04",
+          "time": "13:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-10-05",
+          "time": "12:00"
+        }
+      ],
+      "result": {
+        "winner": "George Russell",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 19,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin, Texas",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-10-17",
+          "time": "17:30"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2025-10-17",
+          "time": "21:30"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-10-18",
+          "time": "17:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-10-18",
+          "time": "21:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-10-19",
+          "time": "19:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Honda RBP"
+      }
+    },
+    {
+      "round": 20,
+      "grand_prix": "Mexico City Grand Prix",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-10-24",
+          "time": "18:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-10-24",
+          "time": "22:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-10-25",
+          "time": "17:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-10-25",
+          "time": "21:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-10-26",
+          "time": "20:00"
+        }
+      ],
+      "result": {
+        "winner": "Lando Norris",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 21,
+      "grand_prix": "São Paulo Grand Prix",
+      "circuit": "Interlagos Circuit",
+      "location": "São Paulo",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2025-11-07",
+          "time": "18:30"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-11-08",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-11-09",
+          "time": "17:00"
+        }
+      ],
+      "result": {
+        "winner": "Lando Norris",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 22,
+      "grand_prix": "Las Vegas Grand Prix",
+      "circuit": "Las Vegas Strip Circuit",
+      "location": "Paradise, Nevada",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-11-21",
+          "time": "00:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-11-21",
+          "time": "04:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-11-22",
+          "time": "00:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-11-22",
+          "time": "04:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-11-23",
+          "time": "04:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Honda RBP"
+      }
+    },
+    {
+      "round": 23,
+      "grand_prix": "Qatar Grand Prix",
+      "circuit": "Lusail International Circuit",
+      "location": "Lusail",
+      "sprint": true,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-11-28",
+          "time": "13:30"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2025-11-28",
+          "time": "17:30"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-11-29",
+          "time": "14:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-11-29",
+          "time": "18:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-11-30",
+          "time": "16:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Honda RBP"
+      }
+    },
+    {
+      "round": 24,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-12-05",
+          "time": "09:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-12-05",
+          "time": "13:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-12-06",
+          "time": "10:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-12-06",
+          "time": "14:00"
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2025-12-07",
+          "time": "13:00"
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Honda RBP"
+      }
+    }
+  ]
+}

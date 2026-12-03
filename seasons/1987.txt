@@ -1,0 +1,58 @@
+# 1987 FIA Formula One World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
+# Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
+
+Round 1 | Brazilian Grand Prix | Autodromo Jacarepaguá | Rio de Janeiro | Sprint: no
+1987-04-12 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+
+Round 2 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no
+1987-05-03 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
+1987-05-17 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+
+Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
+1987-05-31 TBD | Race | Winner: Ayrton Senna | Team: Lotus-Honda
+
+Round 5 | Detroit Grand Prix | Detroit Street Circuit | Detroit, Michigan | Sprint: no
+1987-06-21 TBD | Race | Winner: Ayrton Senna | Team: Lotus-Honda
+
+Round 6 | French Grand Prix | Paul Ricard Circuit | Le Castellet | Sprint: no
+1987-07-05 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 7 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+1987-07-12 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 8 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
+1987-07-26 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+
+Round 9 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
+1987-08-09 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+
+Round 10 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
+1987-08-16 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 11 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
+1987-09-06 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+
+Round 12 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no
+1987-09-20 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+
+Round 13 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: no
+1987-09-27 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 14 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
+1987-10-18 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+
+Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
+1987-11-01 TBD | Race | Winner: Gerhard Berger | Team: Ferrari
+
+Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no
+1987-11-15 TBD | Race | Winner: Gerhard Berger | Team: Ferrari

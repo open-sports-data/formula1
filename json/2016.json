@@ -1,0 +1,406 @@
+{
+  "competition": "Formula 1",
+  "season": 2016,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-03-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-04-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-04-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Russian Grand Prix",
+      "circuit": "Sochi Autodrom",
+      "location": "Sochi",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-05-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Barcelona-Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-05-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-TAG Heuer"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "&nbsp;Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-05-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-06-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Baku City Circuit",
+      "location": "Baku",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-06-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Red Bull Ring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-07-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-07-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-07-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-07-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-09-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-09-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Kuala Lumpur",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-10-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Daniel Ricciardo",
+        "team": "Red Bull Racing-TAG Heu"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-10-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Nico Rosberg",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Circuit of the Americas",
+      "location": "Austin, Texas",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-10-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 19,
+      "grand_prix": "Mexican Grand Prix",
+      "circuit": "Autódromo Hermanos Rodríguez",
+      "location": "Mexico City",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-10-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 20,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-11-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 21,
+      "grand_prix": "Abu Dhabi Grand Prix",
+      "circuit": "Yas Marina Circuit",
+      "location": "Abu Dhabi",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2016-11-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "Mercedes"
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "competition": "Formula 1",
+  "season": 1967,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-01-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Pedro Rodríguez",
+        "team": "Cooper-Maserati"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-05-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Denny Hulme",
+        "team": "Brabham-Repco"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-06-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-06-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Gurney",
+        "team": "Eagle-Weslake"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Bugatti Circuit",
+      "location": "Le Mans",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-07-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jack Brabham",
+        "team": "Brabham-Repco"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-07-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-08-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Denny Hulme",
+        "team": "Brabham-Repco"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Mosport Park",
+      "location": "Bowmanville",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-08-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jack Brabham",
+        "team": "Brabham-Repco"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-09-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "John Surtees",
+        "team": "Honda"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-10-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Mexican Grand Prix",
+      "circuit": "Magdalena Mixhuca",
+      "location": "Mexico City",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1967-10-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Ford"
+      }
+    }
+  ]
+}

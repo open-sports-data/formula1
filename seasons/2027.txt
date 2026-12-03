@@ -1,0 +1,178 @@
+# 2027 FIA Formula One World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates and sprint weekends from the official FIA/F1 2027 calendar (announced 16 September 2026), cross-checked against the Wikipedia season article (CC BY-SA 4.0).
+# Coverage: race dates and sprint weekends from the official calendar. Start times are not published yet: every session is TBD.
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
+
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes
+2027-03-12 TBD | Free Practice 1
+2027-03-12 TBD | Sprint Qualifying
+2027-03-13 TBD | Sprint
+2027-03-13 TBD | Qualifying
+2027-03-14 TBD | Race
+
+Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: no
+2027-03-19 TBD | Free Practice 1
+2027-03-19 TBD | Free Practice 2
+2027-03-20 TBD | Free Practice 3
+2027-03-20 TBD | Qualifying
+2027-03-21 TBD | Race
+
+Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: yes
+2027-04-02 TBD | Free Practice 1
+2027-04-02 TBD | Sprint Qualifying
+2027-04-03 TBD | Sprint
+2027-04-03 TBD | Qualifying
+2027-04-04 TBD | Race
+
+Round 4 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: yes
+2027-04-09 TBD | Free Practice 1
+2027-04-09 TBD | Sprint Qualifying
+2027-04-10 TBD | Sprint
+2027-04-10 TBD | Qualifying
+2027-04-11 TBD | Race
+
+Round 5 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
+2027-04-16 TBD | Free Practice 1
+2027-04-16 TBD | Free Practice 2
+2027-04-17 TBD | Free Practice 3
+2027-04-17 TBD | Qualifying
+2027-04-18 TBD | Race
+
+Round 6 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: no
+2027-04-30 TBD | Free Practice 1
+2027-04-30 TBD | Free Practice 2
+2027-05-01 TBD | Free Practice 3
+2027-05-01 TBD | Qualifying
+2027-05-02 TBD | Race
+
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: yes
+2027-05-21 TBD | Free Practice 1
+2027-05-21 TBD | Sprint Qualifying
+2027-05-22 TBD | Sprint
+2027-05-22 TBD | Qualifying
+2027-05-23 TBD | Race
+
+Round 8 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: yes
+2027-06-04 TBD | Free Practice 1
+2027-06-04 TBD | Sprint Qualifying
+2027-06-05 TBD | Sprint
+2027-06-05 TBD | Qualifying
+2027-06-06 TBD | Race
+
+Round 9 | Portuguese Grand Prix | Algarve International Circuit | Portimão | Sprint: no
+2027-06-18 TBD | Free Practice 1
+2027-06-18 TBD | Free Practice 2
+2027-06-19 TBD | Free Practice 3
+2027-06-19 TBD | Qualifying
+2027-06-20 TBD | Race
+
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes
+2027-07-02 TBD | Free Practice 1
+2027-07-02 TBD | Sprint Qualifying
+2027-07-03 TBD | Sprint
+2027-07-03 TBD | Qualifying
+2027-07-04 TBD | Race
+
+Round 11 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
+2027-07-09 TBD | Free Practice 1
+2027-07-09 TBD | Free Practice 2
+2027-07-10 TBD | Free Practice 3
+2027-07-10 TBD | Qualifying
+2027-07-11 TBD | Race
+
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
+2027-07-23 TBD | Free Practice 1
+2027-07-23 TBD | Free Practice 2
+2027-07-24 TBD | Free Practice 3
+2027-07-24 TBD | Qualifying
+2027-07-25 TBD | Race
+
+Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
+2027-07-30 TBD | Free Practice 1
+2027-07-30 TBD | Free Practice 2
+2027-07-31 TBD | Free Practice 3
+2027-07-31 TBD | Qualifying
+2027-08-01 TBD | Race
+
+Round 14 | Italian Grand Prix | Monza Circuit | Monza | Sprint: yes
+2027-09-03 TBD | Free Practice 1
+2027-09-03 TBD | Sprint Qualifying
+2027-09-04 TBD | Sprint
+2027-09-04 TBD | Qualifying
+2027-09-05 TBD | Race
+
+Round 15 | Spanish Grand Prix | Madring | Madrid | Sprint: no
+2027-09-10 TBD | Free Practice 1
+2027-09-10 TBD | Free Practice 2
+2027-09-11 TBD | Free Practice 3
+2027-09-11 TBD | Qualifying
+2027-09-12 TBD | Race
+
+Round 16 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no
+2027-09-24 TBD | Free Practice 1
+2027-09-24 TBD | Free Practice 2
+2027-09-25 TBD | Free Practice 3
+2027-09-25 TBD | Qualifying
+2027-09-26 TBD | Race
+
+Round 17 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no
+2027-10-01 TBD | Free Practice 1
+2027-10-01 TBD | Free Practice 2
+2027-10-02 TBD | Free Practice 3
+2027-10-02 TBD | Qualifying
+2027-10-03 TBD | Race
+
+Round 18 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
+2027-10-08 TBD | Free Practice 1
+2027-10-08 TBD | Free Practice 2
+2027-10-09 TBD | Free Practice 3
+2027-10-09 TBD | Qualifying
+2027-10-10 TBD | Race
+
+Round 19 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
+2027-10-22 TBD | Free Practice 1
+2027-10-22 TBD | Free Practice 2
+2027-10-23 TBD | Free Practice 3
+2027-10-23 TBD | Qualifying
+2027-10-24 TBD | Race
+
+Round 20 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
+2027-10-29 TBD | Free Practice 1
+2027-10-29 TBD | Free Practice 2
+2027-10-30 TBD | Free Practice 3
+2027-10-30 TBD | Qualifying
+2027-10-31 TBD | Race
+
+Round 21 | São Paulo Grand Prix | Interlagos Circuit | São Paulo | Sprint: yes
+2027-11-05 TBD | Free Practice 1
+2027-11-05 TBD | Sprint Qualifying
+2027-11-06 TBD | Sprint
+2027-11-06 TBD | Qualifying
+2027-11-07 TBD | Race
+
+Round 22 | Las Vegas Grand Prix | Las Vegas Strip Circuit | Paradise, Nevada | Sprint: no
+2027-11-18 TBD | Free Practice 1
+2027-11-18 TBD | Free Practice 2
+2027-11-19 TBD | Free Practice 3
+2027-11-19 TBD | Qualifying
+2027-11-20 TBD | Race
+
+Round 23 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes
+2027-12-03 TBD | Free Practice 1
+2027-12-03 TBD | Sprint Qualifying
+2027-12-04 TBD | Sprint
+2027-12-04 TBD | Qualifying
+2027-12-05 TBD | Race
+
+Round 24 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: yes
+2027-12-10 TBD | Free Practice 1
+2027-12-10 TBD | Sprint Qualifying
+2027-12-11 TBD | Sprint
+2027-12-11 TBD | Qualifying
+2027-12-12 TBD | Race

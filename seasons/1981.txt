@@ -1,0 +1,55 @@
+# 1981 FIA Formula One World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
+# Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
+
+Round 1 | United States Grand Prix West | Long Beach Street Circuit | California | Sprint: no
+1981-03-15 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+
+Round 2 | Brazilian Grand Prix | Autódromo de Jacarepaguá | Rio de Janeiro | Sprint: no
+1981-03-29 TBD | Race | Winner: Carlos Reutemann | Team: Williams-Ford
+
+Round 3 | Argentine Grand Prix | Autodromo de Buenos Aires | Buenos Aires | Sprint: no
+1981-04-12 TBD | Race | Winner: Nelson Piquet | Team: Brabham-Ford
+
+Round 4 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no
+1981-05-03 TBD | Race | Winner: Nelson Piquet | Team: Brabham-Ford
+
+Round 5 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
+1981-05-17 TBD | Race | Winner: Carlos Reutemann | Team: Williams-Ford
+
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
+1981-05-31 TBD | Race | Winner: Gilles Villeneuve | Team: Ferrari
+
+Round 7 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no
+1981-06-21 TBD | Race | Winner: Gilles Villeneuve | Team: Ferrari
+
+Round 8 | French Grand Prix | Dijon-Prenois | Prenois | Sprint: no
+1981-07-05 TBD | Race | Winner: Alain Prost | Team: Renault
+
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+1981-07-18 TBD | Race | Winner: John Watson | Team: McLaren-Ford
+
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
+1981-08-02 TBD | Race | Winner: Nelson Piquet | Team: Brabham-Ford
+
+Round 11 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
+1981-08-16 TBD | Race | Winner: Jacques Laffite | Team: Talbot Ligier-Matra
+
+Round 12 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
+1981-08-30 TBD | Race | Winner: Alain Prost | Team: Renault
+
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
+1981-09-13 TBD | Race | Winner: Alain Prost | Team: Renault
+
+Round 14 | Canadian Grand Prix | Île Notre-Dame Circuit | Montréal | Sprint: no
+1981-09-27 TBD | Race | Winner: Jacques Laffite | Team: Talbot Ligier-Matra
+
+Round 15 | Caesars Palace Grand Prix | Caesars Palace Grand Prix Circuit | Las Vegas | Sprint: no
+1981-10-17 TBD | Race | Winner: Alan Jones | Team: Williams-Ford

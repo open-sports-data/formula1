@@ -1,0 +1,330 @@
+{
+  "competition": "Formula 1",
+  "season": 1977,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autodromo de Buenos Aires",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-01-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Wolf-Ford"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autodromo de Interlagos",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-01-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Carlos Reutemann",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-03-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "United States Grand Prix West",
+      "circuit": "Long Beach Street Circuit",
+      "location": "California",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-04-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "Madrid",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-05-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-05-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Wolf-Ford"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit Zolder",
+      "location": "Heusden-Zolder",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-06-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gunnar Nilsson",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Scandinavian Raceway",
+      "location": "Anderstorp",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-06-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Laffite",
+        "team": "Ligier-Matra"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Dijon-Prenois",
+      "location": "Prenois",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-07-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-07-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-07-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Österreichring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-08-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Alan Jones",
+        "team": "Shadow-Ford"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-08-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-09-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mario Andretti",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen Grand Prix Course",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-10-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Mosport Park",
+      "location": "Bowmanville, Ontario",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-10-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Wolf-Ford"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Fuji Speedway",
+      "location": "Oyama, Shizuoka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1977-10-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "McLaren-Ford"
+      }
+    }
+  ]
+}

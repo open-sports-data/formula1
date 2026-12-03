@@ -1,0 +1,58 @@
+# 1990 FIA Formula One World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
+# Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
+
+Round 1 | United States Grand Prix | Phoenix Street Circuit | Phoenix, Arizona | Sprint: no
+1990-03-11 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+
+Round 2 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
+1990-03-25 TBD | Race | Winner: Alain Prost | Team: Ferrari
+
+Round 3 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
+1990-05-13 TBD | Race | Winner: Riccardo Patrese | Team: Williams-Renault
+
+Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
+1990-05-27 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+
+Round 5 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
+1990-06-10 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+
+Round 6 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
+1990-06-24 TBD | Race | Winner: Alain Prost | Team: Ferrari
+
+Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
+1990-07-08 TBD | Race | Winner: Alain Prost | Team: Ferrari
+
+Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+1990-07-15 TBD | Race | Winner: Alain Prost | Team: Ferrari
+
+Round 9 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
+1990-07-29 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+
+Round 10 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
+1990-08-12 TBD | Race | Winner: Thierry Boutsen | Team: Williams-Renault
+
+Round 11 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
+1990-08-26 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+
+Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
+1990-09-09 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+
+Round 13 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no
+1990-09-23 TBD | Race | Winner: Nigel Mansell | Team: Ferrari
+
+Round 14 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: no
+1990-09-30 TBD | Race | Winner: Alain Prost | Team: Ferrari
+
+Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
+1990-10-21 TBD | Race | Winner: Nelson Piquet | Team: Benetton-Ford
+
+Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no
+1990-11-04 TBD | Race | Winner: Nelson Piquet | Team: Benetton-Ford

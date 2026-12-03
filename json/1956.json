@@ -1,0 +1,159 @@
+{
+  "competition": "Formula 1",
+  "season": 1956,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-01-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Luigi Musso Juan Manuel Fangio",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-05-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Maserati"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Pat Flaherty",
+        "team": "Watson-Offenhauser"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-06-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Peter Collins",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Reims-Gueux",
+      "location": "Gueux",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-07-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Peter Collins",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-07-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-08-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1956-09-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Stirling Moss",
+        "team": "Maserati"
+      }
+    }
+  ]
+}

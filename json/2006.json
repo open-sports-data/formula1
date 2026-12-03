@@ -1,0 +1,349 @@
+{
+  "competition": "Formula 1",
+  "season": 2006,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-03-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Kuala Lumpur",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-03-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Giancarlo Fisichella",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-04-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-04-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-05-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-05-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte-Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-05-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-06-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-06-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-07-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-07-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-07-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-08-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jenson Button",
+        "team": "Honda"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-08-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Massa",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-09-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-10-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-10-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2006-10-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Massa",
+        "team": "Ferrari"
+      }
+    }
+  ]
+}

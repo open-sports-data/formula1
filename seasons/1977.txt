@@ -1,0 +1,61 @@
+# 1977 FIA Formula One World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
+# Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
+
+Round 1 | Argentine Grand Prix | Autodromo de Buenos Aires | Buenos Aires | Sprint: no
+1977-01-09 TBD | Race | Winner: Jody Scheckter | Team: Wolf-Ford
+
+Round 2 | Brazilian Grand Prix | Autodromo de Interlagos | São Paulo | Sprint: no
+1977-01-23 TBD | Race | Winner: Carlos Reutemann | Team: Ferrari
+
+Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
+1977-03-05 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+
+Round 4 | United States Grand Prix West | Long Beach Street Circuit | California | Sprint: no
+1977-04-03 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+
+Round 5 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no
+1977-05-08 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
+1977-05-22 TBD | Race | Winner: Jody Scheckter | Team: Wolf-Ford
+
+Round 7 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
+1977-06-05 TBD | Race | Winner: Gunnar Nilsson | Team: Lotus-Ford
+
+Round 8 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no
+1977-06-19 TBD | Race | Winner: Jacques Laffite | Team: Ligier-Matra
+
+Round 9 | French Grand Prix | Dijon-Prenois | Prenois | Sprint: no
+1977-07-03 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+1977-07-16 TBD | Race | Winner: James Hunt | Team: McLaren-Ford
+
+Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
+1977-07-31 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+
+Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
+1977-08-14 TBD | Race | Winner: Alan Jones | Team: Shadow-Ford
+
+Round 13 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
+1977-08-28 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
+1977-09-11 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+
+Round 15 | United States Grand Prix | Watkins Glen Grand Prix Course | New York | Sprint: no
+1977-10-02 TBD | Race | Winner: James Hunt | Team: McLaren-Ford
+
+Round 16 | Canadian Grand Prix | Mosport Park | Bowmanville, Ontario | Sprint: no
+1977-10-09 TBD | Race | Winner: Jody Scheckter | Team: Wolf-Ford
+
+Round 17 | Japanese Grand Prix | Fuji Speedway | Oyama, Shizuoka | Sprint: no
+1977-10-23 TBD | Race | Winner: James Hunt | Team: McLaren-Ford

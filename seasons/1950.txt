@@ -1,0 +1,31 @@
+# 1950 FIA Formula One World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
+# Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
+# Format:
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
+#   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
+#   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+# Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
+
+Round 1 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+1950-05-13 TBD | Race | Winner: Giuseppe Farina | Team: Alfa Romeo
+
+Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
+1950-05-21 TBD | Race | Winner: Juan Manuel Fangio | Team: Alfa Romeo
+
+Round 3 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no
+1950-05-30 TBD | Race | Winner: Johnnie Parsons | Team: Kurtis Kraft-Offenhauser
+
+Round 4 | Swiss Grand Prix | Circuit Bremgarten | Bern | Sprint: no
+1950-06-04 TBD | Race | Winner: Giuseppe Farina | Team: Alfa Romeo
+
+Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
+1950-06-18 TBD | Race | Winner: Juan Manuel Fangio | Team: Alfa Romeo
+
+Round 6 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no
+1950-07-02 TBD | Race | Winner: Juan Manuel Fangio | Team: Alfa Romeo
+
+Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
+1950-09-03 TBD | Race | Winner: Giuseppe Farina | Team: Alfa Romeo

@@ -1,0 +1,178 @@
+{
+  "competition": "Formula 1",
+  "season": 1954,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-01-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Maserati"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Indianapolis 500",
+      "circuit": "Indianapolis Motor Speedway",
+      "location": "Speedway",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-05-31",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Bill Vukovich",
+        "team": "Kurtis Kraft-Offenhauser"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-06-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Maserati"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Reims-Gueux",
+      "location": "Gueux",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-07-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-07-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "José Froilán González",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-08-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Swiss Grand Prix",
+      "circuit": "Circuit Bremgarten",
+      "location": "Bern",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-08-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-09-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Juan Manuel Fangio",
+        "team": "Mercedes"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Pedralbes Circuit",
+      "location": "Barcelona",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-10-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mike Hawthorn",
+        "team": "Ferrari"
+      }
+    }
+  ]
+}

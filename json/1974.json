@@ -1,0 +1,292 @@
+{
+  "competition": "Formula 1",
+  "season": 1974,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo de Buenos Aires",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-01-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Denny Hulme",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autodromo de Interlagos",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-01-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-03-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Carlos Reutemann",
+        "team": "Brabham-Ford"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "Madrid",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-04-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Nivelles-Baulers",
+      "location": "Nivelles",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-05-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-05-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ronnie Peterson",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Scandinavian Raceway",
+      "location": "Anderstorp",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-06-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Tyrrell-Ford"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-06-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Dijon-Prenois",
+      "location": "Prenois",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-07-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ronnie Peterson",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Brands Hatch",
+      "location": "Kent",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-07-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Tyrrell-Ford"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-08-04",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Clay Regazzoni",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Österreichring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-08-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Carlos Reutemann",
+        "team": "Brabham-Ford"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-09-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Ronnie Peterson",
+        "team": "Lotus-Ford"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Mosport Park",
+      "location": "Bowmanville",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-09-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1974-10-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Carlos Reutemann",
+        "team": "Brabham-Ford"
+      }
+    }
+  ]
+}

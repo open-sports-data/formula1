@@ -1,0 +1,349 @@
+{
+  "competition": "Formula 1",
+  "season": 2008,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-03-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "circuit": "Sepang International Circuit",
+      "location": "Kuala Lumpur",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-03-23",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kimi Räikkönen",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Bahrain Grand Prix",
+      "circuit": "Bahrain International Circuit",
+      "location": "Sakhir",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-04-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Massa",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-04-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Kimi Räikkönen",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Turkish Grand Prix",
+      "circuit": "Istanbul Park",
+      "location": "Istanbul",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-05-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Massa",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-05-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Robert Kubica",
+        "team": "BMW Sauber"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-06-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Massa",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-07-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-07-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-08-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Heikki Kovalainen",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Valencia Street Circuit",
+      "location": "Valencia",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-08-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Massa",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-09-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Massa",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-09-14",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Sebastian Vettel",
+        "team": "Toro Rosso-Ferrari"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Singapore Grand Prix",
+      "circuit": "Marina Bay Street Circuit",
+      "location": "Singapore",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-09-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Fuji Speedway",
+      "location": "Oyama, Shizuoka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-10-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Fernando Alonso",
+        "team": "Renault"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Chinese Grand Prix",
+      "circuit": "Shanghai International Circuit",
+      "location": "Shanghai",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-10-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Lewis Hamilton",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "2008-11-02",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Felipe Massa",
+        "team": "Ferrari"
+      }
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "competition": "Formula 1",
+  "season": 1975,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo de Buenos Aires",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-01-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autodromo de Interlagos",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-01-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Carlos Pace",
+        "team": "Brabham-Ford"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-03-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jody Scheckter",
+        "team": "Tyrrell-Ford"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Montjuïc Circuit",
+      "location": "Barcelona",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-04-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jochen Mass",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-05-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit Zolder",
+      "location": "Heusden-Zolder",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-05-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Scandinavian Raceway",
+      "location": "Anderstorp",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-06-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Park Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-06-22",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "James Hunt",
+        "team": "Hesketh-Ford"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-07-06",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-07-19",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Emerson Fittipaldi",
+        "team": "McLaren-Ford"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-08-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Carlos Reutemann",
+        "team": "Brabham-Ford"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Österreichring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-08-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Vittorio Brambilla",
+        "team": "March-Ford"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-09-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Clay Regazzoni",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen Grand Prix Course",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1975-10-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Niki Lauda",
+        "team": "Ferrari"
+      }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "competition": "Formula 1",
+  "season": 1965,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Prince George Circuit",
+      "location": "East London",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-01-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-05-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-06-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Charade Circuit",
+      "location": "Clermont-Ferrand",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-06-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-07-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-07-18",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-08-01",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-09-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jackie Stewart",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-10-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Mexican Grand Prix",
+      "circuit": "Magdalena Mixhuca",
+      "location": "Mexico City",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1965-10-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Richie Ginther",
+        "team": "Honda"
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "competition": "Formula 1",
+  "season": 1962,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Dutch Grand Prix",
+      "circuit": "Circuit Zandvoort",
+      "location": "Zandvoort",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-05-20",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-06-03",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Bruce McLaren",
+        "team": "Cooper-Climax"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-06-17",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Rouen-Les-Essarts",
+      "location": "Orival",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-07-08",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Dan Gurney",
+        "team": "Porsche"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Aintree Motor Racing Circuit",
+      "location": "Merseyside",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-07-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-08-05",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-09-16",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "BRM"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Watkins Glen International",
+      "location": "New York",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-10-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jim Clark",
+        "team": "Lotus-Climax"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Prince George Circuit",
+      "location": "East London",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1962-12-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Graham Hill",
+        "team": "BRM"
+      }
+    }
+  ]
+}

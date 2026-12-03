@@ -1,0 +1,330 @@
+{
+  "competition": "Formula 1",
+  "season": 1997,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "circuit": "Albert Park Circuit",
+      "location": "Melbourne",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-03-09",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "David Coulthard",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "São Paulo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-03-30",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Argentine Grand Prix",
+      "circuit": "Autódromo Oscar Alfredo Gálvez",
+      "location": "Buenos Aires",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-04-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "Imola",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-04-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Heinz-Harald Frentzen",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Monaco Grand Prix",
+      "circuit": "Circuit de Monaco",
+      "location": "Monte Carlo",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-05-11",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuit de Catalunya",
+      "location": "Montmeló",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-05-25",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Canadian Grand Prix",
+      "circuit": "Circuit Gilles Villeneuve",
+      "location": "Montreal",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-15",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit de Nevers Magny-Cours",
+      "location": "Magny-Cours",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-06-29",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-07-13",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Hockenheimring",
+      "location": "Hockenheim",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-07-27",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Gerhard Berger",
+        "team": "Benetton-Renault"
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Hungarian Grand Prix",
+      "circuit": "Hungaroring",
+      "location": "Mogyoród",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-10",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Stavelot",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-08-24",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-09-07",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "David Coulthard",
+        "team": "McLaren-Mercedes"
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "A1-Ring",
+      "location": "Spielberg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-09-21",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Luxembourg Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-09-28",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Jacques Villeneuve",
+        "team": "Williams-Renault"
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka Circuit",
+      "location": "Suzuka",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-10-12",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Michael Schumacher",
+        "team": "Ferrari"
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "European Grand Prix",
+      "circuit": "Circuito Permanente de Jerez",
+      "location": "Jerez de la Frontera",
+      "sprint": false,
+      "sessions": [
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1997-10-26",
+          "time": null
+        }
+      ],
+      "result": {
+        "winner": "Mika Häkkinen",
+        "team": "McLaren-Mercedes"
+      }
+    }
+  ]
+}
