@@ -3,68 +3,69 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2012-03-18 TBD | Race | Winner: Jenson Button | Team: nowrap data-sort-value="mc
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2012 Formula 1 Qantas Australian Grand Prix
+2012-03-18 04:00 UTC | Race | Winner: Jenson Button | Team: nowrap data-sort-value="mc | Approx
 
-Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2012-03-25 TBD | Race
+Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: Malaysian Grand Prix
+2012-03-25 07:00 UTC | Race | Approx
 
-Round 3 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2012-04-15 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 3 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: 2012 Formula 1 UBS Chinese Grand Prix
+2012-04-15 07:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 4 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2012-04-22 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 4 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Bahrain Grand Prix
+2012-04-22 15:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-2012-05-13 TBD | Race
+Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Spanish Grand Prix
+2012-05-13 13:00 UTC | Race | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2012-05-27 TBD | Race | Winner: Mark Webber | Team: Red Bull-Renault
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Monaco Grand Prix
+2012-05-27 13:00 UTC | Race | Winner: Mark Webber | Team: Red Bull-Renault | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2012-06-10 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2012-06-10 18:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 8 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: no
-2012-06-24 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 8 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: no | Country: ES | Official: 2012 Formula 1 Grand Prix of Europe
+2012-06-24 12:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2012-07-08 TBD | Race | Winner: Mark Webber | Team: Red Bull-Renault
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2012 Formula 1 Santander British Grand Prix
+2012-07-08 14:00 UTC | Race | Winner: Mark Webber | Team: Red Bull-Renault | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2012-07-22 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Preis Santander von Deutschland
+2012-07-22 12:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2012-07-29 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Eni Magyar Nagydíj
+2012-07-29 13:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2012-09-02 TBD | Race | Winner: Jenson Button | Team: McLaren-Mercedes
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2012 Formula 1 Shell Belgian Grand Prix
+2012-09-02 13:00 UTC | Race | Winner: Jenson Button | Team: McLaren-Mercedes | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale Monza | Monza | Sprint: no
-2012-09-09 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Santander d'Italia
+2012-09-09 13:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 14 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2012-09-23 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 14 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: 2012 Formula 1 SingTel Singapore Grand Prix
+2012-09-23 12:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 15 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-2012-10-07 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2012 Formula 1 Japanese Grand Prix
+2012-10-07 05:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 16 | Korean Grand Prix | Korea International Circuit | Yeongam | Sprint: no
-2012-10-14 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 16 | Korean Grand Prix | Korea International Circuit | Yeongam | Sprint: no | Country: KR | Official: 2012 Formula 1 Korean Grand Prix
+2012-10-14 05:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 17 | Indian Grand Prix | Buddh International Circuit | Greater Noida | Sprint: no
-2012-10-28 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 17 | Indian Grand Prix | Buddh International Circuit | Greater Noida | Sprint: no | Country: IN | Official: 2012 Formula 1 Airtel Indian Grand Prix
+2012-10-28 08:30 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 18 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2012-11-04 TBD | Race | Winner: Kimi Räikkönen | Team: Lotus-Renault
+Round 18 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: 2012 Formula 1 Etihad Airways Abu Dhabi Grand Prix
+2012-11-04 13:00 UTC | Race | Winner: Kimi Räikkönen | Team: Lotus-Renault | Approx
 
-Round 19 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
-2012-11-18 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 19 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: United States Grand Prix
+2012-11-18 20:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 20 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2012-11-25 TBD | Race | Winner: Jenson Button | Team: McLaren-Mercedes
+Round 20 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio Petrobras do Brasil
+2012-11-25 16:00 UTC | Race | Winner: Jenson Button | Team: McLaren-Mercedes | Approx

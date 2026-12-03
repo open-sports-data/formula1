@@ -7,343 +7,397 @@
       "round": 1,
       "grand_prix": "Australian Grand Prix",
       "circuit": "Albert Park Circuit",
-      "location": "Melbourne",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-03-16",
-          "time": null
+          "time": "04:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "AU",
+      "official_name": "2008 Formula 1 ING Australian Grand Prix"
     },
     {
       "round": 2,
       "grand_prix": "Malaysian Grand Prix",
       "circuit": "Sepang International Circuit",
-      "location": "Kuala Lumpur",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-03-23",
-          "time": null
+          "time": "07:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Kimi Räikkönen",
         "team": "Ferrari"
-      }
+      },
+      "country": "MY",
+      "official_name": "2008 Formula 1 Petronas Malaysian Grand Prix"
     },
     {
       "round": 3,
       "grand_prix": "Bahrain Grand Prix",
       "circuit": "Bahrain International Circuit",
-      "location": "Sakhir",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-04-06",
-          "time": null
+          "time": "15:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Felipe Massa",
         "team": "Ferrari"
-      }
+      },
+      "country": "BH",
+      "official_name": "2008 Formula 1 Gulf Air Bahrain Grand Prix"
     },
     {
       "round": 4,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuit de Catalunya",
-      "location": "Montmeló",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-04-27",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Kimi Räikkönen",
         "team": "Ferrari"
-      }
+      },
+      "country": "ES",
+      "official_name": "Gran Premio de España Telefónica"
     },
     {
       "round": 5,
       "grand_prix": "Turkish Grand Prix",
       "circuit": "Istanbul Park",
-      "location": "Istanbul",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-05-11",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Felipe Massa",
         "team": "Ferrari"
-      }
+      },
+      "country": "TR",
+      "official_name": "2008 Formula 1 Petrol Ofisi Turkish Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-05-25",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 7,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-06-08",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Robert Kubica",
         "team": "BMW Sauber"
-      }
+      },
+      "country": "CA",
+      "official_name": "Grand Prix du Canada"
     },
     {
       "round": 8,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit de Nevers Magny-Cours",
-      "location": "Magny-Cours",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-06-22",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Felipe Massa",
         "team": "Ferrari"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de France"
     },
     {
       "round": 9,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-07-06",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "GB",
+      "official_name": "2008 Formula 1 Santander British Grand Prix"
     },
     {
       "round": 10,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "Hockenheim",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-07-20",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "DE",
+      "official_name": "Grosser Preis Santander von Deutschland"
     },
     {
       "round": 11,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "Mogyoród",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-08-03",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Heikki Kovalainen",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "HU",
+      "official_name": "ING Magyar Nagydíj"
     },
     {
       "round": 12,
       "grand_prix": "European Grand Prix",
       "circuit": "Valencia Street Circuit",
-      "location": "Valencia",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-08-24",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Felipe Massa",
         "team": "Ferrari"
-      }
+      },
+      "country": "ES",
+      "official_name": "2008 Formula 1 Telefónica Grand Prix of Europe"
     },
     {
       "round": 13,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-09-07",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Felipe Massa",
         "team": "Ferrari"
-      }
+      },
+      "country": "BE",
+      "official_name": "2008 Formula 1 ING Belgian Grand Prix"
     },
     {
       "round": 14,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-09-14",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Sebastian Vettel",
         "team": "Toro Rosso-Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio Santander D'Italia"
     },
     {
       "round": 15,
       "grand_prix": "Singapore Grand Prix",
       "circuit": "Marina Bay Street Circuit",
-      "location": "Singapore",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-09-28",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Fernando Alonso",
         "team": "Renault"
-      }
+      },
+      "country": "SG",
+      "official_name": "2008 Formula 1 SingTel Singapore Grand Prix"
     },
     {
       "round": 16,
       "grand_prix": "Japanese Grand Prix",
       "circuit": "Fuji Speedway",
-      "location": "Oyama, Shizuoka",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-10-12",
-          "time": null
+          "time": "05:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Fernando Alonso",
         "team": "Renault"
-      }
+      },
+      "country": "JP",
+      "official_name": "2008 Formula 1 Fuji Television Japanese Grand Prix"
     },
     {
       "round": 17,
       "grand_prix": "Chinese Grand Prix",
       "circuit": "Shanghai International Circuit",
-      "location": "Shanghai",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-10-19",
-          "time": null
+          "time": "07:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "CN",
+      "official_name": "2008 Formula 1 Sinopec Chinese Grand Prix"
     },
     {
       "round": 18,
       "grand_prix": "Brazilian Grand Prix",
       "circuit": "Autódromo José Carlos Pace",
-      "location": "São Paulo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2008-11-02",
-          "time": null
+          "time": "16:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Felipe Massa",
         "team": "Ferrari"
-      }
+      },
+      "country": "BR",
+      "official_name": "Grande Prêmio do Brasil"
     }
   ]
 }

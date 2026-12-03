@@ -3,41 +3,42 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1967-01-02 TBD | Race | Winner: Pedro Rodríguez | Team: Cooper-Maserati
+Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: AA Grand Prix of South Africa
+1967-01-02 12:00 UTC | Race | Winner: Pedro Rodríguez | Team: Cooper-Maserati | Approx
 
-Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1967-05-07 TBD | Race | Winner: Denny Hulme | Team: Brabham-Repco
+Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile de Monaco
+1967-05-07 14:00 UTC | Race | Winner: Denny Hulme | Team: Brabham-Repco | Approx
 
-Round 3 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1967-06-04 TBD | Race | Winner: Jim Clark | Team: Lotus-Ford
+Round 3 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1967-06-04 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Ford | Approx
 
-Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1967-06-18 TBD | Race | Winner: Dan Gurney | Team: Eagle-Weslake
+Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1967-06-18 14:00 UTC | Race | Winner: Dan Gurney | Team: Eagle-Weslake | Approx
 
-Round 5 | French Grand Prix | Bugatti Circuit | Le Mans | Sprint: no
-1967-07-02 TBD | Race | Winner: Jack Brabham | Team: Brabham-Repco
+Round 5 | French Grand Prix | Bugatti Circuit | Le Mans | Sprint: no | Country: FR | Official: Grand Prix de l'ACF
+1967-07-02 13:00 UTC | Race | Winner: Jack Brabham | Team: Brabham-Repco | Approx
 
-Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1967-07-15 TBD | Race | Winner: Jim Clark | Team: Lotus-Ford
+Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1967-07-15 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Ford | Approx
 
-Round 7 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1967-08-06 TBD | Race | Winner: Denny Hulme | Team: Brabham-Repco
+Round 7 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1967-08-06 13:00 UTC | Race | Winner: Denny Hulme | Team: Brabham-Repco | Approx
 
-Round 8 | Canadian Grand Prix | Mosport Park | Bowmanville | Sprint: no
-1967-08-27 TBD | Race | Winner: Jack Brabham | Team: Brabham-Repco
+Round 8 | Canadian Grand Prix | Mosport Park | Bowmanville | Sprint: no | Country: CA | Official: Player's Grand Prix of Canada
+1967-08-27 18:00 UTC | Race | Winner: Jack Brabham | Team: Brabham-Repco | Approx
 
-Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1967-09-10 TBD | Race | Winner: John Surtees | Team: Honda
+Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1967-09-10 13:00 UTC | Race | Winner: John Surtees | Team: Honda | Approx
 
-Round 10 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1967-10-01 TBD | Race | Winner: Jim Clark | Team: Lotus-Ford
+Round 10 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1967-10-01 18:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Ford | Approx
 
-Round 11 | Mexican Grand Prix | Magdalena Mixhuca | Mexico City | Sprint: no
-1967-10-22 TBD | Race | Winner: Jim Clark | Team: Lotus-Ford
+Round 11 | Mexican Grand Prix | Autódromo Magdalena Mixhuca | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de Mexico
+1967-10-22 20:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Ford | Approx

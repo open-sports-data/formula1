@@ -3,62 +3,63 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2006-03-12 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: 2006 Formula 1 Gulf Air Bahrain Grand Prix
+2006-03-12 15:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2006-03-19 TBD | Race | Winner: Giancarlo Fisichella | Team: Renault
+Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: 2006 Formula 1 Petronas Malaysian Grand Prix
+2006-03-19 07:00 UTC | Race | Winner: Giancarlo Fisichella | Team: Renault | Approx
 
-Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2006-04-02 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2006 Formula 1 Foster's Australian Grand Prix
+2006-04-02 05:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-2006-04-23 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio Foster's di San Marino
+2006-04-23 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 5 | European Grand Prix | Nürburgring | Nürburg | Sprint: no
-2006-05-07 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 5 | European Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: 2006 Formula 1 Grand Prix of Europe
+2006-05-07 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 6 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-2006-05-14 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 6 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio Telefónica de España
+2006-05-14 13:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 7 | Monaco Grand Prix | Circuit de Monaco | Monte-Carlo | Sprint: no
-2006-05-28 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 7 | Monaco Grand Prix | Circuit de Monaco | Monte-Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2006-05-28 13:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2006-06-11 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2006 Formula 1 Foster's British Grand Prix
+2006-06-11 14:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 9 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2006-06-25 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 9 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2006-06-25 18:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 10 | United States Grand Prix | Indianapolis Motor Speedway | Speedway | Sprint: no
-2006-07-02 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 10 | United States Grand Prix | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: 2006 Formula 1 United States Grand Prix
+2006-07-02 18:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 11 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-2006-07-16 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 11 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Grand Prix de France
+2006-07-16 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2006-07-30 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+2006-07-30 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2006-08-06 TBD | Race | Winner: Jenson Button | Team: Honda
+Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Magyar Nagydíj
+2006-08-06 13:00 UTC | Race | Winner: Jenson Button | Team: Honda | Approx
 
-Round 14 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no
-2006-08-27 TBD | Race | Winner: Felipe Massa | Team: Ferrari
+Round 14 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no | Country: TR | Official: 2006 Formula 1 Petrol Ofisi Turkish Grand Prix
+2006-08-27 12:00 UTC | Race | Winner: Felipe Massa | Team: Ferrari | Approx
 
-Round 15 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2006-09-10 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 15 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Vodafone d'Italia
+2006-09-10 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 16 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2006-10-01 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 16 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: 2006 Formula 1 Sinopec Chinese Grand Prix
+2006-10-01 07:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 17 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-2006-10-08 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 17 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2006 Formula 1 Fuji Television Japanese Grand Prix
+2006-10-08 05:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 18 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2006-10-22 TBD | Race | Winner: Felipe Massa | Team: Ferrari
+Round 18 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+2006-10-22 17:00 UTC | Race | Winner: Felipe Massa | Team: Ferrari | Approx

@@ -3,35 +3,36 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no
-1953-01-18 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 1 | Argentine Grand Prix | Autódromo 17 de Octubre | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio de la Republica Argentina
+1953-01-18 17:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 2 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no
-1953-05-30 TBD | Race | Winner: Bill Vukovich | Team: Kurtis Kraft-Offenhauser
+Round 2 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: Indianapolis 500
+1953-05-30 19:00 UTC | Race | Winner: Bill Vukovich | Team: Kurtis Kraft-Offenhauser | Approx
 
-Round 3 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1953-06-07 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 3 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1953-06-07 14:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1953-06-21 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1953-06-21 14:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 5 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no
-1953-07-05 TBD | Race | Winner: Mike Hawthorn | Team: Ferrari
+Round 5 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no | Country: FR | Official: Grand Prix de l'ACF
+1953-07-05 13:00 UTC | Race | Winner: Mike Hawthorn | Team: Ferrari | Approx
 
-Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1953-07-18 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1953-07-18 14:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 7 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1953-08-02 TBD | Race | Winner: Giuseppe Farina | Team: Ferrari
+Round 7 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1953-08-02 13:00 UTC | Race | Winner: Giuseppe Farina | Team: Ferrari | Approx
 
-Round 8 | Swiss Grand Prix | Circuit Bremgarten | Bern | Sprint: no
-1953-08-23 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 8 | Swiss Grand Prix | Circuit Bremgarten | Bern | Sprint: no | Country: CH | Official: Großer Preis der Schweiz
+1953-08-23 13:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1953-09-13 TBD | Race | Winner: Juan Manuel Fangio | Team: Maserati
+Round 9 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1953-09-13 14:00 UTC | Race | Winner: Juan Manuel Fangio | Team: Maserati | Approx

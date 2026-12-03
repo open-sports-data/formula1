@@ -7,305 +7,353 @@
       "round": 1,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "Midrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-01-23",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "Renault"
-      }
+      },
+      "country": "ZA",
+      "official_name": "South African Grand Prix"
     },
     {
       "round": 2,
       "grand_prix": "Brazilian Grand Prix",
-      "circuit": "Autodromo Jacarepaguá",
-      "location": "Rio de Janeiro",
+      "circuit": "Autódromo de Jacarepaguá",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-03-21",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "Renault"
-      }
+      },
+      "country": "BR",
+      "official_name": "Grande Prêmio do Brasil"
     },
     {
       "round": 3,
       "grand_prix": "United States Grand Prix West",
       "circuit": "Long Beach Street Circuit",
-      "location": "California",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-04-04",
-          "time": null
+          "time": "22:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Niki Lauda",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach"
     },
     {
       "round": 4,
       "grand_prix": "San Marino Grand Prix",
       "circuit": "Autodromo Dino Ferrari",
-      "location": "Imola",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-04-25",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Didier Pironi",
         "team": "Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "2º Gran Premio di San Marino"
     },
     {
       "round": 5,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit Zolder",
-      "location": "Heusden-Zolder",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-05-09",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "John Watson",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grote Prijs van België"
     },
     {
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-05-23",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Riccardo Patrese",
         "team": "Brabham-Ford"
-      }
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
     },
     {
       "round": 7,
       "grand_prix": "Detroit Grand Prix",
       "circuit": "Detroit Street Circuit",
-      "location": "Michigan",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-06-06",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "John Watson",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "Detroit Grand Prix"
     },
     {
       "round": 8,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-06-13",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nelson Piquet",
         "team": "Brabham-BMW"
-      }
+      },
+      "country": "CA",
+      "official_name": "Grand Prix du Canada"
     },
     {
       "round": 9,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Park Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-07-03",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Didier Pironi",
         "team": "Ferrari"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 10,
       "grand_prix": "British Grand Prix",
       "circuit": "Brands Hatch",
-      "location": "West Kingsdown",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-07-18",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Niki Lauda",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "GB",
+      "official_name": "Marlboro British Grand Prix"
     },
     {
       "round": 11,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "Le Castellet",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-07-25",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "René Arnoux",
         "team": "Renault"
-      }
+      },
+      "country": "FR",
+      "official_name": "68ème Grand Prix de France"
     },
     {
       "round": 12,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "Hockenheim",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-08-08",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Patrick Tambay",
         "team": "Ferrari"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 13,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Österreichring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-08-15",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Elio de Angelis",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "AT",
+      "official_name": "Holiday Großer Preis von Österreich"
     },
     {
       "round": 14,
       "grand_prix": "Swiss Grand Prix",
       "circuit": "Circuit de Dijon-Prenois",
-      "location": "Dijon",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-08-29",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Keke Rosberg",
         "team": "Williams-Ford"
-      }
+      },
+      "country": "CH",
+      "official_name": "Swiss Grand Prix"
     },
     {
       "round": 15,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "circuit": "Autodromo di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-09-12",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "René Arnoux",
         "team": "Renault"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia"
     },
     {
       "round": 16,
       "grand_prix": "Caesars Palace Grand Prix",
       "circuit": "Caesars Palace Grand Prix Circuit",
-      "location": "Las Vegas",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1982-09-25",
-          "time": null
+          "time": "21:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michele Alboreto",
         "team": "Tyrrell-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "Caesars Palace Grand Prix"
     }
   ]
 }

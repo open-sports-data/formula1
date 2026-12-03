@@ -3,50 +3,51 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no
-1980-01-13 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio de la Republica Argentina
+1980-01-13 17:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx
 
-Round 2 | Brazilian Grand Prix | Autodromo de Interlagos | São Paulo | Sprint: no
-1980-01-27 TBD | Race | Winner: René Arnoux | Team: Renault
+Round 2 | Brazilian Grand Prix | Autódromo de Interlagos | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1980-01-27 17:00 UTC | Race | Winner: René Arnoux | Team: Renault | Approx
 
-Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1980-03-01 TBD | Race | Winner: René Arnoux | Team: Renault
+Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: South African Nashua Grand Prix
+1980-03-01 12:00 UTC | Race | Winner: René Arnoux | Team: Renault | Approx
 
-Round 4 | United States Grand Prix West | Long Beach Street Circuit | California | Sprint: no
-1980-03-30 TBD | Race | Winner: Nelson Piquet | Team: Brabham-Ford
+Round 4 | United States Grand Prix West | Long Beach Street Circuit | California | Sprint: no | Country: US | Official: Toyota Grand Prix of Long Beach
+1980-03-30 22:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-Ford | Approx
 
-Round 5 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
-1980-05-04 TBD | Race | Winner: Didier Pironi | Team: Ligier-Ford
+Round 5 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no | Country: BE | Official: Belgian Grand Prix
+1980-05-04 12:00 UTC | Race | Winner: Didier Pironi | Team: Ligier-Ford | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1980-05-18 TBD | Race | Winner: Carlos Reutemann | Team: Williams-Ford
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Monaco Grand Prix
+1980-05-18 13:00 UTC | Race | Winner: Carlos Reutemann | Team: Williams-Ford | Approx
 
-Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1980-06-29 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: French Grand Prix
+1980-06-29 13:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx
 
-Round 8 | British Grand Prix | Brands Hatch | Kent | Sprint: no
-1980-07-13 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 8 | British Grand Prix | Brands Hatch | Kent | Sprint: no | Country: GB | Official: Marlboro British Grand Prix
+1980-07-13 13:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx
 
-Round 9 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1980-08-10 TBD | Race | Winner: Jacques Laffite | Team: Ligier-Ford
+Round 9 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1980-08-10 12:00 UTC | Race | Winner: Jacques Laffite | Team: Ligier-Ford | Approx
 
-Round 10 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1980-08-17 TBD | Race | Winner: Jean-Pierre Jabouille | Team: Renault
+Round 10 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Großer Preis von Osterreich
+1980-08-17 13:00 UTC | Race | Winner: Jean-Pierre Jabouille | Team: Renault | Approx
 
-Round 11 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1980-08-31 TBD | Race | Winner: Nelson Piquet | Team: Brabham-Ford
+Round 11 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1980-08-31 13:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-Ford | Approx
 
-Round 12 | Italian Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no
-1980-09-14 TBD | Race | Winner: Nelson Piquet | Team: Brabham-Ford
+Round 12 | Italian Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no | Country: IT | Official: 51º Gran Premio d'Italia
+1980-09-14 13:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-Ford | Approx
 
-Round 13 | Canadian Grand Prix | Île Notre-Dame Circuit | Montréal | Sprint: no
-1980-09-28 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 13 | Canadian Grand Prix | Île Notre-Dame Circuit | Montréal | Sprint: no | Country: CA | Official: Grand Prix Labatt du Canada
+1980-09-28 18:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx
 
-Round 14 | United States Grand Prix | Watkins Glen Grand Prix Course | New York State | Sprint: no
-1980-10-05 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 14 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York State | Sprint: no | Country: US | Official: Toyota United States Grand Prix
+1980-10-05 18:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx

@@ -3,65 +3,66 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2005-03-06 TBD | Race | Winner: Giancarlo Fisichella | Team: Renault
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2005 Formula 1 Foster's Australian Grand Prix
+2005-03-06 04:00 UTC | Race | Winner: Giancarlo Fisichella | Team: Renault | Approx
 
-Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2005-03-20 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: 2005 Formula 1 Petronas Malaysian Grand Prix
+2005-03-20 07:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 3 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2005-04-03 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 3 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: 2005 Formula 1 Gulf Air Bahrain Grand Prix
+2005-04-03 15:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-2005-04-24 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio Foster's di San Marino
+2005-04-24 13:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-2005-05-08 TBD | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes
+Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio Marlboro de España
+2005-05-08 13:00 UTC | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte-Carlo | Sprint: no
-2005-05-22 TBD | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte-Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2005-05-22 13:00 UTC | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes | Approx
 
-Round 7 | European Grand Prix | Nürburgring | Nürburg | Sprint: no
-2005-05-29 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 7 | European Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: 2005 Formula 1 Grand Prix of Europe
+2005-05-29 12:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2005-06-12 TBD | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes
+Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2005-06-12 18:00 UTC | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes | Approx
 
-Round 9 | United States Grand Prix | Indianapolis Motor Speedway | Speedway | Sprint: no
-2005-06-19 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 9 | United States Grand Prix | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: 2005 Formula 1 United States Grand Prix
+2005-06-19 19:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 10 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-2005-07-03 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 10 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Grand Prix de France
+2005-07-03 12:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 11 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2005-07-10 TBD | Race | Winner: Juan Pablo Montoya | Team: McLaren-Mercedes
+Round 11 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2005 Formula 1 Foster's British Grand Prix
+2005-07-10 14:00 UTC | Race | Winner: Juan Pablo Montoya | Team: McLaren-Mercedes | Approx
 
-Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2005-07-24 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+2005-07-24 12:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2005-07-31 TBD | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes
+Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Marlboro Magyar Nagydíj
+2005-07-31 13:00 UTC | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes | Approx
 
-Round 14 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no
-2005-08-21 TBD | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes
+Round 14 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no | Country: TR | Official: 2005 Formula 1 Turkish Grand Prix
+2005-08-21 12:00 UTC | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes | Approx
 
-Round 15 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2005-09-04 TBD | Race | Winner: Juan Pablo Montoya | Team: McLaren-Mercedes
+Round 15 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Vodafone d'Italia
+2005-09-04 13:00 UTC | Race | Winner: Juan Pablo Montoya | Team: McLaren-Mercedes | Approx
 
-Round 16 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2005-09-11 TBD | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes
+Round 16 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2005 Formula 1 Belgian Grand Prix
+2005-09-11 13:00 UTC | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes | Approx
 
-Round 17 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2005-09-25 TBD | Race | Winner: Juan Pablo Montoya | Team: McLaren-Mercedes
+Round 17 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+2005-09-25 17:00 UTC | Race | Winner: Juan Pablo Montoya | Team: McLaren-Mercedes | Approx
 
-Round 18 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-2005-10-09 TBD | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes
+Round 18 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2005 Formula 1 Fuji Television Japanese Grand Prix
+2005-10-09 05:00 UTC | Race | Winner: Kimi Räikkönen | Team: McLaren-Mercedes | Approx
 
-Round 19 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2005-10-16 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 19 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: 2005 Formula 1 Sinopec Chinese Grand Prix
+2005-10-16 07:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx

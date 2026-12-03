@@ -3,159 +3,167 @@
 # Sources: as 2021-2025; Abu Dhabi session times from the Wikipedia Grand Prix article.
 # Coverage: 22 finished races with results and session times where published; Abu Dhabi (6 Dec 2026) is the final round, result pending.
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: Qatar Airways Australian Grand Prix
 2026-03-06 01:30 UTC | Free Practice 1
 2026-03-06 05:00 UTC | Free Practice 2
+2026-03-07 01:30 UTC | Free Practice 3
 2026-03-07 05:00 UTC | Qualifying
 2026-03-08 04:00 UTC | Race | Winner: George Russell | Team: Mercedes
 
-Round 2 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: yes
+Round 2 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: yes | Country: CN | Official: Heineken Chinese Grand Prix
 2026-03-13 03:30 UTC | Free Practice 1
 2026-03-13 07:30 UTC | Sprint Qualifying
 2026-03-14 03:00 UTC | Sprint
 2026-03-14 07:00 UTC | Qualifying
 2026-03-15 07:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 3 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
+Round 3 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Aramco Japanese Grand Prix
 2026-03-27 02:30 UTC | Free Practice 1
 2026-03-27 06:00 UTC | Free Practice 2
 2026-03-28 02:30 UTC | Free Practice 3
 2026-03-28 06:00 UTC | Qualifying
-2026-03-29 TBD | Race | Winner: Kimi Antonelli | Team: Mercedes
+2026-03-29 05:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 4 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: yes
+Round 4 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: yes | Country: US | Official: Crypto.com Miami Grand Prix
 2026-05-01 16:00 UTC | Free Practice 1
 2026-05-01 20:30 UTC | Sprint Qualifying
 2026-05-02 16:00 UTC | Sprint
 2026-05-02 20:00 UTC | Qualifying
 2026-05-03 17:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 5 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: yes
+Round 5 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: yes | Country: CA | Official: Lenovo Grand Prix du Canada
 2026-05-22 16:30 UTC | Free Practice 1
 2026-05-22 20:30 UTC | Sprint Qualifying
 2026-05-23 16:00 UTC | Sprint
 2026-05-23 20:00 UTC | Qualifying
 2026-05-24 20:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: no
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: no | Country: MC | Official: Louis Vuitton Grand Prix de Monaco
 2026-06-05 11:30 UTC | Free Practice 1
+2026-06-05 15:00 UTC | Free Practice 2
+2026-06-06 10:30 UTC | Free Practice 3
 2026-06-06 14:00 UTC | Qualifying
 2026-06-07 13:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 7 | Barcelona-Catalunya Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
+Round 7 | Barcelona-Catalunya Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: MSC Cruises Gran Premio de Barcelona-Catalunya
 2026-06-12 11:30 UTC | Free Practice 1
 2026-06-12 15:00 UTC | Free Practice 2
 2026-06-13 10:30 UTC | Free Practice 3
 2026-06-13 14:00 UTC | Qualifying
 2026-06-14 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Ferrari
 
-Round 8 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
+Round 8 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: Lenovo Austrian Grand Prix
 2026-06-26 11:30 UTC | Free Practice 1
 2026-06-26 15:00 UTC | Free Practice 2
 2026-06-27 10:30 UTC | Free Practice 3
 2026-06-27 14:00 UTC | Qualifying
 2026-06-28 13:00 UTC | Race | Winner: George Russell | Team: Mercedes
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: Pirelli British Grand Prix
 2026-07-03 11:30 UTC | Free Practice 1
 2026-07-03 15:30 UTC | Sprint Qualifying
 2026-07-04 11:00 UTC | Sprint
 2026-07-04 15:00 UTC | Qualifying
 2026-07-05 14:00 UTC | Race | Winner: Charles Leclerc | Team: Ferrari
 
-Round 10 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
+Round 10 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Moët & Chandon Belgian Grand Prix
 2026-07-17 11:30 UTC | Free Practice 1
 2026-07-17 15:00 UTC | Free Practice 2
 2026-07-18 10:30 UTC | Free Practice 3
 2026-07-18 14:00 UTC | Qualifying
 2026-07-19 13:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: AWS Hungarian Grand Prix
 2026-07-24 11:30 UTC | Free Practice 1
 2026-07-24 15:00 UTC | Free Practice 2
+2026-07-25 10:30 UTC | Free Practice 3
 2026-07-25 14:00 UTC | Qualifying
 2026-07-26 13:00 UTC | Race | Winner: Lando Norris | Team: McLaren-Mercedes
 
-Round 12 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: yes
+Round 12 | Dutch Grand Prix | Mascot Circuit Zandvoort | Zandvoort | Sprint: yes | Country: NL | Official: Heineken Dutch Grand Prix
 2026-08-21 10:30 UTC | Free Practice 1
 2026-08-21 14:30 UTC | Sprint Qualifying
 2026-08-22 10:00 UTC | Sprint
 2026-08-22 14:00 UTC | Qualifying
-2026-08-23 TBD | Race | Winner: Lando Norris | Team: McLaren-Mercedes
+2026-08-23 13:00 UTC | Race | Winner: Lando Norris | Team: McLaren-Mercedes
 
-Round 13 | Italian Grand Prix | Monza Circuit | Monza | Sprint: no
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Pirelli Gran Premio d'Italia
 2026-09-04 10:30 UTC | Free Practice 1
 2026-09-04 14:00 UTC | Free Practice 2
 2026-09-05 10:30 UTC | Free Practice 3
 2026-09-05 14:00 UTC | Qualifying
 2026-09-06 13:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 14 | Spanish Grand Prix | Madring | Madrid | Sprint: no
+Round 14 | Spanish Grand Prix | Madring | Madrid | Sprint: no | Country: ES | Official: TAG Heuer Gran Premio de España
 2026-09-11 11:30 UTC | Free Practice 1
 2026-09-11 15:00 UTC | Free Practice 2
 2026-09-12 10:30 UTC | Free Practice 3
 2026-09-12 14:00 UTC | Qualifying
 2026-09-13 13:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 15 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no
+Round 15 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no | Country: AZ | Official: Qatar Airways Azerbaijan Grand Prix
 2026-09-24 08:30 UTC | Free Practice 1
 2026-09-24 12:00 UTC | Free Practice 2
 2026-09-25 08:30 UTC | Free Practice 3
+2026-09-25 12:00 UTC | Qualifying
 2026-09-26 11:00 UTC | Race | Winner: George Russell | Team: Mercedes
 
-Round 16 | Bahrain Grand Prix in Malaysia | Sepang International Circuit | Sepang | Sprint: no
+Round 16 | Bahrain Grand Prix in Malaysia | Sepang International Circuit | Sepang | Sprint: no | Country: MY | Official: Gulf Air Bahrain Grand Prix in Malaysia
 2026-10-02 04:30 UTC | Free Practice 1
 2026-10-02 08:00 UTC | Free Practice 2
 2026-10-03 04:30 UTC | Free Practice 3
 2026-10-03 08:00 UTC | Qualifying
 2026-10-04 07:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Red Bull Ford
 
-Round 17 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: yes
+Round 17 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: yes | Country: SG | Official: Singapore Airlines Singapore Grand Prix
 2026-10-09 08:30 UTC | Free Practice 1
 2026-10-09 12:30 UTC | Sprint Qualifying
+2026-10-10 09:00 UTC | Sprint
+2026-10-10 13:00 UTC | Qualifying
 2026-10-11 12:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Red Bull Ford
 
-Round 18 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
+Round 18 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: MSC Cruises United States Grand Prix
 2026-10-23 17:30 UTC | Free Practice 1
 2026-10-23 21:00 UTC | Free Practice 2
 2026-10-24 17:30 UTC | Free Practice 3
 2026-10-24 21:00 UTC | Qualifying
 2026-10-25 20:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 19 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
+Round 19 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de la Ciudad de México
 2026-10-30 18:30 UTC | Free Practice 1
+2026-10-30 22:00 UTC | Free Practice 2
 2026-10-31 17:30 UTC | Free Practice 3
 2026-10-31 21:00 UTC | Qualifying
 2026-11-01 20:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Red Bull Ford
 
-Round 20 | São Paulo Grand Prix | Interlagos Circuit | São Paulo | Sprint: no
+Round 20 | São Paulo Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: MSC Cruises Grande Prêmio de São Paulo
 2026-11-06 15:30 UTC | Free Practice 1
 2026-11-06 19:00 UTC | Free Practice 2
 2026-11-07 14:30 UTC | Free Practice 3
 2026-11-07 18:00 UTC | Qualifying
 2026-11-08 17:00 UTC | Race | Winner: Lando Norris | Team: McLaren-Mercedes
 
-Round 21 | Las Vegas Grand Prix | Las Vegas Strip Circuit | Paradise, Nevada | Sprint: no
+Round 21 | Las Vegas Grand Prix | Las Vegas Strip Circuit | Paradise, Nevada | Sprint: no | Country: US | Official: Heineken Las Vegas Grand Prix
 2026-11-20 00:30 UTC | Free Practice 1
 2026-11-20 04:00 UTC | Free Practice 2
 2026-11-21 00:30 UTC | Free Practice 3
 2026-11-21 04:00 UTC | Qualifying
 2026-11-22 04:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Red Bull Ford
 
-Round 22 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: no
+Round 22 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: no | Country: QA | Official: Qatar Airways Qatar Grand Prix
 2026-11-27 13:30 UTC | Free Practice 1
 2026-11-27 17:00 UTC | Free Practice 2
 2026-11-28 14:30 UTC | Free Practice 3
 2026-11-28 18:00 UTC | Qualifying
 2026-11-29 16:00 UTC | Race | Winner: Kimi Antonelli | Team: Mercedes
 
-Round 23 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
+Round 23 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: Etihad Airways Abu Dhabi Grand Prix
 2026-12-04 09:30 UTC | Free Practice 1
 2026-12-04 13:00 UTC | Free Practice 2
 2026-12-05 10:30 UTC | Free Practice 3

@@ -3,115 +3,160 @@
 # Sources: race dates, results and session times compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, results and session times where published. FP2/FP3 are missing for many Grands Prix (Wikipedia does not state them); Japan 2022 has no session times at all.
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2023-03-05 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Gulf Air Bahrain Grand Prix
+2023-03-03 11:30 UTC | Free Practice 1
+2023-03-03 15:00 UTC | Free Practice 2
+2023-03-04 11:30 UTC | Free Practice 3
+2023-03-04 15:00 UTC | Qualifying
+2023-03-05 15:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: no
-2023-03-19 TBD | Race | Winner: Sergio Pérez | Team: Red Bull Racing-Honda RBPT
+Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: no | Country: SA | Official: STC Saudi Arabian Grand Prix
+2023-03-17 13:30 UTC | Free Practice 1
+2023-03-17 17:00 UTC | Free Practice 2
+2023-03-18 13:30 UTC | Free Practice 3
+2023-03-18 17:00 UTC | Qualifying
+2023-03-19 17:00 UTC | Race | Winner: Sergio Pérez | Team: Red Bull Racing-Honda RBPT
 
-Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2023-04-02 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: Rolex Australian Grand Prix
+2023-03-31 01:30 UTC | Free Practice 1
+2023-03-31 05:00 UTC | Free Practice 2
+2023-04-01 01:30 UTC | Free Practice 3
+2023-04-01 05:00 UTC | Qualifying
+2023-04-02 05:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 4 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no
-2023-04-30 TBD | Race | Winner: Sergio Pérez | Team: Red Bull Racing-Honda RBPT
+Round 4 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: yes | Country: AZ | Official: Azerbaijan Grand Prix
+2023-04-28 09:30 UTC | Free Practice 1
+2023-04-28 13:00 UTC | Qualifying
+2023-04-29 08:30 UTC | Sprint Qualifying
+2023-04-29 13:30 UTC | Sprint
+2023-04-30 11:00 UTC | Race | Winner: Sergio Pérez | Team: Red Bull Racing-Honda RBPT
 
-Round 5 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: no
+Round 5 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: no | Country: US | Official: Crypto.com Miami Grand Prix
+2023-05-05 18:00 UTC | Free Practice 1
+2023-05-05 21:30 UTC | Free Practice 2
+2023-05-06 16:30 UTC | Free Practice 3
 2023-05-06 20:00 UTC | Qualifying
 2023-05-07 19:30 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: no
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: no | Country: MC | Official: Grand Prix de Monaco
 2023-05-26 11:30 UTC | Free Practice 1
 2023-05-26 15:00 UTC | Free Practice 2
 2023-05-27 10:30 UTC | Free Practice 3
 2023-05-27 14:00 UTC | Qualifying
 2023-05-28 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 7 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
+Round 7 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: AWS Gran Premio de España
 2023-06-02 11:30 UTC | Free Practice 1
 2023-06-02 15:00 UTC | Free Practice 2
 2023-06-03 10:30 UTC | Free Practice 3
 2023-06-03 14:00 UTC | Qualifying
 2023-06-04 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
+Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Pirelli Grand Prix du Canada
 2023-06-16 17:30 UTC | Free Practice 1
+2023-06-16 20:30 UTC | Free Practice 2
+2023-06-17 16:30 UTC | Free Practice 3
 2023-06-17 20:00 UTC | Qualifying
 2023-06-18 18:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
+Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Rolex Großer Preis von Österreich
+2023-06-30 11:30 UTC | Free Practice 1
+2023-06-30 15:00 UTC | Qualifying
+2023-07-01 10:00 UTC | Sprint Qualifying
+2023-07-01 14:30 UTC | Sprint
 2023-07-02 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Aramco British Grand Prix
+2023-07-07 11:30 UTC | Free Practice 1
+2023-07-07 15:00 UTC | Free Practice 2
+2023-07-08 10:30 UTC | Free Practice 3
 2023-07-08 14:00 UTC | Qualifying
 2023-07-09 14:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Qatar Airways Hungarian Grand Prix
+2023-07-21 11:30 UTC | Free Practice 1
+2023-07-21 15:00 UTC | Free Practice 2
+2023-07-22 10:30 UTC | Free Practice 3
 2023-07-22 14:00 UTC | Qualifying
 2023-07-23 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: yes | Country: BE | Official: MSC Cruises Belgian Grand Prix
+2023-07-28 11:30 UTC | Free Practice 1
+2023-07-28 15:00 UTC | Qualifying
+2023-07-29 10:00 UTC | Sprint Qualifying
+2023-07-29 14:30 UTC | Sprint
 2023-07-30 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 13 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
+Round 13 | Dutch Grand Prix | CM.com Circuit Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Heineken Dutch Grand Prix
 2023-08-25 10:30 UTC | Free Practice 1
 2023-08-25 14:00 UTC | Free Practice 2
 2023-08-26 09:30 UTC | Free Practice 3
 2023-08-26 13:00 UTC | Qualifying
 2023-08-27 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 14 | Italian Grand Prix | Monza Circuit | Monza | Sprint: no
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Pirelli Gran Premio d'Italia
 2023-09-01 11:30 UTC | Free Practice 1
+2023-09-01 15:00 UTC | Free Practice 2
 2023-09-02 10:30 UTC | Free Practice 3
 2023-09-02 14:00 UTC | Qualifying
-2023-09-03 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
+2023-09-03 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
+Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: Singapore Airlines Singapore Grand Prix
 2023-09-15 09:30 UTC | Free Practice 1
 2023-09-15 13:00 UTC | Free Practice 2
-2023-09-16 09:00 UTC | Free Practice 3
+2023-09-16 09:30 UTC | Free Practice 3
 2023-09-16 13:00 UTC | Qualifying
 2023-09-17 12:00 UTC | Race | Winner: Carlos Sainz Jr. | Team: Ferrari
 
-Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
+Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Lenovo Japanese Grand Prix
 2023-09-22 02:30 UTC | Free Practice 1
 2023-09-22 06:00 UTC | Free Practice 2
 2023-09-23 02:30 UTC | Free Practice 3
 2023-09-23 06:00 UTC | Qualifying
 2023-09-24 05:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 17 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes
+Round 17 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: yes | Country: QA | Official: Qatar Airways Qatar Grand Prix
+2023-10-06 13:30 UTC | Free Practice 1
 2023-10-06 17:00 UTC | Qualifying
+2023-10-07 13:20 UTC | Sprint Qualifying
 2023-10-07 17:30 UTC | Sprint
 2023-10-08 17:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 18 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: yes
+Round 18 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: yes | Country: US | Official: Lenovo United States Grand Prix
 2023-10-20 17:30 UTC | Free Practice 1
 2023-10-20 21:00 UTC | Qualifying
+2023-10-21 17:30 UTC | Sprint Qualifying
 2023-10-21 22:00 UTC | Sprint
 2023-10-22 19:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 19 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
+Round 19 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de la Ciudad de México
 2023-10-27 18:30 UTC | Free Practice 1
+2023-10-27 22:00 UTC | Free Practice 2
+2023-10-28 17:30 UTC | Free Practice 3
 2023-10-28 21:00 UTC | Qualifying
 2023-10-29 20:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 20 | São Paulo Grand Prix | Interlagos Circuit | São Paulo | Sprint: yes
+Round 20 | São Paulo Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: yes | Country: BR | Official: Rolex Grande Prêmio de São Paulo
 2023-11-03 14:30 UTC | Free Practice 1
+2023-11-03 18:00 UTC | Qualifying
+2023-11-04 14:00 UTC | Sprint Qualifying
 2023-11-04 18:30 UTC | Sprint
 2023-11-05 17:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 21 | Las Vegas Grand Prix | Las Vegas Strip Circuit | Paradise, Nevada | Sprint: no
+Round 21 | Las Vegas Grand Prix | Las Vegas Strip Circuit | Paradise, Nevada | Sprint: no | Country: US | Official: Heineken Silver Las Vegas Grand Prix
 2023-11-17 04:30 UTC | Free Practice 1
+2023-11-17 10:30 UTC | Free Practice 2
+2023-11-18 04:30 UTC | Free Practice 3
 2023-11-18 08:00 UTC | Qualifying
 2023-11-19 06:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda RBP
 
-Round 22 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
+Round 22 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: Etihad Airways Abu Dhabi Grand Prix
 2023-11-24 09:30 UTC | Free Practice 1
 2023-11-24 13:00 UTC | Free Practice 2
 2023-11-25 10:30 UTC | Free Practice 3

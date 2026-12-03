@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Brazilian Grand Prix | Autódromo Internacional Nelson Piquet | Jacarepaguá | Sprint: no
-1989-03-26 TBD | Race | Winner: Nigel Mansell | Team: Ferrari
+Round 1 | Brazilian Grand Prix | Autódromo Internacional Nelson Piquet | Jacarepaguá | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1989-03-26 17:00 UTC | Race | Winner: Nigel Mansell | Team: Ferrari | Approx
 
-Round 2 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-1989-04-23 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 2 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio Kronenbourg di San Marino
+1989-04-23 13:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1989-05-07 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1989-05-07 13:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 4 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
-1989-05-28 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 4 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de México
+1989-05-28 20:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 5 | United States Grand Prix | Phoenix Street Circuit | Phoenix, Arizona | Sprint: no
-1989-06-04 TBD | Race | Winner: Alain Prost | Team: McLaren-Honda
+Round 5 | United States Grand Prix | Phoenix Street Circuit | Phoenix, Arizona | Sprint: no | Country: US | Official: Iceberg United States Grand Prix
+1989-06-04 21:00 UTC | Race | Winner: Alain Prost | Team: McLaren-Honda | Approx
 
-Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-1989-06-18 TBD | Race | Winner: Thierry Boutsen | Team: Williams-Renault
+Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Molson du Canada
+1989-06-18 18:00 UTC | Race | Winner: Thierry Boutsen | Team: Williams-Renault | Approx
 
-Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1989-07-09 TBD | Race | Winner: Alain Prost | Team: McLaren-Honda
+Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: Rhône-Poulenc Grand Prix de France
+1989-07-09 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-Honda | Approx
 
-Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1989-07-16 TBD | Race | Winner: Alain Prost | Team: McLaren-Honda
+Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Shell British Grand Prix
+1989-07-16 14:00 UTC | Race | Winner: Alain Prost | Team: McLaren-Honda | Approx
 
-Round 9 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1989-07-30 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 9 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+1989-07-30 12:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 10 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-1989-08-13 TBD | Race | Winner: Nigel Mansell | Team: Ferrari
+Round 10 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Pop 84 Magyar Nagydíj
+1989-08-13 13:00 UTC | Race | Winner: Nigel Mansell | Team: Ferrari | Approx
 
-Round 11 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1989-08-27 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 11 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1989-08-27 13:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1989-09-10 TBD | Race | Winner: Alain Prost | Team: McLaren-Honda
+Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Coca-Cola Gran Premio d'Italia
+1989-09-10 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-Honda | Approx
 
-Round 13 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no
-1989-09-24 TBD | Race | Winner: Gerhard Berger | Team: Ferrari
+Round 13 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no | Country: PT | Official: Grande Prémio de Portugal
+1989-09-24 14:00 UTC | Race | Winner: Gerhard Berger | Team: Ferrari | Approx
 
-Round 14 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: no
-1989-10-01 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 14 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: no | Country: ES | Official: Gran Premio Tio Pepe de España
+1989-10-01 13:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
-1989-10-22 TBD | Race | Winner: Alessandro Nannini | Team: Benetton-Ford
+Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Fuji Television Japanese Grand Prix
+1989-10-22 05:00 UTC | Race | Winner: Alessandro Nannini | Team: Benetton-Ford | Approx
 
-Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no
-1989-11-05 TBD | Race | Winner: Thierry Boutsen | Team: Williams-Renault
+Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no | Country: AU | Official: Foster's Australian Grand Prix
+1989-11-05 03:30 UTC | Race | Winner: Thierry Boutsen | Team: Williams-Renault | Approx

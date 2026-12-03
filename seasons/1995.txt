@@ -3,59 +3,60 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-1995-03-26 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 1 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1995-03-26 17:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 2 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no
-1995-04-09 TBD | Race | Winner: Damon Hill | Team: Williams-Renault
+Round 2 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio Marlboro de la Republica Argentina
+1995-04-09 17:00 UTC | Race | Winner: Damon Hill | Team: Williams-Renault | Approx
 
-Round 3 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-1995-04-30 TBD | Race | Winner: Damon Hill | Team: Williams-Renault
+Round 3 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: 15º Gran Premio di San Marino
+1995-04-30 13:00 UTC | Race | Winner: Damon Hill | Team: Williams-Renault | Approx
 
-Round 4 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
-1995-05-14 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 4 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio Marlboro de España
+1995-05-14 13:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1995-05-28 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1995-05-28 13:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-1995-06-11 TBD | Race | Winner: Jean Alesi | Team: Ferrari
+Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Molson du Canada
+1995-06-11 18:00 UTC | Race | Winner: Jean Alesi | Team: Ferrari | Approx
 
-Round 7 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-1995-07-02 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 7 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Grand Prix de France
+1995-07-02 12:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1995-07-16 TBD | Race | Winner: Johnny Herbert | Team: Benetton-Renault
+Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: British Grand Prix
+1995-07-16 14:00 UTC | Race | Winner: Johnny Herbert | Team: Benetton-Renault | Approx
 
-Round 9 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1995-07-30 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 9 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+1995-07-30 12:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 10 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-1995-08-13 TBD | Race | Winner: Damon Hill | Team: Williams-Renault
+Round 10 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Marlboro Magyar Nagydij
+1995-08-13 13:00 UTC | Race | Winner: Damon Hill | Team: Williams-Renault | Approx
 
-Round 11 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1995-08-27 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 11 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1995-08-27 13:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1995-09-10 TBD | Race | Winner: Johnny Herbert | Team: Benetton-Renault
+Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Pioneer 66º Gran Premio d'Italia
+1995-09-10 13:00 UTC | Race | Winner: Johnny Herbert | Team: Benetton-Renault | Approx
 
-Round 13 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no
-1995-09-24 TBD | Race | Winner: David Coulthard | Team: Williams-Renault
+Round 13 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no | Country: PT | Official: Grande Prémio de Portugal
+1995-09-24 13:00 UTC | Race | Winner: David Coulthard | Team: Williams-Renault | Approx
 
-Round 14 | European Grand Prix | Nürburgring | Nürburg | Sprint: no
-1995-10-01 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 14 | European Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Grand Prix of Europe
+1995-10-01 13:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 15 | Pacific Grand Prix | TI Circuit | Aida | Sprint: no
-1995-10-22 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 15 | Pacific Grand Prix | TI Circuit Aida | Aida | Sprint: no | Country: JP | Official: Pacific Grand Prix
+1995-10-22 05:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 16 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-1995-10-29 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Renault
+Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Fuji Television Japanese Grand Prix
+1995-10-29 05:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Renault | Approx
 
-Round 17 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no
-1995-11-12 TBD | Race | Winner: Damon Hill | Team: Williams-Renault
+Round 17 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no | Country: AU | Official: EDS Australian Grand Prix
+1995-11-12 03:30 UTC | Race | Winner: Damon Hill | Team: Williams-Renault | Approx

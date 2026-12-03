@@ -7,172 +7,199 @@
       "round": 1,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-05-10",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jack Brabham",
         "team": "Cooper-Climax"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix Automobile de Monaco"
     },
     {
       "round": 2,
       "grand_prix": "Indianapolis 500",
       "circuit": "Indianapolis Motor Speedway",
-      "location": "Speedway",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-05-30",
-          "time": null
+          "time": "19:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Rodger Ward",
         "team": "Watson-Offenhauser"
-      }
+      },
+      "country": "US",
+      "official_name": "Indianapolis 500"
     },
     {
       "round": 3,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-05-31",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jo Bonnier",
         "team": "BRM"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 4,
       "grand_prix": "French Grand Prix",
       "circuit": "Reims-Gueux",
-      "location": "Gueux",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-07-05",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Tony Brooks",
         "team": "Ferrari"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de l'ACF"
     },
     {
       "round": 5,
       "grand_prix": "British Grand Prix",
       "circuit": "Aintree Motor Racing Circuit",
-      "location": "Merseyside",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-07-18",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jack Brabham",
         "team": "Cooper-Climax"
-      }
+      },
+      "country": "GB",
+      "official_name": "RAC British Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "German Grand Prix",
       "circuit": "AVUS",
-      "location": "Berlin",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-08-02",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Tony Brooks",
         "team": "Ferrari"
-      }
+      },
+      "country": "DE",
+      "official_name": "Grosser Preis von Deutschland"
     },
     {
       "round": 7,
       "grand_prix": "Portuguese Grand Prix",
       "circuit": "Monsanto Park Circuit",
-      "location": "Lisbon",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-08-23",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Stirling Moss",
         "team": "Cooper-Climax"
-      }
+      },
+      "country": "PT",
+      "official_name": "Portuguese Grand Prix"
     },
     {
       "round": 8,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "circuit": "Autodromo di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-09-13",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Stirling Moss",
         "team": "Cooper-Climax"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia"
     },
     {
       "round": 9,
       "grand_prix": "United States Grand Prix",
       "circuit": "Sebring International Raceway",
-      "location": "Highlands County, Florida",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1959-12-12",
-          "time": null
+          "time": "19:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Bruce McLaren",
         "team": "Cooper-Climax"
-      }
+      },
+      "country": "US",
+      "official_name": "Grand Prix of the United States"
     }
   ]
 }

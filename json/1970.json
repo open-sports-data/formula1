@@ -7,248 +7,287 @@
       "round": 1,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "Midrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-03-07",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jack Brabham",
         "team": "Brabham-Ford"
-      }
+      },
+      "country": "ZA",
+      "official_name": "Fourth AA Grand Prix of South Africa"
     },
     {
       "round": 2,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuito Permanente del Jarama",
-      "location": "Madrid",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-04-19",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "March-Ford"
-      }
+      },
+      "country": "ES",
+      "official_name": "Gran Premio de España"
     },
     {
       "round": 3,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-05-10",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jochen Rindt",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 4,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-06-07",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Pedro Rodríguez",
         "team": "BRM"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grand Prix de Belgique"
     },
     {
       "round": 5,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Park Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-06-21",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jochen Rindt",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 6,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit de Charade",
-      "location": "Clermont-Ferrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-07-05",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jochen Rindt",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de France"
     },
     {
       "round": 7,
       "grand_prix": "British Grand Prix",
       "circuit": "Brands Hatch",
-      "location": "West Kingsdown",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-07-18",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jochen Rindt",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "GB",
+      "official_name": "RAC British Grand Prix"
     },
     {
       "round": 8,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "Hockenheim",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-08-02",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jochen Rindt",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 9,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Österreichring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-08-16",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jacky Ickx",
         "team": "Ferrari"
-      }
+      },
+      "country": "AT",
+      "official_name": "Großer Preis von Österreich"
     },
     {
       "round": 10,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-09-06",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Clay Regazzoni",
         "team": "Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia"
     },
     {
       "round": 11,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Mont-Tremblant",
-      "location": "Mont-Tremblant",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-09-20",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jacky Ickx",
         "team": "Ferrari"
-      }
+      },
+      "country": "CA",
+      "official_name": "Player's Grand Prix Canada"
     },
     {
       "round": 12,
       "grand_prix": "United States Grand Prix",
-      "circuit": "Watkins Glen International",
-      "location": "New York",
+      "circuit": "Watkins Glen Grand Prix Race Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-10-04",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Emerson Fittipaldi",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "United States Grand Prix"
     },
     {
       "round": 13,
       "grand_prix": "Mexican Grand Prix",
       "circuit": "Autódromo Magdalena Mixhuca",
-      "location": "Mexico City",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1970-10-25",
-          "time": null
+          "time": "20:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jacky Ickx",
         "team": "Ferrari"
-      }
+      },
+      "country": "MX",
+      "official_name": "Mexican Grand Prix"
     }
   ]
 }

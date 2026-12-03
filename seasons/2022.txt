@@ -3,98 +3,162 @@
 # Sources: race dates, results and session times compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, results and session times where published. FP2/FP3 are missing for many Grands Prix (Wikipedia does not state them); Japan 2022 has no session times at all.
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Gulf Air Bahrain Grand Prix
 2022-03-18 12:00 UTC | Free Practice 1
+2022-03-18 15:00 UTC | Free Practice 2
+2022-03-19 12:00 UTC | Free Practice 3
 2022-03-19 15:00 UTC | Qualifying
 2022-03-20 15:00 UTC | Race | Winner: Charles Leclerc | Team: Ferrari
 
-Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: no
+Round 2 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: no | Country: SA | Official: STC Saudi Arabian Grand Prix
+2022-03-25 14:00 UTC | Free Practice 1
+2022-03-25 17:00 UTC | Free Practice 2
+2022-03-26 14:00 UTC | Free Practice 3
 2022-03-26 17:00 UTC | Qualifying
-2022-03-27 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+2022-03-27 17:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2022-04-10 TBD | Race | Winner: Charles Leclerc | Team: Ferrari
+Round 3 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: Heineken Australian Grand Prix
+2022-04-08 03:00 UTC | Free Practice 1
+2022-04-08 06:00 UTC | Free Practice 2
+2022-04-09 03:00 UTC | Free Practice 3
+2022-04-09 06:00 UTC | Qualifying
+2022-04-10 05:00 UTC | Race | Winner: Charles Leclerc | Team: Ferrari
 
-Round 4 | Emilia Romagna Grand Prix | Imola Circuit | Imola | Sprint: no
-2022-04-22 10:30 UTC | Free Practice 2
+Round 4 | Emilia Romagna Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: yes | Country: IT | Official: Rolex Gran Premio del Made in Italy e dell'Emilia-Romagna
 2022-04-22 11:30 UTC | Free Practice 1
-2022-04-23 15:00 UTC | Qualifying
+2022-04-22 15:00 UTC | Qualifying
+2022-04-23 10:30 UTC | Free Practice 2
+2022-04-23 14:30 UTC | Sprint
 2022-04-24 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 5 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: no
+Round 5 | Miami Grand Prix | Miami International Autodrome | Miami Gardens, Florida | Sprint: no | Country: US | Official: Crypto.com Miami Grand Prix
 2022-05-06 18:30 UTC | Free Practice 1
 2022-05-06 21:30 UTC | Free Practice 2
 2022-05-07 17:00 UTC | Free Practice 3
 2022-05-07 20:00 UTC | Qualifying
-2022-05-08 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+2022-05-08 19:30 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
+Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: Pirelli Gran Premio de España
 2022-05-20 12:00 UTC | Free Practice 1
 2022-05-20 15:00 UTC | Free Practice 2
 2022-05-21 11:00 UTC | Free Practice 3
 2022-05-21 14:00 UTC | Qualifying
 2022-05-22 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 7 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: no
+Round 7 | Monaco Grand Prix | Circuit de Monaco | Monaco | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2022-05-27 12:00 UTC | Free Practice 1
+2022-05-27 15:00 UTC | Free Practice 2
+2022-05-28 11:00 UTC | Free Practice 3
 2022-05-28 14:00 UTC | Qualifying
-2022-05-29 TBD | Race | Winner: Sergio Pérez | Team: Red Bull Racing-RBPT
+2022-05-29 13:00 UTC | Race | Winner: Sergio Pérez | Team: Red Bull Racing-RBPT
 
-Round 8 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no
-2022-06-12 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 8 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no | Country: AZ | Official: Azerbaijan Grand Prix
+2022-06-10 11:00 UTC | Free Practice 1
+2022-06-10 14:00 UTC | Free Practice 2
+2022-06-11 11:00 UTC | Free Practice 3
+2022-06-11 14:15 UTC | Qualifying
+2022-06-12 11:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 9 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
+Round 9 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: AWS Grand Prix du Canada
 2022-06-17 18:00 UTC | Free Practice 1
 2022-06-17 21:00 UTC | Free Practice 2
+2022-06-18 17:00 UTC | Free Practice 3
 2022-06-18 20:00 UTC | Qualifying
 2022-06-19 18:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: British Grand Prix
 2022-07-01 12:00 UTC | Free Practice 1
+2022-07-01 15:00 UTC | Free Practice 2
 2022-07-02 11:00 UTC | Free Practice 3
 2022-07-02 14:00 UTC | Qualifying
 2022-07-03 14:00 UTC | Race | Winner: Carlos Sainz Jr. | Team: Ferrari
 
-Round 11 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2022-07-10 TBD | Race | Winner: Charles Leclerc | Team: Ferrari
+Round 11 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: yes | Country: AT | Official: Rolex Großer Preis von Österreich
+2022-07-08 11:30 UTC | Free Practice 1
+2022-07-08 15:00 UTC | Qualifying
+2022-07-09 10:30 UTC | Free Practice 2
+2022-07-09 14:30 UTC | Sprint
+2022-07-10 13:00 UTC | Race | Winner: Charles Leclerc | Team: Ferrari
 
-Round 12 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-2022-07-24 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 12 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: Lenovo Grand Prix de France
+2022-07-22 12:00 UTC | Free Practice 1
+2022-07-22 15:00 UTC | Free Practice 2
+2022-07-23 11:00 UTC | Free Practice 3
+2022-07-23 14:00 UTC | Qualifying
+2022-07-24 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
+Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Aramco Magyar Nagydíj
 2022-07-29 12:00 UTC | Free Practice 1
+2022-07-29 15:00 UTC | Free Practice 2
 2022-07-30 11:00 UTC | Free Practice 3
 2022-07-30 14:00 UTC | Qualifying
 2022-07-31 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 14 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2022-08-28 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 14 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Rolex Belgian Grand Prix
+2022-08-26 12:00 UTC | Free Practice 1
+2022-08-26 15:00 UTC | Free Practice 2
+2022-08-27 11:00 UTC | Free Practice 3
+2022-08-27 14:00 UTC | Qualifying
+2022-08-28 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 15 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-2022-09-04 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 15 | Dutch Grand Prix | CM.com Circuit Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Heineken Dutch Grand Prix
+2022-09-02 10:30 UTC | Free Practice 1
+2022-09-02 14:00 UTC | Free Practice 2
+2022-09-03 10:00 UTC | Free Practice 3
+2022-09-03 13:00 UTC | Qualifying
+2022-09-04 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 16 | Italian Grand Prix | Monza Circuit | Monza | Sprint: no
-2022-09-11 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 16 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Pirelli Gran Premio d'Italia
+2022-09-09 12:00 UTC | Free Practice 1
+2022-09-09 15:00 UTC | Free Practice 2
+2022-09-10 11:00 UTC | Free Practice 3
+2022-09-10 14:00 UTC | Qualifying
+2022-09-11 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 17 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2022-10-02 TBD | Race | Winner: Sergio Pérez | Team: Red Bull Racing-RBPT
+Round 17 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: Singapore Airlines Singapore Grand Prix
+2022-09-30 10:00 UTC | Free Practice 1
+2022-09-30 13:00 UTC | Free Practice 2
+2022-10-01 10:00 UTC | Free Practice 3
+2022-10-01 13:00 UTC | Qualifying
+2022-10-02 12:00 UTC | Race | Winner: Sergio Pérez | Team: Red Bull Racing-RBPT
 
-Round 18 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
-2022-10-09 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 18 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Honda Japanese Grand Prix
+2022-10-07 03:00 UTC | Free Practice 1
+2022-10-07 06:00 UTC | Free Practice 2
+2022-10-08 03:00 UTC | Free Practice 3
+2022-10-08 06:00 UTC | Qualifying
+2022-10-09 05:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 19 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
-2022-10-23 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 19 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: Aramco United States Grand Prix
+2022-10-21 19:00 UTC | Free Practice 1
+2022-10-21 22:00 UTC | Free Practice 2
+2022-10-22 19:00 UTC | Free Practice 3
+2022-10-22 22:00 UTC | Qualifying
+2022-10-23 19:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 20 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
-2022-10-30 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 20 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de la Ciudad de México
+2022-10-28 18:00 UTC | Free Practice 1
+2022-10-28 21:00 UTC | Free Practice 2
+2022-10-29 17:00 UTC | Free Practice 3
+2022-10-29 20:00 UTC | Qualifying
+2022-10-30 20:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
 
-Round 21 | São Paulo Grand Prix | Interlagos Circuit | São Paulo | Sprint: no
-2022-11-13 TBD | Race | Winner: George Russell | Team: Mercedes
+Round 21 | São Paulo Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: yes | Country: BR | Official: Heineken Grande Prêmio de São Paulo
+2022-11-11 15:30 UTC | Free Practice 1
+2022-11-11 19:00 UTC | Qualifying
+2022-11-12 15:30 UTC | Free Practice 2
+2022-11-12 19:30 UTC | Sprint
+2022-11-13 18:00 UTC | Race | Winner: George Russell | Team: Mercedes
 
-Round 22 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2022-11-20 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT
+Round 22 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: Etihad Airways Abu Dhabi Grand Prix
+2022-11-18 10:00 UTC | Free Practice 1
+2022-11-18 13:00 UTC | Free Practice 2
+2022-11-19 10:30 UTC | Free Practice 3
+2022-11-19 14:00 UTC | Qualifying
+2022-11-20 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-RBPT

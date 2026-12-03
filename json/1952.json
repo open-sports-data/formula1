@@ -7,153 +7,177 @@
       "round": 1,
       "grand_prix": "Swiss Grand Prix",
       "circuit": "Circuit Bremgarten",
-      "location": "Bern",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1952-05-18",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Piero Taruffi",
         "team": "Ferrari"
-      }
+      },
+      "country": "CH",
+      "official_name": "Großer Preis der Schweiz"
     },
     {
       "round": 2,
       "grand_prix": "Indianapolis 500",
       "circuit": "Indianapolis Motor Speedway",
-      "location": "Speedway",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1952-05-30",
-          "time": null
+          "time": "19:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Troy Ruttman",
         "team": "Kuzma-Offenhauser"
-      }
+      },
+      "country": "US",
+      "official_name": "Indianapolis 500"
     },
     {
       "round": 3,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1952-06-22",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alberto Ascari",
         "team": "Ferrari"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grand Prix de Belgique"
     },
     {
       "round": 4,
       "grand_prix": "French Grand Prix",
       "circuit": "Rouen-Les-Essarts",
-      "location": "Orival",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1952-07-06",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alberto Ascari",
         "team": "Ferrari"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de l'ACF"
     },
     {
       "round": 5,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1952-07-19",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alberto Ascari",
         "team": "Ferrari"
-      }
+      },
+      "country": "GB",
+      "official_name": "RAC British Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "Nürburg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1952-08-03",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alberto Ascari",
         "team": "Ferrari"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 7,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1952-08-17",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alberto Ascari",
         "team": "Ferrari"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 8,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "circuit": "Autodromo di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1952-09-07",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alberto Ascari",
         "team": "Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "GRAN PREMIO D'ITALIA"
     }
   ]
 }

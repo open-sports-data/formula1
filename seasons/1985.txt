@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Brazilian Grand Prix | Autodromo Jacarepaguá | Rio de Janeiro | Sprint: no
-1985-04-07 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 1 | Brazilian Grand Prix | Autódromo de Jacarepaguá | Rio de Janeiro | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1985-04-07 17:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 2 | Portuguese Grand Prix | Autódromo do Estoril | Cascais | Sprint: no
-1985-04-21 TBD | Race | Winner: Ayrton Senna | Team: Lotus-Renault
+Round 2 | Portuguese Grand Prix | Autódromo do Estoril | Cascais | Sprint: no | Country: PT | Official: 14º Grande Prémio de Portugal
+1985-04-21 13:00 UTC | Race | Winner: Ayrton Senna | Team: Lotus-Renault | Approx
 
-Round 3 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no
-1985-05-05 TBD | Race | Winner: Elio de Angelis | Team: Lotus-Renault
+Round 3 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no | Country: IT | Official: San Marino Grand Prix
+1985-05-05 13:00 UTC | Race | Winner: Elio de Angelis | Team: Lotus-Renault | Approx
 
-Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1985-05-19 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1985-05-19 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 5 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no
-1985-06-16 TBD | Race | Winner: Michele Alboreto | Team: Ferrari
+Round 5 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no | Country: CA | Official: Grand Prix Labatt du Canada
+1985-06-16 18:00 UTC | Race | Winner: Michele Alboreto | Team: Ferrari | Approx
 
-Round 6 | Detroit Grand Prix | Detroit Street Circuit | Downtown Detroit, Michigan | Sprint: no
-1985-06-23 TBD | Race | Winner: Keke Rosberg | Team: Williams-Honda
+Round 6 | Detroit Grand Prix | Detroit Street Circuit | Downtown Detroit, Michigan | Sprint: no | Country: US | Official: Detroit Grand Prix
+1985-06-23 18:00 UTC | Race | Winner: Keke Rosberg | Team: Williams-Honda | Approx
 
-Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1985-07-07 TBD | Race | Winner: Nelson Piquet | Team: Brabham-BMW
+Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: Grand Prix de France
+1985-07-07 13:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-BMW | Approx
 
-Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1985-07-21 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Marlboro British Grand Prix
+1985-07-21 14:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 9 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1985-08-04 TBD | Race | Winner: Michele Alboreto | Team: Ferrari
+Round 9 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1985-08-04 12:00 UTC | Race | Winner: Michele Alboreto | Team: Ferrari | Approx
 
-Round 10 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1985-08-18 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 10 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Holiday Großer Preis von Osterreich
+1985-08-18 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 11 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1985-08-25 TBD | Race | Winner: Niki Lauda | Team: McLaren-TAG
+Round 11 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1985-08-25 13:00 UTC | Race | Winner: Niki Lauda | Team: McLaren-TAG | Approx
 
-Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1985-09-08 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1985-09-08 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1985-09-15 TBD | Race | Winner: Ayrton Senna | Team: Lotus-Renault
+Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Belgian Grand Prix
+1985-09-15 13:00 UTC | Race | Winner: Ayrton Senna | Team: Lotus-Renault | Approx
 
-Round 14 | European Grand Prix | Brands Hatch | Kent | Sprint: no
-1985-10-06 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+Round 14 | European Grand Prix | Brands Hatch | Kent | Sprint: no | Country: GB | Official: Shell Oils Grand Prix of Europe
+1985-10-06 13:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Honda | Approx
 
-Round 15 | South African Grand Prix | Kyalami Circuit | Midrand | Sprint: no
-1985-10-19 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+Round 15 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Southern Sun Hotels South African Grand Prix
+1985-10-19 12:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Honda | Approx
 
-Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no
-1985-11-03 TBD | Race | Winner: Keke Rosberg | Team: Williams-Honda
+Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no | Country: AU | Official: Mitsubishi Australian Grand Prix
+1985-11-03 03:30 UTC | Race | Winner: Keke Rosberg | Team: Williams-Honda | Approx

@@ -3,62 +3,63 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2008-03-16 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2008 Formula 1 ING Australian Grand Prix
+2008-03-16 04:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2008-03-23 TBD | Race | Winner: Kimi Räikkönen | Team: Ferrari
+Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: 2008 Formula 1 Petronas Malaysian Grand Prix
+2008-03-23 07:00 UTC | Race | Winner: Kimi Räikkönen | Team: Ferrari | Approx
 
-Round 3 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2008-04-06 TBD | Race | Winner: Felipe Massa | Team: Ferrari
+Round 3 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: 2008 Formula 1 Gulf Air Bahrain Grand Prix
+2008-04-06 15:00 UTC | Race | Winner: Felipe Massa | Team: Ferrari | Approx
 
-Round 4 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-2008-04-27 TBD | Race | Winner: Kimi Räikkönen | Team: Ferrari
+Round 4 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio de España Telefónica
+2008-04-27 13:00 UTC | Race | Winner: Kimi Räikkönen | Team: Ferrari | Approx
 
-Round 5 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no
-2008-05-11 TBD | Race | Winner: Felipe Massa | Team: Ferrari
+Round 5 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no | Country: TR | Official: 2008 Formula 1 Petrol Ofisi Turkish Grand Prix
+2008-05-11 12:00 UTC | Race | Winner: Felipe Massa | Team: Ferrari | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2008-05-25 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2008-05-25 13:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2008-06-08 TBD | Race | Winner: Robert Kubica | Team: BMW Sauber
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2008-06-08 18:00 UTC | Race | Winner: Robert Kubica | Team: BMW Sauber | Approx
 
-Round 8 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-2008-06-22 TBD | Race | Winner: Felipe Massa | Team: Ferrari
+Round 8 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Grand Prix de France
+2008-06-22 12:00 UTC | Race | Winner: Felipe Massa | Team: Ferrari | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2008-07-06 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2008 Formula 1 Santander British Grand Prix
+2008-07-06 14:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2008-07-20 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Preis Santander von Deutschland
+2008-07-20 12:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2008-08-03 TBD | Race | Winner: Heikki Kovalainen | Team: McLaren-Mercedes
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: ING Magyar Nagydíj
+2008-08-03 13:00 UTC | Race | Winner: Heikki Kovalainen | Team: McLaren-Mercedes | Approx
 
-Round 12 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: no
-2008-08-24 TBD | Race | Winner: Felipe Massa | Team: Ferrari
+Round 12 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: no | Country: ES | Official: 2008 Formula 1 Telefónica Grand Prix of Europe
+2008-08-24 12:00 UTC | Race | Winner: Felipe Massa | Team: Ferrari | Approx
 
-Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2008-09-07 TBD | Race | Winner: Felipe Massa | Team: Ferrari
+Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2008 Formula 1 ING Belgian Grand Prix
+2008-09-07 13:00 UTC | Race | Winner: Felipe Massa | Team: Ferrari | Approx
 
-Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2008-09-14 TBD | Race | Winner: Sebastian Vettel | Team: Toro Rosso-Ferrari
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Santander D'Italia
+2008-09-14 13:00 UTC | Race | Winner: Sebastian Vettel | Team: Toro Rosso-Ferrari | Approx
 
-Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2008-09-28 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: 2008 Formula 1 SingTel Singapore Grand Prix
+2008-09-28 12:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 16 | Japanese Grand Prix | Fuji Speedway | Oyama, Shizuoka | Sprint: no
-2008-10-12 TBD | Race | Winner: Fernando Alonso | Team: Renault
+Round 16 | Japanese Grand Prix | Fuji Speedway | Oyama, Shizuoka | Sprint: no | Country: JP | Official: 2008 Formula 1 Fuji Television Japanese Grand Prix
+2008-10-12 05:00 UTC | Race | Winner: Fernando Alonso | Team: Renault | Approx
 
-Round 17 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2008-10-19 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 17 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: 2008 Formula 1 Sinopec Chinese Grand Prix
+2008-10-19 07:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 18 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2008-11-02 TBD | Race | Winner: Felipe Massa | Team: Ferrari
+Round 18 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+2008-11-02 16:00 UTC | Race | Winner: Felipe Massa | Team: Ferrari | Approx

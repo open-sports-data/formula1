@@ -3,44 +3,45 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no
-1972-01-23 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio de la Republica Argentina
+1972-01-23 17:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 2 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1972-03-04 TBD | Race | Winner: Denny Hulme | Team: McLaren-Ford
+Round 2 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Sixth AA Grand Prix of South Africa
+1972-03-04 12:00 UTC | Race | Winner: Denny Hulme | Team: McLaren-Ford | Approx
 
-Round 3 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no
-1972-05-01 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 3 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no | Country: ES | Official: Gran Premio de España
+1972-05-01 13:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1972-05-14 TBD | Race | Winner: Jean-Pierre Beltoise | Team: BRM
+Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1972-05-14 14:00 UTC | Race | Winner: Jean-Pierre Beltoise | Team: BRM | Approx
 
-Round 5 | Belgian Grand Prix | Nivelles-Baulers | Nivelles | Sprint: no
-1972-06-04 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 5 | Belgian Grand Prix | Nivelles-Baulers | Nivelles | Sprint: no | Country: BE | Official: Belgian Grand Prix
+1972-06-04 13:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 6 | French Grand Prix | Circuit de Charade | Clermont-Ferrand | Sprint: no
-1972-07-02 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 6 | French Grand Prix | Circuit de Charade | Clermont-Ferrand | Sprint: no | Country: FR | Official: French Grand Prix
+1972-07-02 13:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 7 | British Grand Prix | Brands Hatch | Kent | Sprint: no
-1972-07-15 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 7 | British Grand Prix | Brands Hatch | Kent | Sprint: no | Country: GB | Official: John Player Grand Prix
+1972-07-15 13:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 8 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1972-07-30 TBD | Race | Winner: Jacky Ickx | Team: Ferrari
+Round 8 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: German Grand Prix
+1972-07-30 13:00 UTC | Race | Winner: Jacky Ickx | Team: Ferrari | Approx
 
-Round 9 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1972-08-13 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 9 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Großer Preis von Osterreich
+1972-08-13 14:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1972-09-10 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: 43º Gran Premio d'Italia
+1972-09-10 13:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 11 | Canadian Grand Prix | Mosport Park | Bowmanville | Sprint: no
-1972-09-24 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 11 | Canadian Grand Prix | Mosport Park | Bowmanville | Sprint: no | Country: CA | Official: Labatt's Grand Prix of Canada
+1972-09-24 18:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 12 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1972-10-08 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 12 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1972-10-08 18:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx

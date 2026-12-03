@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Brazilian Grand Prix | Autódromo de Jacarepaguá | Rio de Janeiro | Sprint: no
-1986-03-23 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+Round 1 | Brazilian Grand Prix | Autódromo de Jacarepaguá | Rio de Janeiro | Sprint: no | Country: BR | Official: 15º Grande Premio Brasil de Fórmula 1
+1986-03-23 17:00 UTC | Race | Winner: Nelson Piquet | Team: Williams-Honda | Approx
 
-Round 2 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: no
-1986-04-13 TBD | Race | Winner: Ayrton Senna | Team: Lotus-Renault
+Round 2 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: no | Country: ES | Official: Gran Premio Tio Pepe de España
+1986-04-13 12:00 UTC | Race | Winner: Ayrton Senna | Team: Lotus-Renault | Approx
 
-Round 3 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no
-1986-04-27 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 3 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no | Country: IT | Official: 6º Gran Premio di San Marino
+1986-04-27 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1986-05-11 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile de Monaco
+1986-05-11 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1986-05-25 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Belgian Grand Prix
+1986-05-25 13:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Honda | Approx
 
-Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no
-1986-06-15 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+1986-06-15 18:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Honda | Approx
 
-Round 7 | Detroit Grand Prix | Detroit Street Circuit | Downtown Detroit, Michigan | Sprint: no
-1986-06-22 TBD | Race | Winner: Ayrton Senna | Team: Lotus-Renault
+Round 7 | Detroit Grand Prix | Detroit Street Circuit | Downtown Detroit, Michigan | Sprint: no | Country: US | Official: Detroit Grand Prix
+1986-06-22 18:00 UTC | Race | Winner: Ayrton Senna | Team: Lotus-Renault | Approx
 
-Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1986-07-06 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: Grand Prix de France
+1986-07-06 13:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Honda | Approx
 
-Round 9 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no
-1986-07-13 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+Round 9 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no | Country: GB | Official: Shell Oils British Grand Prix
+1986-07-13 13:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Honda | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1986-07-27 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1986-07-27 12:00 UTC | Race | Winner: Nelson Piquet | Team: Williams-Honda | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-1986-08-10 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Magyar Nagydíj
+1986-08-10 13:00 UTC | Race | Winner: Nelson Piquet | Team: Williams-Honda | Approx
 
-Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1986-08-17 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Großer Preis von Osterreich
+1986-08-17 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1986-09-07 TBD | Race | Winner: Nelson Piquet | Team: Williams-Honda
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: 57º Gran Premio d'Italia
+1986-09-07 13:00 UTC | Race | Winner: Nelson Piquet | Team: Williams-Honda | Approx
 
-Round 14 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no
-1986-09-21 TBD | Race | Winner: Nigel Mansell | Team: Williams-Honda
+Round 14 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no | Country: PT | Official: 15º Grande Prémio de Portugal
+1986-09-21 13:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Honda | Approx
 
-Round 15 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
-1986-10-12 TBD | Race | Winner: Gerhard Berger | Team: Benetton-BMW
+Round 15 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de Mexico
+1986-10-12 20:00 UTC | Race | Winner: Gerhard Berger | Team: Benetton-BMW | Approx
 
-Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no
-1986-10-26 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no | Country: AU | Official: Foster's Australian Grand Prix
+1986-10-26 03:30 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx

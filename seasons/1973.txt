@@ -3,53 +3,54 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no
-1973-01-28 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio de la Republica Argentina
+1973-01-28 17:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 2 | Brazilian Grand Prix | Autodromo de Interlagos | São Paulo | Sprint: no
-1973-02-11 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 2 | Brazilian Grand Prix | Autódromo de Interlagos | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1973-02-11 17:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1973-03-03 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Seventh AA Grand Prix of South Africa
+1973-03-03 12:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 4 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Sprint: no
-1973-04-29 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 4 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Sprint: no | Country: ES | Official: Spanish Grand Prix
+1973-04-29 13:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 5 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
-1973-05-20 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 5 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no | Country: BE | Official: GROTE PRIJS VAN BELGIE
+1973-05-20 13:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1973-06-03 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1973-06-03 14:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 7 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no
-1973-06-17 TBD | Race | Winner: Denny Hulme | Team: McLaren-Ford
+Round 7 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no | Country: SE | Official: Hitachi Grand Prix of Sweden
+1973-06-17 13:00 UTC | Race | Winner: Denny Hulme | Team: McLaren-Ford | Approx
 
-Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1973-07-01 TBD | Race | Winner: Ronnie Peterson | Team: Lotus-Ford
+Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: French Grand Prix
+1973-07-01 14:00 UTC | Race | Winner: Ronnie Peterson | Team: Lotus-Ford | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1973-07-14 TBD | Race | Winner: Peter Revson | Team: McLaren-Ford
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: John Player Grand Prix
+1973-07-14 14:00 UTC | Race | Winner: Peter Revson | Team: McLaren-Ford | Approx
 
-Round 10 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1973-07-29 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 10 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grand Prix Zandvoort
+1973-07-29 14:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 11 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1973-08-05 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 11 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1973-08-05 13:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1973-08-19 TBD | Race | Winner: Ronnie Peterson | Team: Lotus-Ford
+Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Memphis Großer Preis von Osterreich
+1973-08-19 14:00 UTC | Race | Winner: Ronnie Peterson | Team: Lotus-Ford | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1973-09-09 TBD | Race | Winner: Ronnie Peterson | Team: Lotus-Ford
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: 44º Gran Premio d'Italia
+1973-09-09 13:00 UTC | Race | Winner: Ronnie Peterson | Team: Lotus-Ford | Approx
 
-Round 14 | Canadian Grand Prix | Mosport Park | Bowmanville | Sprint: no
-1973-09-23 TBD | Race | Winner: Peter Revson | Team: McLaren-Ford
+Round 14 | Canadian Grand Prix | Mosport Park | Bowmanville | Sprint: no | Country: CA | Official: Labatt's Grand Prix of Canada
+1973-09-23 18:00 UTC | Race | Winner: Peter Revson | Team: McLaren-Ford | Approx
 
-Round 15 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1973-10-07 TBD | Race | Winner: Ronnie Peterson | Team: Lotus-Ford
+Round 15 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1973-10-07 18:00 UTC | Race | Winner: Ronnie Peterson | Team: Lotus-Ford | Approx

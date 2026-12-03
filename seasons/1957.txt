@@ -3,32 +3,33 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no
-1957-01-13 TBD | Race | Winner: Juan Manuel Fangio | Team: Maserati
+Round 1 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio de la Republica Argentina
+1957-01-13 17:00 UTC | Race | Winner: Juan Manuel Fangio | Team: Maserati | Approx
 
-Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1957-05-19 TBD | Race | Winner: Juan Manuel Fangio | Team: Maserati
+Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile de Monaco
+1957-05-19 14:00 UTC | Race | Winner: Juan Manuel Fangio | Team: Maserati | Approx
 
-Round 3 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no
-1957-05-30 TBD | Race | Winner: Sam Hanks | Team: Salih-Offenhauser
+Round 3 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: Indianapolis 500
+1957-05-30 19:00 UTC | Race | Winner: Sam Hanks | Team: Salih-Offenhauser | Approx
 
-Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no
-1957-07-07 TBD | Race | Winner: Juan Manuel Fangio | Team: Maserati
+Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no | Country: FR | Official: Grand Prix de l'ACF
+1957-07-07 13:00 UTC | Race | Winner: Juan Manuel Fangio | Team: Maserati | Approx
 
-Round 5 | British Grand Prix | Aintree Motor Racing Circuit | Merseyside | Sprint: no
-1957-07-20 TBD | Race | Winner: Tony Brooks Stirling Moss | Team: Vanwall
+Round 5 | British Grand Prix | Aintree Motor Racing Circuit | Merseyside | Sprint: no | Country: GB | Official: Grand Prix d'Europe incorporating the 10th RAC British Grand Prix
+1957-07-20 13:00 UTC | Race | Winner: Tony Brooks Stirling Moss | Team: Vanwall | Approx
 
-Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1957-08-04 TBD | Race | Winner: Juan Manuel Fangio | Team: Maserati
+Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1957-08-04 13:00 UTC | Race | Winner: Juan Manuel Fangio | Team: Maserati | Approx
 
-Round 7 | Pescara Grand Prix | Pescara Circuit | Pescara | Sprint: no
-1957-08-18 TBD | Race | Winner: Stirling Moss | Team: Vanwall
+Round 7 | Pescara Grand Prix | Pescara Circuit | Pescara | Sprint: no | Country: IT | Official: Circuito di Pescara
+1957-08-18 13:00 UTC | Race | Winner: Stirling Moss | Team: Vanwall | Approx
 
-Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1957-09-08 TBD | Race | Winner: Stirling Moss | Team: Vanwall
+Round 8 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1957-09-08 14:00 UTC | Race | Winner: Stirling Moss | Team: Vanwall | Approx

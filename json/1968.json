@@ -7,229 +7,265 @@
       "round": 1,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "Midrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-01-01",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jim Clark",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "ZA",
+      "official_name": "AA Grand Prix of South Africa"
     },
     {
       "round": 2,
       "grand_prix": "Spanish Grand Prix",
-      "circuit": "Circuito Permanente Del Jarama",
-      "location": "Madrid",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-05-12",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Graham Hill",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "ES",
+      "official_name": "Gran Premio de España"
     },
     {
       "round": 3,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-05-26",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Graham Hill",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix Automobile de Monaco"
     },
     {
       "round": 4,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-06-09",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Bruce McLaren",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grand Prix de Belgique"
     },
     {
       "round": 5,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-06-23",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "Matra-Ford"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 6,
       "grand_prix": "French Grand Prix",
       "circuit": "Rouen-Les-Essarts",
-      "location": "Orival",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-07-07",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jacky Ickx",
         "team": "Ferrari"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de France"
     },
     {
       "round": 7,
       "grand_prix": "British Grand Prix",
       "circuit": "Brands Hatch",
-      "location": "West Kingsdown",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-07-20",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jo Siffert",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "GB",
+      "official_name": "RAC British Grand Prix"
     },
     {
       "round": 8,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "Nürburg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-08-04",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "Matra-Ford"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland<br />XXVIII Grand Prix d'Europe"
     },
     {
       "round": 9,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-09-08",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Denny Hulme",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia"
     },
     {
       "round": 10,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Mont-Tremblant",
-      "location": "Mont-Tremblant",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-09-22",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Denny Hulme",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "CA",
+      "official_name": "Player's Grand Prix"
     },
     {
       "round": 11,
       "grand_prix": "United States Grand Prix",
-      "circuit": "Watkins Glen International",
-      "location": "New York",
+      "circuit": "Watkins Glen Grand Prix Race Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-10-06",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "Matra-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "United States Grand Prix"
     },
     {
       "round": 12,
       "grand_prix": "Mexican Grand Prix",
-      "circuit": "Magdalena Mixhuca",
-      "location": "Mexico City",
+      "circuit": "Autódromo Magdalena Mixhuca",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1968-11-03",
-          "time": null
+          "time": "20:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Graham Hill",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "MX",
+      "official_name": "Gran Premio de Mexico"
     }
   ]
 }

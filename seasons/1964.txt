@@ -3,38 +3,39 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1964-05-10 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 1 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1964-05-10 14:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 2 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1964-05-24 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 2 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1964-05-24 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1964-06-14 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1964-06-14 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no
-1964-06-28 TBD | Race | Winner: Dan Gurney | Team: Brabham-Climax
+Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no | Country: FR | Official: Grand Prix de l'A.C.F
+1964-06-28 13:00 UTC | Race | Winner: Dan Gurney | Team: Brabham-Climax | Approx
 
-Round 5 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no
-1964-07-11 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 5 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1964-07-11 13:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1964-08-02 TBD | Race | Winner: John Surtees | Team: Ferrari
+Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Grosser Preis von Deutschland
+1964-08-02 13:00 UTC | Race | Winner: John Surtees | Team: Ferrari | Approx
 
-Round 7 | Austrian Grand Prix | Zeltweg Air Base | Styria | Sprint: no
-1964-08-23 TBD | Race | Winner: Lorenzo Bandini | Team: Ferrari
+Round 7 | Austrian Grand Prix | Zeltweg Air Base | Styria | Sprint: no | Country: AT | Official: Großer Preis von Österreich
+1964-08-23 13:00 UTC | Race | Winner: Lorenzo Bandini | Team: Ferrari | Approx
 
-Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1964-09-06 TBD | Race | Winner: John Surtees | Team: Ferrari
+Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1964-09-06 14:00 UTC | Race | Winner: John Surtees | Team: Ferrari | Approx
 
-Round 9 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1964-10-04 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 9 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1964-10-04 18:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 10 | Mexican Grand Prix | Magdalena Mixhuca | Mexico City | Sprint: no
-1964-10-25 TBD | Race | Winner: Dan Gurney | Team: Brabham-Climax
+Round 10 | Mexican Grand Prix | Autódromo Magdalena Mixhuca | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de México
+1964-10-25 20:00 UTC | Race | Winner: Dan Gurney | Team: Brabham-Climax | Approx

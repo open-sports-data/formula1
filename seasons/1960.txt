@@ -3,38 +3,39 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no
-1960-02-07 TBD | Race | Winner: Bruce McLaren | Team: Cooper-Climax
+Round 1 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no | Country: AR | Official: Argentine Grand Prix
+1960-02-07 17:00 UTC | Race | Winner: Bruce McLaren | Team: Cooper-Climax | Approx
 
-Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1960-05-29 TBD | Race | Winner: Stirling Moss | Team: Lotus-Climax
+Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile de Monaco
+1960-05-29 14:00 UTC | Race | Winner: Stirling Moss | Team: Lotus-Climax | Approx
 
-Round 3 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no
-1960-05-30 TBD | Race | Winner: Jim Rathmann | Team: Watson-Offenhauser
+Round 3 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: Indianapolis 500
+1960-05-30 19:00 UTC | Race | Winner: Jim Rathmann | Team: Watson-Offenhauser | Approx
 
-Round 4 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1960-06-06 TBD | Race | Winner: Jack Brabham | Team: Cooper-Climax
+Round 4 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1960-06-06 14:00 UTC | Race | Winner: Jack Brabham | Team: Cooper-Climax | Approx
 
-Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1960-06-19 TBD | Race | Winner: Jack Brabham | Team: Cooper-Climax
+Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1960-06-19 14:00 UTC | Race | Winner: Jack Brabham | Team: Cooper-Climax | Approx
 
-Round 6 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no
-1960-07-03 TBD | Race | Winner: Jack Brabham | Team: Cooper-Climax
+Round 6 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no | Country: FR | Official: Grand Prix de l'ACF
+1960-07-03 13:00 UTC | Race | Winner: Jack Brabham | Team: Cooper-Climax | Approx
 
-Round 7 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1960-07-16 TBD | Race | Winner: Jack Brabham | Team: Cooper-Climax
+Round 7 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1960-07-16 14:00 UTC | Race | Winner: Jack Brabham | Team: Cooper-Climax | Approx
 
-Round 8 | Portuguese Grand Prix | Circuito da Boavista | Porto | Sprint: no
-1960-08-14 TBD | Race | Winner: Jack Brabham | Team: Cooper-Climax
+Round 8 | Portuguese Grand Prix | Circuito da Boavista | Porto | Sprint: no | Country: PT | Official: Portuguese Grand Prix
+1960-08-14 13:00 UTC | Race | Winner: Jack Brabham | Team: Cooper-Climax | Approx
 
-Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1960-09-04 TBD | Race | Winner: Phil Hill | Team: Ferrari
+Round 9 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1960-09-04 14:00 UTC | Race | Winner: Phil Hill | Team: Ferrari | Approx
 
-Round 10 | United States Grand Prix | Riverside International Raceway | California | Sprint: no
-1960-11-20 TBD | Race | Winner: Stirling Moss | Team: Lotus-Climax
+Round 10 | United States Grand Prix | Riverside International Raceway | California | Sprint: no | Country: US | Official: Grand Prix of the U.S
+1960-11-20 22:00 UTC | Race | Winner: Stirling Moss | Team: Lotus-Climax | Approx

@@ -3,65 +3,66 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2013-03-17 TBD | Race | Winner: Kimi Räikkönen | Team: Lotus-Renault
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2013 Formula 1 Rolex Australian Grand Prix
+2013-03-17 04:00 UTC | Race | Winner: Kimi Räikkönen | Team: Lotus-Renault | Approx
 
-Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2013-03-24 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: Malaysian Grand Prix
+2013-03-24 07:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 3 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2013-04-14 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 3 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: 2013 Formula 1 UBS Chinese Grand Prix
+2013-04-14 07:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 4 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2013-04-21 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 4 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Bahrain Grand Prix
+2013-04-21 15:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-2013-05-12 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio de España
+2013-05-12 13:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2013-05-26 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2013-05-26 13:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2013-06-09 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2013-06-09 18:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2013-06-30 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2013 Formula 1 Santander British Grand Prix
+2013-06-30 14:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 9 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-2013-07-07 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 9 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis Santander von Deutschland
+2013-07-07 12:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 10 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2013-07-28 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 10 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Magyar Nagydíj
+2013-07-28 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 11 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2013-08-25 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 11 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2013 Formula 1 Shell Belgian Grand Prix
+2013-08-25 13:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 12 | Italian Grand Prix | Autodromo Nazionale Monza | Monza | Sprint: no
-2013-09-08 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 12 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: 2013 Formula 1 Gran Premio d'Italia
+2013-09-08 13:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 13 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2013-09-22 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 13 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: 2013 Formula 1 SingTel Singapore Grand Prix
+2013-09-22 12:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 14 | Korean Grand Prix | Korea International Circuit | Yeongam | Sprint: no
-2013-10-06 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 14 | Korean Grand Prix | Korea International Circuit | Yeongam | Sprint: no | Country: KR | Official: 2013 Formula 1 Korean Grand Prix
+2013-10-06 05:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 15 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-2013-10-13 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2013 Formula 1 Japanese Grand Prix
+2013-10-13 05:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 16 | Indian Grand Prix | Buddh International Circuit | Greater Noida | Sprint: no
-2013-10-27 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 16 | Indian Grand Prix | Buddh International Circuit | Greater Noida | Sprint: no | Country: IN | Official: 2013 Formula 1 Airtel Indian Grand Prix
+2013-10-27 08:30 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 17 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2013-11-03 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 17 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: 2013 Formula 1 Etihad Airways Abu Dhabi Grand Prix
+2013-11-03 13:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 18 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
-2013-11-17 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 18 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: 2013 Formula 1 United States Grand Prix
+2013-11-17 20:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 19 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2013-11-24 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 19 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio Petrobras do Brasil
+2013-11-24 16:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx

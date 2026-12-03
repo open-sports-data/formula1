@@ -3,41 +3,42 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no
-1958-01-19 TBD | Race | Winner: Stirling Moss | Team: Cooper-Climax
+Round 1 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio de la Republica Argentina
+1958-01-19 17:00 UTC | Race | Winner: Stirling Moss | Team: Cooper-Climax | Approx
 
-Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1958-05-18 TBD | Race | Winner: Maurice Trintignant | Team: Cooper-Climax
+Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile
+1958-05-18 14:00 UTC | Race | Winner: Maurice Trintignant | Team: Cooper-Climax | Approx
 
-Round 3 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1958-05-26 TBD | Race | Winner: Stirling Moss | Team: Vanwall
+Round 3 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1958-05-26 14:00 UTC | Race | Winner: Stirling Moss | Team: Vanwall | Approx
 
-Round 4 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no
-1958-05-30 TBD | Race | Winner: Jimmy Bryan | Team: Salih-Offenhauser
+Round 4 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: Indianapolis 500
+1958-05-30 19:00 UTC | Race | Winner: Jimmy Bryan | Team: Salih-Offenhauser | Approx
 
-Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1958-06-15 TBD | Race | Winner: Tony Brooks | Team: Vanwall
+Round 5 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1958-06-15 14:00 UTC | Race | Winner: Tony Brooks | Team: Vanwall | Approx
 
-Round 6 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no
-1958-07-06 TBD | Race | Winner: Mike Hawthorn | Team: Ferrari
+Round 6 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no | Country: FR | Official: Grand Prix de l'ACF
+1958-07-06 13:00 UTC | Race | Winner: Mike Hawthorn | Team: Ferrari | Approx
 
-Round 7 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1958-07-19 TBD | Race | Winner: Peter Collins | Team: Ferrari
+Round 7 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1958-07-19 14:00 UTC | Race | Winner: Peter Collins | Team: Ferrari | Approx
 
-Round 8 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1958-08-03 TBD | Race | Winner: Tony Brooks | Team: Vanwall
+Round 8 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1958-08-03 13:00 UTC | Race | Winner: Tony Brooks | Team: Vanwall | Approx
 
-Round 9 | Portuguese Grand Prix | Circuito da Boavista | Porto | Sprint: no
-1958-08-24 TBD | Race | Winner: Stirling Moss | Team: Vanwall
+Round 9 | Portuguese Grand Prix | Circuito da Boavista | Porto | Sprint: no | Country: PT | Official: Portuguese Grand Prix
+1958-08-24 13:00 UTC | Race | Winner: Stirling Moss | Team: Vanwall | Approx
 
-Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1958-09-07 TBD | Race | Winner: Tony Brooks | Team: Vanwall
+Round 10 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1958-09-07 14:00 UTC | Race | Winner: Tony Brooks | Team: Vanwall | Approx
 
-Round 11 | Moroccan Grand Prix | Ain-Diab Circuit | Casablanca | Sprint: no
-1958-10-19 TBD | Race | Winner: Stirling Moss | Team: Vanwall
+Round 11 | Moroccan Grand Prix | Ain-Diab Circuit | Casablanca | Sprint: no | Country: MA | Official: Grand Prix International Automobile du Maroc
+1958-10-19 14:00 UTC | Race | Winner: Stirling Moss | Team: Vanwall | Approx

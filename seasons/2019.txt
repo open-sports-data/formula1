@@ -3,71 +3,72 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2019-03-17 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: Rolex Australian Grand Prix
+2019-03-17 04:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx
 
-Round 2 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2019-03-31 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 2 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Gulf Air Bahrain Grand Prix
+2019-03-31 15:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 3 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2019-04-14 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 3 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: Heineken Chinese Grand Prix
+2019-04-14 07:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 4 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no
-2019-04-28 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 4 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no | Country: AZ | Official: SOCAR Azerbaijan Grand Prix
+2019-04-28 11:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
-2019-05-12 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: Emirates Gran Premio de España
+2019-05-12 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2019-05-26 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2019-05-26 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no
-2019-06-09 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no | Country: CA | Official: Pirelli Grand Prix du Canada
+2019-06-09 18:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-2019-06-23 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: Pirelli Grand Prix de France
+2019-06-23 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2019-06-30 TBD | Race | Winner: Max Verstappen | Team: nowrap data-sort-value="R
+Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: myWorld Grosser Preis von Österreich
+2019-06-30 13:00 UTC | Race | Winner: Max Verstappen | Team: nowrap data-sort-value="R | Approx
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2019-07-14 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Rolex British Grand Prix
+2019-07-14 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2019-07-28 TBD | Race
+Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Mercedes-Benz Grosser Preis von Deutschland
+2019-07-28 12:00 UTC | Race | Approx
 
-Round 12 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2019-08-04 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 12 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Rolex Magyar Nagydíj
+2019-08-04 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2019-09-01 TBD | Race | Winner: Charles Leclerc | Team: Ferrari
+Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Johnnie Walker Belgian Grand Prix
+2019-09-01 13:00 UTC | Race | Winner: Charles Leclerc | Team: Ferrari | Approx
 
-Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2019-09-08 TBD | Race | Winner: Charles Leclerc | Team: Ferrari
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Heineken d'Italia
+2019-09-08 13:00 UTC | Race | Winner: Charles Leclerc | Team: Ferrari | Approx
 
-Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2019-09-22 TBD | Race | Winner: Sebastian Vettel | Team: Ferrari
+Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: Singapore Airlines Singapore Grand Prix
+2019-09-22 12:00 UTC | Race | Winner: Sebastian Vettel | Team: Ferrari | Approx
 
-Round 16 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no
-2019-09-29 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 16 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no | Country: RU | Official: VTB Russian Grand Prix
+2019-09-29 12:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 17 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
-2019-10-13 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 17 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Japanese Grand Prix
+2019-10-13 05:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx
 
-Round 18 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
-2019-10-27 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 18 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de México
+2019-10-27 20:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 19 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
-2019-11-03 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 19 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: Emirates United States Grand Prix
+2019-11-03 20:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx
 
-Round 20 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2019-11-17 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+Round 20 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Heineken Grande Prêmio do Brasil
+2019-11-17 17:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda | Approx
 
-Round 21 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2019-12-01 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 21 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: Etihad Airways Abu Dhabi Grand Prix
+2019-12-01 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx

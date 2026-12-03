@@ -7,397 +7,460 @@
       "round": 1,
       "grand_prix": "Australian Grand Prix",
       "circuit": "Albert Park Circuit",
-      "location": "Melbourne",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-03-17",
-          "time": null
+          "time": "04:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Valtteri Bottas",
         "team": "Mercedes"
-      }
+      },
+      "country": "AU",
+      "official_name": "Rolex Australian Grand Prix"
     },
     {
       "round": 2,
       "grand_prix": "Bahrain Grand Prix",
       "circuit": "Bahrain International Circuit",
-      "location": "Sakhir",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-03-31",
-          "time": null
+          "time": "15:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "BH",
+      "official_name": "Gulf Air Bahrain Grand Prix"
     },
     {
       "round": 3,
       "grand_prix": "Chinese Grand Prix",
       "circuit": "Shanghai International Circuit",
-      "location": "Shanghai",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-04-14",
-          "time": null
+          "time": "07:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "CN",
+      "official_name": "Heineken Chinese Grand Prix"
     },
     {
       "round": 4,
       "grand_prix": "Azerbaijan Grand Prix",
       "circuit": "Baku City Circuit",
-      "location": "Baku",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-04-28",
-          "time": null
+          "time": "11:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Valtteri Bottas",
         "team": "Mercedes"
-      }
+      },
+      "country": "AZ",
+      "official_name": "SOCAR Azerbaijan Grand Prix"
     },
     {
       "round": 5,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuit de Barcelona-Catalunya",
-      "location": "Montmeló",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-05-12",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "ES",
+      "official_name": "Emirates Gran Premio de España"
     },
     {
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-05-26",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 7,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montréal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-09",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "CA",
+      "official_name": "Pirelli Grand Prix du Canada"
     },
     {
       "round": 8,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "Le Castellet",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-23",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "FR",
+      "official_name": "Pirelli Grand Prix de France"
     },
     {
       "round": 9,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Red Bull Ring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-30",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Max Verstappen",
         "team": "nowrap data-sort-value=\"R"
-      }
+      },
+      "country": "AT",
+      "official_name": "myWorld Grosser Preis von Österreich"
     },
     {
       "round": 10,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-07-14",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "GB",
+      "official_name": "Rolex British Grand Prix"
     },
     {
       "round": 11,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "Hockenheim",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-07-28",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
-      "result": null
+      "result": null,
+      "country": "DE",
+      "official_name": "Mercedes-Benz Grosser Preis von Deutschland"
     },
     {
       "round": 12,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "Mogyoród",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-08-04",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "HU",
+      "official_name": "Rolex Magyar Nagydíj"
     },
     {
       "round": 13,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-09-01",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Charles Leclerc",
         "team": "Ferrari"
-      }
+      },
+      "country": "BE",
+      "official_name": "Johnnie Walker Belgian Grand Prix"
     },
     {
       "round": 14,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-09-08",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Charles Leclerc",
         "team": "Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio Heineken d'Italia"
     },
     {
       "round": 15,
       "grand_prix": "Singapore Grand Prix",
       "circuit": "Marina Bay Street Circuit",
-      "location": "Singapore",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-09-22",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Sebastian Vettel",
         "team": "Ferrari"
-      }
+      },
+      "country": "SG",
+      "official_name": "Singapore Airlines Singapore Grand Prix"
     },
     {
       "round": 16,
       "grand_prix": "Russian Grand Prix",
       "circuit": "Sochi Autodrom",
-      "location": "Sochi",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-09-29",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "RU",
+      "official_name": "VTB Russian Grand Prix"
     },
     {
       "round": 17,
       "grand_prix": "Japanese Grand Prix",
       "circuit": "Suzuka International Racing Course",
-      "location": "Suzuka",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-10-13",
-          "time": null
+          "time": "05:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Valtteri Bottas",
         "team": "Mercedes"
-      }
+      },
+      "country": "JP",
+      "official_name": "Japanese Grand Prix"
     },
     {
       "round": 18,
       "grand_prix": "Mexican Grand Prix",
       "circuit": "Autódromo Hermanos Rodríguez",
-      "location": "Mexico City",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-10-27",
-          "time": null
+          "time": "20:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "MX",
+      "official_name": "Gran Premio de México"
     },
     {
       "round": 19,
       "grand_prix": "United States Grand Prix",
       "circuit": "Circuit of the Americas",
-      "location": "Austin, Texas",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-11-03",
-          "time": null
+          "time": "20:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Valtteri Bottas",
         "team": "Mercedes"
-      }
+      },
+      "country": "US",
+      "official_name": "Emirates United States Grand Prix"
     },
     {
       "round": 20,
       "grand_prix": "Brazilian Grand Prix",
       "circuit": "Autódromo José Carlos Pace",
-      "location": "São Paulo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-11-17",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda"
-      }
+      },
+      "country": "BR",
+      "official_name": "Heineken Grande Prêmio do Brasil"
     },
     {
       "round": 21,
       "grand_prix": "Abu Dhabi Grand Prix",
       "circuit": "Yas Marina Circuit",
-      "location": "Abu Dhabi",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-12-01",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lewis Hamilton",
         "team": "Mercedes"
-      }
+      },
+      "country": "AE",
+      "official_name": "Etihad Airways Abu Dhabi Grand Prix"
     }
   ]
 }

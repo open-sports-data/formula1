@@ -3,65 +3,66 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2010-03-14 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: 2010 Formula 1 Gulf Air Bahrain Grand Prix
+2010-03-14 15:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 2 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2010-03-28 TBD | Race | Winner: Jenson Button | Team: McLaren-Mercedes
+Round 2 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2010 Formula 1 Qantas Australian Grand Prix
+2010-03-28 04:00 UTC | Race | Winner: Jenson Button | Team: McLaren-Mercedes | Approx
 
-Round 3 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2010-04-04 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 3 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: Malaysian Grand Prix
+2010-04-04 07:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 4 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2010-04-18 TBD | Race | Winner: Jenson Button | Team: McLaren-Mercedes
+Round 4 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: 2010 Formula 1 Chinese Grand Prix
+2010-04-18 07:00 UTC | Race | Winner: Jenson Button | Team: McLaren-Mercedes | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-2010-05-09 TBD | Race | Winner: Mark Webber | Team: Red Bull-Renault
+Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Spanish Grand Prix
+2010-05-09 13:00 UTC | Race | Winner: Mark Webber | Team: Red Bull-Renault | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2010-05-16 TBD | Race | Winner: Mark Webber | Team: Red Bull-Renault
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Monaco Grand Prix
+2010-05-16 13:00 UTC | Race | Winner: Mark Webber | Team: Red Bull-Renault | Approx
 
-Round 7 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no
-2010-05-30 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 7 | Turkish Grand Prix | Istanbul Park | Istanbul | Sprint: no | Country: TR | Official: 2010 Formula 1 Turkish Grand Prix
+2010-05-30 12:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2010-06-13 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2010-06-13 18:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 9 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: no
-2010-06-27 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 9 | European Grand Prix | Valencia Street Circuit | Valencia | Sprint: no | Country: ES | Official: 2010 Formula 1 Telefónica Grand Prix of Europe
+2010-06-27 12:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2010-07-11 TBD | Race | Winner: Mark Webber | Team: Red Bull-Renault
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2010 Formula 1 Santander British Grand Prix
+2010-07-11 14:00 UTC | Race | Winner: Mark Webber | Team: Red Bull-Renault | Approx
 
-Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2010-07-25 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Preis Santander von Deutschland
+2010-07-25 12:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 12 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2010-08-01 TBD | Race | Winner: Mark Webber | Team: Red Bull-Renault
+Round 12 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Eni Magyar Nagydíj
+2010-08-01 13:00 UTC | Race | Winner: Mark Webber | Team: Red Bull-Renault | Approx
 
-Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2010-08-29 TBD | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes
+Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2010 Formula 1 Belgian Grand Prix
+2010-08-29 13:00 UTC | Race | Winner: Lewis Hamilton | Team: McLaren-Mercedes | Approx
 
-Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2010-09-12 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Santander d'Italia
+2010-09-12 13:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2010-09-26 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: 2010 Formula 1 SingTel Singapore Grand Prix
+2010-09-26 12:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 16 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-2010-10-10 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2010 Formula 1 Japanese Grand Prix
+2010-10-10 05:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 17 | Korean Grand Prix | Korea International Circuit | Yeongam | Sprint: no
-2010-10-24 TBD | Race | Winner: Fernando Alonso | Team: Ferrari
+Round 17 | Korean Grand Prix | Korea International Circuit | Yeongam | Sprint: no | Country: KR | Official: 2010 Formula 1 Korean Grand Prix
+2010-10-24 05:00 UTC | Race | Winner: Fernando Alonso | Team: Ferrari | Approx
 
-Round 18 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2010-11-07 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 18 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio Petrobras do Brasil
+2010-11-07 16:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx
 
-Round 19 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2010-11-14 TBD | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault
+Round 19 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: 2010 Formula 1 Etihad Airways Abu Dhabi Grand Prix
+2010-11-14 13:00 UTC | Race | Winner: Sebastian Vettel | Team: Red Bull-Renault | Approx

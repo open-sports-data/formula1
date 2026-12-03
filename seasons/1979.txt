@@ -3,53 +3,54 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autodromo de Buenos Aires | Buenos Aires | Sprint: no
-1979-01-21 TBD | Race | Winner: Jacques Laffite | Team: Ligier-Ford
+Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no | Country: AR | Official: Argentine Grand Prix
+1979-01-21 17:00 UTC | Race | Winner: Jacques Laffite | Team: Ligier-Ford | Approx
 
-Round 2 | Brazilian Grand Prix | Autodromo de Interlagos | São Paulo | Sprint: no
-1979-02-04 TBD | Race | Winner: Jacques Laffite | Team: Ligier-Ford
+Round 2 | Brazilian Grand Prix | Autódromo de Interlagos | São Paulo | Sprint: no | Country: BR | Official: Brazilian Grand Prix
+1979-02-04 17:00 UTC | Race | Winner: Jacques Laffite | Team: Ligier-Ford | Approx
 
-Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1979-03-03 TBD | Race | Winner: Gilles Villeneuve | Team: Ferrari
+Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Simba Grand Prix of South Africa
+1979-03-03 12:00 UTC | Race | Winner: Gilles Villeneuve | Team: Ferrari | Approx
 
-Round 4 | United States Grand Prix West | Long Beach Street Circuit | Long Beach | Sprint: no
-1979-04-08 TBD | Race | Winner: Gilles Villeneuve | Team: Ferrari
+Round 4 | United States Grand Prix West | Long Beach Street Circuit | Long Beach | Sprint: no | Country: US | Official: Lubri Lon Long Beach Grand Prix
+1979-04-08 22:00 UTC | Race | Winner: Gilles Villeneuve | Team: Ferrari | Approx
 
-Round 5 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no
-1979-04-29 TBD | Race | Winner: Patrick Depailler | Team: Ligier-Ford
+Round 5 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no | Country: ES | Official: Gran Premio de España
+1979-04-29 12:00 UTC | Race | Winner: Patrick Depailler | Team: Ligier-Ford | Approx
 
-Round 6 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
-1979-05-13 TBD | Race | Winner: Jody Scheckter | Team: Ferrari
+Round 6 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no | Country: BE | Official: Belgian Grand Prix
+1979-05-13 12:00 UTC | Race | Winner: Jody Scheckter | Team: Ferrari | Approx
 
-Round 7 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1979-05-27 TBD | Race | Winner: Jody Scheckter | Team: Ferrari
+Round 7 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Monaco Grand Prix
+1979-05-27 13:00 UTC | Race | Winner: Jody Scheckter | Team: Ferrari | Approx
 
-Round 8 | French Grand Prix | Dijon-Prenois | Prenois | Sprint: no
-1979-07-01 TBD | Race | Winner: Jean-Pierre Jabouille | Team: Renault
+Round 8 | French Grand Prix | Circuit de Dijon-Prenois | Prenois | Sprint: no | Country: FR | Official: French Grand Prix
+1979-07-01 12:00 UTC | Race | Winner: Jean-Pierre Jabouille | Team: Renault | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1979-07-14 TBD | Race | Winner: Clay Regazzoni | Team: Williams-Ford
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Marlboro British Grand Prix
+1979-07-14 14:00 UTC | Race | Winner: Clay Regazzoni | Team: Williams-Ford | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1979-07-29 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1979-07-29 13:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx
 
-Round 11 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1979-08-12 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 11 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Großer Preis von Österreich
+1979-08-12 14:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx
 
-Round 12 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1979-08-26 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 12 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1979-08-26 13:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1979-09-09 TBD | Race | Winner: Jody Scheckter | Team: Ferrari
+Round 13 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: 50º Gran Premio d'Italia
+1979-09-09 13:00 UTC | Race | Winner: Jody Scheckter | Team: Ferrari | Approx
 
-Round 14 | Canadian Grand Prix | Île Notre-Dame Circuit | Montréal | Sprint: no
-1979-09-30 TBD | Race | Winner: Alan Jones | Team: Williams-Ford
+Round 14 | Canadian Grand Prix | Île Notre-Dame Circuit | Montréal | Sprint: no | Country: CA | Official: Canadian Grand Prix
+1979-09-30 18:00 UTC | Race | Winner: Alan Jones | Team: Williams-Ford | Approx
 
-Round 15 | United States Grand Prix | Watkins Glen Grand Prix Course | New York | Sprint: no
-1979-10-07 TBD | Race | Winner: Gilles Villeneuve | Team: Ferrari
+Round 15 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: Toyota United States Grand Prix
+1979-10-07 18:00 UTC | Race | Winner: Gilles Villeneuve | Team: Ferrari | Approx

@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Brazilian Grand Prix | Autodromo de Interlagos | São Paulo | Sprint: no
-1976-01-25 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 1 | Brazilian Grand Prix | Autódromo de Interlagos | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1976-01-25 17:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 2 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1976-03-06 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 2 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: The Citizen Grand Prix of South Africa
+1976-03-06 12:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 3 | United States Grand Prix West | Long Beach Street Circuit | Los Angeles, California | Sprint: no
-1976-03-28 TBD | Race | Winner: Clay Regazzoni | Team: Ferrari
+Round 3 | United States Grand Prix West | Long Beach Street Circuit | Los Angeles, California | Sprint: no | Country: US | Official: United States Grand Prix West
+1976-03-28 22:00 UTC | Race | Winner: Clay Regazzoni | Team: Ferrari | Approx
 
-Round 4 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no
-1976-05-02 TBD | Race | Winner: James Hunt | Team: McLaren-Ford
+Round 4 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no | Country: ES | Official: Gran Premio de España
+1976-05-02 12:00 UTC | Race | Winner: James Hunt | Team: McLaren-Ford | Approx
 
-Round 5 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
-1976-05-16 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 5 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no | Country: BE | Official: Grote Prijs van Belgie
+1976-05-16 13:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1976-05-30 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile de Monaco
+1976-05-30 13:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 7 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no
-1976-06-13 TBD | Race | Winner: Jody Scheckter | Team: Tyrrell-Ford
+Round 7 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no | Country: SE | Official: Gislaved Sveriges Grand Prix
+1976-06-13 13:00 UTC | Race | Winner: Jody Scheckter | Team: Tyrrell-Ford | Approx
 
-Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1976-07-04 TBD | Race | Winner: James Hunt | Team: McLaren-Ford
+Round 8 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: Grand Prix de France
+1976-07-04 13:00 UTC | Race | Winner: James Hunt | Team: McLaren-Ford | Approx
 
-Round 9 | British Grand Prix | Brands Hatch | Kent | Sprint: no
-1976-07-18 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 9 | British Grand Prix | Brands Hatch | Kent | Sprint: no | Country: GB | Official: John Player Grand Prix
+1976-07-18 13:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 10 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1976-08-01 TBD | Race | Winner: James Hunt | Team: McLaren-Ford
+Round 10 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1976-08-01 13:00 UTC | Race | Winner: James Hunt | Team: McLaren-Ford | Approx
 
-Round 11 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1976-08-15 TBD | Race | Winner: John Watson | Team: Penske-Ford
+Round 11 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Raiffeisen Großer Preis von Österreich
+1976-08-15 14:00 UTC | Race | Winner: John Watson | Team: Penske-Ford | Approx
 
-Round 12 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1976-08-29 TBD | Race | Winner: James Hunt | Team: McLaren-Ford
+Round 12 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1976-08-29 14:00 UTC | Race | Winner: James Hunt | Team: McLaren-Ford | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1976-09-12 TBD | Race | Winner: Ronnie Peterson | Team: March-Ford
+Round 13 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1976-09-12 13:00 UTC | Race | Winner: Ronnie Peterson | Team: March-Ford | Approx
 
-Round 14 | Canadian Grand Prix | Mosport Park | Bowmanville, Ontario | Sprint: no
-1976-10-03 TBD | Race | Winner: James Hunt | Team: McLaren-Ford
+Round 14 | Canadian Grand Prix | Mosport Park | Bowmanville, Ontario | Sprint: no | Country: CA | Official: Labatt's Canadian Grand Prix
+1976-10-03 18:00 UTC | Race | Winner: James Hunt | Team: McLaren-Ford | Approx
 
-Round 15 | United States Grand Prix | Watkins Glen Grand Prix Course | New York | Sprint: no
-1976-10-10 TBD | Race | Winner: James Hunt | Team: McLaren-Ford
+Round 15 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: Grand Prix of the United States
+1976-10-10 18:00 UTC | Race | Winner: James Hunt | Team: McLaren-Ford | Approx
 
-Round 16 | Japanese Grand Prix | Fuji Speedway | Oyama, Shizuoka | Sprint: no
-1976-10-24 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+Round 16 | Japanese Grand Prix | Fuji Speedway | Oyama, Shizuoka | Sprint: no | Country: JP | Official: Japanese Grand Prix
+1976-10-24 05:00 UTC | Race | Winner: Mario Andretti | Team: Lotus-Ford | Approx

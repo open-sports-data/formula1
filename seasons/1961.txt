@@ -3,32 +3,33 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1961-05-14 TBD | Race | Winner: Stirling Moss | Team: Lotus-Climax
+Round 1 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1961-05-14 14:00 UTC | Race | Winner: Stirling Moss | Team: Lotus-Climax | Approx
 
-Round 2 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1961-05-22 TBD | Race | Winner: Wolfgang von Trips | Team: Ferrari
+Round 2 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1961-05-22 14:00 UTC | Race | Winner: Wolfgang von Trips | Team: Ferrari | Approx
 
-Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1961-06-18 TBD | Race | Winner: Phil Hill | Team: Ferrari
+Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1961-06-18 14:00 UTC | Race | Winner: Phil Hill | Team: Ferrari | Approx
 
-Round 4 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no
-1961-07-02 TBD | Race | Winner: Giancarlo Baghetti | Team: Ferrari
+Round 4 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no | Country: FR | Official: XLVIIe Grand Prix de l'A.C.F
+1961-07-02 13:00 UTC | Race | Winner: Giancarlo Baghetti | Team: Ferrari | Approx
 
-Round 5 | British Grand Prix | Aintree Motor Racing Circuit | Merseyside | Sprint: no
-1961-07-15 TBD | Race | Winner: Wolfgang von Trips | Team: Ferrari
+Round 5 | British Grand Prix | Aintree Motor Racing Circuit | Merseyside | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1961-07-15 13:00 UTC | Race | Winner: Wolfgang von Trips | Team: Ferrari | Approx
 
-Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1961-08-06 TBD | Race | Winner: Stirling Moss | Team: Lotus-Climax
+Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Grosser Preis von Deutschland
+1961-08-06 13:00 UTC | Race | Winner: Stirling Moss | Team: Lotus-Climax | Approx
 
-Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1961-09-10 TBD | Race | Winner: Phil Hill | Team: Ferrari
+Round 7 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1961-09-10 14:00 UTC | Race | Winner: Phil Hill | Team: Ferrari | Approx
 
-Round 8 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1961-10-08 TBD | Race | Winner: Innes Ireland | Team: Lotus-Climax
+Round 8 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: Grand Prix of the United States
+1961-10-08 18:00 UTC | Race | Winner: Innes Ireland | Team: Lotus-Climax | Approx

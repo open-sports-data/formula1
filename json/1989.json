@@ -7,305 +7,353 @@
       "round": 1,
       "grand_prix": "Brazilian Grand Prix",
       "circuit": "Autódromo Internacional Nelson Piquet",
-      "location": "Jacarepaguá",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-03-26",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nigel Mansell",
         "team": "Ferrari"
-      }
+      },
+      "country": "BR",
+      "official_name": "Grande Prêmio do Brasil"
     },
     {
       "round": 2,
       "grand_prix": "San Marino Grand Prix",
       "circuit": "Autodromo Enzo e Dino Ferrari",
-      "location": "Imola",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-04-23",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ayrton Senna",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio Kronenbourg di San Marino"
     },
     {
       "round": 3,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-05-07",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ayrton Senna",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 4,
       "grand_prix": "Mexican Grand Prix",
       "circuit": "Autódromo Hermanos Rodríguez",
-      "location": "Mexico City",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-05-28",
-          "time": null
+          "time": "20:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ayrton Senna",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "MX",
+      "official_name": "Gran Premio de México"
     },
     {
       "round": 5,
       "grand_prix": "United States Grand Prix",
       "circuit": "Phoenix Street Circuit",
-      "location": "Phoenix, Arizona",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-06-04",
-          "time": null
+          "time": "21:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "US",
+      "official_name": "Iceberg United States Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-06-18",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Thierry Boutsen",
         "team": "Williams-Renault"
-      }
+      },
+      "country": "CA",
+      "official_name": "Grand Prix Molson du Canada"
     },
     {
       "round": 7,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "Le Castellet",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-07-09",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "FR",
+      "official_name": "Rhône-Poulenc Grand Prix de France"
     },
     {
       "round": 8,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-07-16",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "GB",
+      "official_name": "Shell British Grand Prix"
     },
     {
       "round": 9,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "Hockenheim",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-07-30",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ayrton Senna",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "DE",
+      "official_name": "Grosser Mobil 1 Preis von Deutschland"
     },
     {
       "round": 10,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "Mogyoród",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-08-13",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nigel Mansell",
         "team": "Ferrari"
-      }
+      },
+      "country": "HU",
+      "official_name": "Pop 84 Magyar Nagydíj"
     },
     {
       "round": 11,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-08-27",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ayrton Senna",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grand Prix de Belgique"
     },
     {
       "round": 12,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-09-10",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "IT",
+      "official_name": "Coca-Cola Gran Premio d'Italia"
     },
     {
       "round": 13,
       "grand_prix": "Portuguese Grand Prix",
       "circuit": "Autódromo do Estoril",
-      "location": "Estoril",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-09-24",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Gerhard Berger",
         "team": "Ferrari"
-      }
+      },
+      "country": "PT",
+      "official_name": "Grande Prémio de Portugal"
     },
     {
       "round": 14,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuito de Jerez",
-      "location": "Jerez de la Frontera",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-10-01",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ayrton Senna",
         "team": "McLaren-Honda"
-      }
+      },
+      "country": "ES",
+      "official_name": "Gran Premio Tio Pepe de España"
     },
     {
       "round": 15,
       "grand_prix": "Japanese Grand Prix",
       "circuit": "Suzuka International Racing Course",
-      "location": "Suzuka",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-10-22",
-          "time": null
+          "time": "05:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alessandro Nannini",
         "team": "Benetton-Ford"
-      }
+      },
+      "country": "JP",
+      "official_name": "Fuji Television Japanese Grand Prix"
     },
     {
       "round": 16,
       "grand_prix": "Australian Grand Prix",
       "circuit": "Adelaide Street Circuit",
-      "location": "Adelaide",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1989-11-05",
-          "time": null
+          "time": "03:30",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Thierry Boutsen",
         "team": "Williams-Renault"
-      }
+      },
+      "country": "AU",
+      "official_name": "Foster's Australian Grand Prix"
     }
   ]
 }

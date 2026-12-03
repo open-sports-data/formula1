@@ -7,134 +7,155 @@
       "round": 1,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1950-05-13",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Giuseppe Farina",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "GB",
+      "official_name": "The Royal Automobile Club Grand Prix d'Europe Incorporating The British Grand Prix"
     },
     {
       "round": 2,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1950-05-21",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Juan Manuel Fangio",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "MC",
+      "official_name": "Prix de Monte-Carlo et XI Grand Prix Automobile"
     },
     {
       "round": 3,
       "grand_prix": "Indianapolis 500",
       "circuit": "Indianapolis Motor Speedway",
-      "location": "Speedway",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1950-05-30",
-          "time": null
+          "time": "19:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Johnnie Parsons",
         "team": "Kurtis Kraft-Offenhauser"
-      }
+      },
+      "country": "US",
+      "official_name": "Indianapolis 500"
     },
     {
       "round": 4,
       "grand_prix": "Swiss Grand Prix",
       "circuit": "Circuit Bremgarten",
-      "location": "Bern",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1950-06-04",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Giuseppe Farina",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "CH",
+      "official_name": "Großer Preis der Schweiz für Automobile"
     },
     {
       "round": 5,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1950-06-18",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Juan Manuel Fangio",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grand Prix Automobile de Belgique"
     },
     {
       "round": 6,
       "grand_prix": "French Grand Prix",
       "circuit": "Reims-Gueux",
-      "location": "Gueux",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1950-07-02",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Juan Manuel Fangio",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de l'A.C.F"
     },
     {
       "round": 7,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "circuit": "Autodromo di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1950-09-03",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Giuseppe Farina",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "IT",
+      "official_name": "GRAN PREMIO D'ITALIA"
     }
   ]
 }

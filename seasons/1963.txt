@@ -3,38 +3,39 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1963-05-26 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 1 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1963-05-26 14:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 2 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1963-06-09 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 2 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1963-06-09 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 3 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1963-06-23 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 3 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1963-06-23 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 4 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no
-1963-06-30 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 4 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no | Country: FR | Official: Grand Prix de l'A.C.F
+1963-06-30 13:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1963-07-20 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1963-07-20 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1963-08-04 TBD | Race | Winner: John Surtees | Team: Ferrari
+Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Grosser Preis von Deutschland
+1963-08-04 13:00 UTC | Race | Winner: John Surtees | Team: Ferrari | Approx
 
-Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1963-09-08 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 7 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1963-09-08 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 8 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1963-10-06 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 8 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: Grand Prix of the United States
+1963-10-06 18:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 9 | Mexican Grand Prix | Magdalena Mixhuca | Mexico City | Sprint: no
-1963-10-27 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 9 | Mexican Grand Prix | Autódromo Magdalena Mixhuca | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de Mexico
+1963-10-27 20:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 10 | South African Grand Prix | Prince George Circuit | East London | Sprint: no
-1963-12-28 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 10 | South African Grand Prix | Prince George Circuit | East London | Sprint: no | Country: ZA | Official: International RAC Grand Prix of South Africa
+1963-12-28 12:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx

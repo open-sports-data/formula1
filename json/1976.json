@@ -6,306 +6,354 @@
     {
       "round": 1,
       "grand_prix": "Brazilian Grand Prix",
-      "circuit": "Autodromo de Interlagos",
-      "location": "São Paulo",
+      "circuit": "Autódromo de Interlagos",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-01-25",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Niki Lauda",
         "team": "Ferrari"
-      }
+      },
+      "country": "BR",
+      "official_name": "Grande Prêmio do Brasil"
     },
     {
       "round": 2,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "Midrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-03-06",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Niki Lauda",
         "team": "Ferrari"
-      }
+      },
+      "country": "ZA",
+      "official_name": "The Citizen Grand Prix of South Africa"
     },
     {
       "round": 3,
       "grand_prix": "United States Grand Prix West",
       "circuit": "Long Beach Street Circuit",
-      "location": "Los Angeles, California",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-03-28",
-          "time": null
+          "time": "22:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Clay Regazzoni",
         "team": "Ferrari"
-      }
+      },
+      "country": "US",
+      "official_name": "United States Grand Prix West"
     },
     {
       "round": 4,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuito Permanente del Jarama",
-      "location": "Madrid",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-05-02",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "James Hunt",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "ES",
+      "official_name": "Gran Premio de España"
     },
     {
       "round": 5,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit Zolder",
-      "location": "Heusden-Zolder",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-05-16",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Niki Lauda",
         "team": "Ferrari"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grote Prijs van Belgie"
     },
     {
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-05-30",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Niki Lauda",
         "team": "Ferrari"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix Automobile de Monaco"
     },
     {
       "round": 7,
       "grand_prix": "Swedish Grand Prix",
       "circuit": "Scandinavian Raceway",
-      "location": "Anderstorp",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-06-13",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jody Scheckter",
         "team": "Tyrrell-Ford"
-      }
+      },
+      "country": "SE",
+      "official_name": "Gislaved Sveriges Grand Prix"
     },
     {
       "round": 8,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "Le Castellet",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-07-04",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "James Hunt",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de France"
     },
     {
       "round": 9,
       "grand_prix": "British Grand Prix",
       "circuit": "Brands Hatch",
-      "location": "Kent",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-07-18",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Niki Lauda",
         "team": "Ferrari"
-      }
+      },
+      "country": "GB",
+      "official_name": "John Player Grand Prix"
     },
     {
       "round": 10,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "Nürburg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-08-01",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "James Hunt",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 11,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Österreichring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-08-15",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "John Watson",
         "team": "Penske-Ford"
-      }
+      },
+      "country": "AT",
+      "official_name": "Raiffeisen Großer Preis von Österreich"
     },
     {
       "round": 12,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Park Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-08-29",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "James Hunt",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 13,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "circuit": "Autodromo di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-09-12",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ronnie Peterson",
         "team": "March-Ford"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia"
     },
     {
       "round": 14,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Mosport Park",
-      "location": "Bowmanville, Ontario",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-10-03",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "James Hunt",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "CA",
+      "official_name": "Labatt's Canadian Grand Prix"
     },
     {
       "round": 15,
       "grand_prix": "United States Grand Prix",
-      "circuit": "Watkins Glen Grand Prix Course",
-      "location": "New York",
+      "circuit": "Watkins Glen Grand Prix Race Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-10-10",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "James Hunt",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "Grand Prix of the United States"
     },
     {
       "round": 16,
       "grand_prix": "Japanese Grand Prix",
       "circuit": "Fuji Speedway",
-      "location": "Oyama, Shizuoka",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1976-10-24",
-          "time": null
+          "time": "05:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Mario Andretti",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "JP",
+      "official_name": "Japanese Grand Prix"
     }
   ]
 }

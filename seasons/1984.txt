@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Brazilian Grand Prix | Autodromo Jacarepaguá | Rio de Janeiro | Sprint: no
-1984-03-25 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 1 | Brazilian Grand Prix | Autódromo de Jacarepaguá | Rio de Janeiro | Sprint: no | Country: BR | Official: Grande Prêmio Brasil de Fórmula 1
+1984-03-25 17:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 2 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1984-04-07 TBD | Race | Winner: Niki Lauda | Team: McLaren-TAG
+Round 2 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: National Panasonic Grand Prix of South Africa
+1984-04-07 12:00 UTC | Race | Winner: Niki Lauda | Team: McLaren-TAG | Approx
 
-Round 3 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
-1984-04-29 TBD | Race | Winner: Michele Alboreto | Team: Ferrari
+Round 3 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no | Country: BE | Official: Grote Prijs van België
+1984-04-29 12:00 UTC | Race | Winner: Michele Alboreto | Team: Ferrari | Approx
 
-Round 4 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no
-1984-05-06 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 4 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no | Country: IT | Official: 4<sup>o</sup> Gran Premio di San Marino
+1984-05-06 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 5 | French Grand Prix | Dijon-Prenois | Dijon | Sprint: no
-1984-05-20 TBD | Race | Winner: Niki Lauda | Team: McLaren-TAG
+Round 5 | French Grand Prix | Circuit de Dijon-Prenois | Dijon | Sprint: no | Country: FR | Official: Grand Prix de France
+1984-05-20 12:00 UTC | Race | Winner: Niki Lauda | Team: McLaren-TAG | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1984-06-03 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Monaco Grand Prix
+1984-06-03 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-1984-06-17 TBD | Race | Winner: Nelson Piquet | Team: Brabham-BMW
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Labatt du Canada
+1984-06-17 18:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-BMW | Approx
 
-Round 8 | Detroit Grand Prix | Detroit Street Circuit | Michigan | Sprint: no
-1984-06-24 TBD | Race | Winner: Nelson Piquet | Team: Brabham-BMW
+Round 8 | Detroit Grand Prix | Detroit Street Circuit | Michigan | Sprint: no | Country: US | Official: Detroit Grand Prix
+1984-06-24 18:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-BMW | Approx
 
-Round 9 | Dallas Grand Prix | Fair Park Street Circuit | Dallas | Sprint: no
-1984-07-08 TBD | Race | Winner: Keke Rosberg | Team: Williams-Honda
+Round 9 | Dallas Grand Prix | Fair Park Street Circuit | Dallas | Sprint: no | Country: US | Official: Stroh's Dallas Grand Prix
+1984-07-08 19:00 UTC | Race | Winner: Keke Rosberg | Team: Williams-Honda | Approx
 
-Round 10 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no
-1984-07-22 TBD | Race | Winner: Niki Lauda | Team: McLaren-TAG
+Round 10 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no | Country: GB | Official: John Player British Grand Prix
+1984-07-22 13:00 UTC | Race | Winner: Niki Lauda | Team: McLaren-TAG | Approx
 
-Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1984-08-05 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1984-08-05 12:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1984-08-19 TBD | Race | Winner: Niki Lauda | Team: McLaren-TAG
+Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Holiday Großer Preis von Österreich
+1984-08-19 13:00 UTC | Race | Winner: Niki Lauda | Team: McLaren-TAG | Approx
 
-Round 13 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1984-08-26 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 13 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1984-08-26 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1984-09-09 TBD | Race | Winner: Niki Lauda | Team: McLaren-TAG
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: 55º Gran Premio d'Italia
+1984-09-09 13:00 UTC | Race | Winner: Niki Lauda | Team: McLaren-TAG | Approx
 
-Round 15 | European Grand Prix | Nürburgring | Nürburg | Sprint: no
-1984-10-07 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 15 | European Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Europa
+1984-10-07 13:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx
 
-Round 16 | Portuguese Grand Prix | Autodromo do Estoril | Estoril | Sprint: no
-1984-10-21 TBD | Race | Winner: Alain Prost | Team: McLaren-TAG
+Round 16 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no | Country: PT | Official: 13º Grande Prémio de Portugal
+1984-10-21 14:00 UTC | Race | Winner: Alain Prost | Team: McLaren-TAG | Approx

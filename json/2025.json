@@ -7,7 +7,7 @@
       "round": 1,
       "grand_prix": "Australian Grand Prix",
       "circuit": "Albert Park Circuit",
-      "location": "Melbourne",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -38,20 +38,22 @@
           "session": "RACE",
           "display": "Race",
           "date": "2025-03-16",
-          "time": null
+          "time": "04:00"
         }
       ],
       "result": {
         "winner": "Lando Norris",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "AU",
+      "official_name": "Louis Vuitton Australian Grand Prix"
     },
     {
       "round": 2,
       "grand_prix": "Chinese Grand Prix",
       "circuit": "Shanghai International Circuit",
-      "location": "Shanghai",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -87,13 +89,15 @@
       "result": {
         "winner": "Oscar Piastri",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "CN",
+      "official_name": "Heineken Chinese Grand Prix"
     },
     {
       "round": 3,
       "grand_prix": "Japanese Grand Prix",
-      "circuit": "Suzuka Circuit",
-      "location": "Suzuka",
+      "circuit": "Suzuka International Racing Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -130,13 +134,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "JP",
+      "official_name": "Lenovo Japanese Grand Prix"
     },
     {
       "round": 4,
       "grand_prix": "Bahrain Grand Prix",
       "circuit": "Bahrain International Circuit",
-      "location": "Sakhir",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -173,13 +179,15 @@
       "result": {
         "winner": "Oscar Piastri",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "BH",
+      "official_name": "Gulf Air Bahrain Grand Prix"
     },
     {
       "round": 5,
       "grand_prix": "Saudi Arabian Grand Prix",
       "circuit": "Jeddah Corniche Circuit",
-      "location": "Jeddah",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -216,14 +224,16 @@
       "result": {
         "winner": "Oscar Piastri",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "SA",
+      "official_name": "STC Saudi Arabian Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "Miami Grand Prix",
       "circuit": "Miami International Autodrome",
-      "location": "Miami Gardens, Florida",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -238,6 +248,18 @@
           "time": "20:30"
         },
         {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2025-05-03",
+          "time": "16:00"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-05-03",
+          "time": "20:00"
+        },
+        {
           "session": "RACE",
           "display": "Race",
           "date": "2025-05-04",
@@ -247,13 +269,15 @@
       "result": {
         "winner": "Oscar Piastri",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "US",
+      "official_name": "Crypto.com Miami Grand Prix"
     },
     {
       "round": 7,
       "grand_prix": "Emilia Romagna Grand Prix",
-      "circuit": "Imola Circuit",
-      "location": "Imola",
+      "circuit": "Autodromo Enzo e Dino Ferrari",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -290,13 +314,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "IT",
+      "official_name": "AWS Gran Premio del Made in Italy e dell'Emilia-Romagna"
     },
     {
       "round": 8,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monaco",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -304,6 +330,18 @@
           "display": "Free Practice 1",
           "date": "2025-05-23",
           "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-05-23",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-05-24",
+          "time": "10:30"
         },
         {
           "session": "Q",
@@ -321,13 +359,15 @@
       "result": {
         "winner": "Lando Norris",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "MC",
+      "official_name": "TAG Heuer Grand Prix de Monaco"
     },
     {
       "round": 9,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuit de Barcelona-Catalunya",
-      "location": "Montmeló",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -364,13 +404,15 @@
       "result": {
         "winner": "Oscar Piastri",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "ES",
+      "official_name": "Aramco Gran Premio de España"
     },
     {
       "round": 10,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -407,13 +449,15 @@
       "result": {
         "winner": "George Russell",
         "team": "Mercedes"
-      }
+      },
+      "country": "CA",
+      "official_name": "Pirelli Grand Prix du Canada"
     },
     {
       "round": 11,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Red Bull Ring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -435,22 +479,30 @@
           "time": "10:30"
         },
         {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-06-28",
+          "time": "14:00"
+        },
+        {
           "session": "RACE",
           "display": "Race",
           "date": "2025-06-29",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": {
         "winner": "Lando Norris",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "AT",
+      "official_name": "MSC Cruises Austrian Grand Prix"
     },
     {
       "round": 12,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -464,6 +516,12 @@
           "display": "Free Practice 2",
           "date": "2025-07-04",
           "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-07-05",
+          "time": "10:30"
         },
         {
           "session": "Q",
@@ -481,14 +539,16 @@
       "result": {
         "winner": "Lando Norris",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "GB",
+      "official_name": "Qatar Airways British Grand Prix"
     },
     {
       "round": 13,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -518,19 +578,21 @@
           "session": "RACE",
           "display": "Race",
           "date": "2025-07-27",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": {
         "winner": "Oscar Piastri",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "BE",
+      "official_name": "Moët & Chandon Belgian Grand Prix"
     },
     {
       "round": 14,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "Mogyoród",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -538,6 +600,18 @@
           "display": "Free Practice 1",
           "date": "2025-08-01",
           "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2025-08-01",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2025-08-02",
+          "time": "10:30"
         },
         {
           "session": "Q",
@@ -555,13 +629,15 @@
       "result": {
         "winner": "Lando Norris",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "HU",
+      "official_name": "Lenovo Hungarian Grand Prix"
     },
     {
       "round": 15,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Mascot Circuit Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -598,13 +674,15 @@
       "result": {
         "winner": "Oscar Piastri",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "NL",
+      "official_name": "Heineken Dutch Grand Prix"
     },
     {
       "round": 16,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Monza Circuit",
-      "location": "Monza",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -641,13 +719,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "IT",
+      "official_name": "Pirelli Gran Premio d'Italia"
     },
     {
       "round": 17,
       "grand_prix": "Azerbaijan Grand Prix",
       "circuit": "Baku City Circuit",
-      "location": "Baku",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -684,13 +764,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "AZ",
+      "official_name": "Qatar Airways Azerbaijan Grand Prix"
     },
     {
       "round": 18,
       "grand_prix": "Singapore Grand Prix",
       "circuit": "Marina Bay Street Circuit",
-      "location": "Singapore",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -727,14 +809,16 @@
       "result": {
         "winner": "George Russell",
         "team": "Mercedes"
-      }
+      },
+      "country": "SG",
+      "official_name": "Singapore Airlines Singapore Grand Prix"
     },
     {
       "round": 19,
       "grand_prix": "United States Grand Prix",
       "circuit": "Circuit of the Americas",
-      "location": "Austin, Texas",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -770,13 +854,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "US",
+      "official_name": "MSC Cruises United States Grand Prix"
     },
     {
       "round": 20,
       "grand_prix": "Mexico City Grand Prix",
       "circuit": "Autódromo Hermanos Rodríguez",
-      "location": "Mexico City",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -813,15 +899,23 @@
       "result": {
         "winner": "Lando Norris",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "MX",
+      "official_name": "Gran Premio de la Ciudad de México"
     },
     {
       "round": 21,
       "grand_prix": "São Paulo Grand Prix",
-      "circuit": "Interlagos Circuit",
-      "location": "São Paulo",
-      "sprint": true,
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "",
+      "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2025-11-07",
+          "time": "14:30"
+        },
         {
           "session": "SQ",
           "display": "Sprint Qualifying",
@@ -835,6 +929,12 @@
           "time": "14:00"
         },
         {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2025-11-08",
+          "time": "18:00"
+        },
+        {
           "session": "RACE",
           "display": "Race",
           "date": "2025-11-09",
@@ -844,13 +944,15 @@
       "result": {
         "winner": "Lando Norris",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "BR",
+      "official_name": "MSC Cruises Grande Prêmio de São Paulo"
     },
     {
       "round": 22,
       "grand_prix": "Las Vegas Grand Prix",
       "circuit": "Las Vegas Strip Circuit",
-      "location": "Paradise, Nevada",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -887,14 +989,16 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "US",
+      "official_name": "Heineken Las Vegas Grand Prix"
     },
     {
       "round": 23,
       "grand_prix": "Qatar Grand Prix",
       "circuit": "Lusail International Circuit",
-      "location": "Lusail",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -930,13 +1034,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "QA",
+      "official_name": "Qatar Airways Qatar Grand Prix"
     },
     {
       "round": 24,
       "grand_prix": "Abu Dhabi Grand Prix",
       "circuit": "Yas Marina Circuit",
-      "location": "Abu Dhabi",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -973,7 +1079,9 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "AE",
+      "official_name": "Etihad Airways Abu Dhabi Grand Prix"
     }
   ]
 }

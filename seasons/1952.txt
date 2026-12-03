@@ -3,32 +3,33 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Swiss Grand Prix | Circuit Bremgarten | Bern | Sprint: no
-1952-05-18 TBD | Race | Winner: Piero Taruffi | Team: Ferrari
+Round 1 | Swiss Grand Prix | Circuit Bremgarten | Bern | Sprint: no | Country: CH | Official: Großer Preis der Schweiz
+1952-05-18 13:00 UTC | Race | Winner: Piero Taruffi | Team: Ferrari | Approx
 
-Round 2 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no
-1952-05-30 TBD | Race | Winner: Troy Ruttman | Team: Kuzma-Offenhauser
+Round 2 | Indianapolis 500 | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: Indianapolis 500
+1952-05-30 19:00 UTC | Race | Winner: Troy Ruttman | Team: Kuzma-Offenhauser | Approx
 
-Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1952-06-22 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1952-06-22 14:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no
-1952-07-06 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no | Country: FR | Official: Grand Prix de l'ACF
+1952-07-06 13:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1952-07-19 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1952-07-19 14:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1952-08-03 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1952-08-03 13:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 7 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1952-08-17 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 7 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1952-08-17 14:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx
 
-Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1952-09-07 TBD | Race | Winner: Alberto Ascari | Team: Ferrari
+Round 8 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: GRAN PREMIO D'ITALIA
+1952-09-07 14:00 UTC | Race | Winner: Alberto Ascari | Team: Ferrari | Approx

@@ -6,173 +6,200 @@
     {
       "round": 1,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-05-20",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Graham Hill",
         "team": "BRM"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 2,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-06-03",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Bruce McLaren",
         "team": "Cooper-Climax"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 3,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-06-17",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jim Clark",
         "team": "Lotus-Climax"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grand Prix de Belgique"
     },
     {
       "round": 4,
       "grand_prix": "French Grand Prix",
       "circuit": "Rouen-Les-Essarts",
-      "location": "Orival",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-07-08",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Dan Gurney",
         "team": "Porsche"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de l'A.C.F"
     },
     {
       "round": 5,
       "grand_prix": "British Grand Prix",
       "circuit": "Aintree Motor Racing Circuit",
-      "location": "Merseyside",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-07-21",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jim Clark",
         "team": "Lotus-Climax"
-      }
+      },
+      "country": "GB",
+      "official_name": "RAC British Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "Nürburg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-08-05",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Graham Hill",
         "team": "BRM"
-      }
+      },
+      "country": "DE",
+      "official_name": "Grosser Preis von Deutschland"
     },
     {
       "round": 7,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "circuit": "Autodromo di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-09-16",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Graham Hill",
         "team": "BRM"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia"
     },
     {
       "round": 8,
       "grand_prix": "United States Grand Prix",
-      "circuit": "Watkins Glen International",
-      "location": "New York",
+      "circuit": "Watkins Glen Grand Prix Race Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-10-07",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jim Clark",
         "team": "Lotus-Climax"
-      }
+      },
+      "country": "US",
+      "official_name": "United States Grand Prix"
     },
     {
       "round": 9,
       "grand_prix": "South African Grand Prix",
       "circuit": "Prince George Circuit",
-      "location": "East London",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1962-12-29",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Graham Hill",
         "team": "BRM"
-      }
+      },
+      "country": "ZA",
+      "official_name": "International RAC Grand Prix of South Africa"
     }
   ]
 }

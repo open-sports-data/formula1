@@ -7,153 +7,177 @@
       "round": 1,
       "grand_prix": "Swiss Grand Prix",
       "circuit": "Circuit Bremgarten",
-      "location": "Bern",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1951-05-27",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Juan Manuel Fangio",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "CH",
+      "official_name": "Großer Preis der Schweiz"
     },
     {
       "round": 2,
       "grand_prix": "Indianapolis 500",
       "circuit": "Indianapolis Motor Speedway",
-      "location": "Speedway",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1951-05-30",
-          "time": null
+          "time": "19:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Lee Wallard",
         "team": "Kurtis Kraft-Offenhauser"
-      }
+      },
+      "country": "US",
+      "official_name": "Indianapolis 500"
     },
     {
       "round": 3,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1951-06-17",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Giuseppe Farina",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grand Prix de Belgique"
     },
     {
       "round": 4,
       "grand_prix": "French Grand Prix",
       "circuit": "Reims-Gueux",
-      "location": "Gueux",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1951-07-01",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Juan Manuel Fangio Luigi Fagioli",
         "team": "Alfa Ro"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de l'ACF"
     },
     {
       "round": 5,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1951-07-14",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "José Froilán González",
         "team": "Ferrari"
-      }
+      },
+      "country": "GB",
+      "official_name": "RAC British Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "Nürburg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1951-07-29",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alberto Ascari",
         "team": "Ferrari"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 7,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "circuit": "Autodromo di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1951-09-16",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alberto Ascari",
         "team": "Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "GRAN PREMIO D'ITALIA"
     },
     {
       "round": 8,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Pedralbes Circuit",
-      "location": "Barcelona",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1951-10-28",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Juan Manuel Fangio",
         "team": "Alfa Romeo"
-      }
+      },
+      "country": "ES",
+      "official_name": "Gran Premio de España"
     }
   ]
 }

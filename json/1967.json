@@ -7,210 +7,243 @@
       "round": 1,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "Midrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-01-02",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Pedro Rodríguez",
         "team": "Cooper-Maserati"
-      }
+      },
+      "country": "ZA",
+      "official_name": "AA Grand Prix of South Africa"
     },
     {
       "round": 2,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-05-07",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Denny Hulme",
         "team": "Brabham-Repco"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix Automobile de Monaco"
     },
     {
       "round": 3,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-06-04",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jim Clark",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 4,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-06-18",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Dan Gurney",
         "team": "Eagle-Weslake"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grand Prix de Belgique"
     },
     {
       "round": 5,
       "grand_prix": "French Grand Prix",
       "circuit": "Bugatti Circuit",
-      "location": "Le Mans",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-07-02",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jack Brabham",
         "team": "Brabham-Repco"
-      }
+      },
+      "country": "FR",
+      "official_name": "Grand Prix de l'ACF"
     },
     {
       "round": 6,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-07-15",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jim Clark",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "GB",
+      "official_name": "RAC British Grand Prix"
     },
     {
       "round": 7,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "Nürburg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-08-06",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Denny Hulme",
         "team": "Brabham-Repco"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 8,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Mosport Park",
-      "location": "Bowmanville",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-08-27",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jack Brabham",
         "team": "Brabham-Repco"
-      }
+      },
+      "country": "CA",
+      "official_name": "Player's Grand Prix of Canada"
     },
     {
       "round": 9,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-09-10",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "John Surtees",
         "team": "Honda"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia"
     },
     {
       "round": 10,
       "grand_prix": "United States Grand Prix",
-      "circuit": "Watkins Glen International",
-      "location": "New York",
+      "circuit": "Watkins Glen Grand Prix Race Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-10-01",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jim Clark",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "United States Grand Prix"
     },
     {
       "round": 11,
       "grand_prix": "Mexican Grand Prix",
-      "circuit": "Magdalena Mixhuca",
-      "location": "Mexico City",
+      "circuit": "Autódromo Magdalena Mixhuca",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1967-10-22",
-          "time": null
+          "time": "20:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jim Clark",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "MX",
+      "official_name": "Gran Premio de Mexico"
     }
   ]
 }

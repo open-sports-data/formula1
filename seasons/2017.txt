@@ -3,68 +3,69 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2017-03-26 TBD | Race | Winner: Sebastian Vettel | Team: Ferrari
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2017 Formula 1 Rolex Australian Grand Prix
+2017-03-26 04:00 UTC | Race | Winner: Sebastian Vettel | Team: Ferrari | Approx
 
-Round 2 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2017-04-09 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 2 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: 2017 Formula 1 Heineken Chinese Grand Prix
+2017-04-09 07:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 3 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2017-04-16 TBD | Race | Winner: Sebastian Vettel | Team: Ferrari
+Round 3 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: 2017 Formula 1 Gulf Air Bahrain Grand Prix
+2017-04-16 15:00 UTC | Race | Winner: Sebastian Vettel | Team: Ferrari | Approx
 
-Round 4 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no
-2017-04-30 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 4 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no | Country: RU | Official: 2017 Formula 1 VTB Russian Grand Prix
+2017-04-30 12:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
-2017-05-14 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio de España Pirelli
+2017-05-14 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 6 | Monaco Grand Prix | &nbsp;Circuit de Monaco | Monte Carlo | Sprint: no
-2017-05-28 TBD | Race | Winner: Sebastian Vettel | Team: Ferrari
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2017-05-28 13:00 UTC | Race | Winner: Sebastian Vettel | Team: Ferrari | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2017-06-11 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2017-06-11 18:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 8 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no
-2017-06-25 TBD | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-TAG Heu
+Round 8 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no | Country: AZ | Official: FlyEmirates Azerbaijan Grand Prix
+2017-06-25 11:00 UTC | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-TAG Heu | Approx
 
-Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2017-07-09 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: FlyEmirates Grosser Preis von Österreich
+2017-07-09 13:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2017-07-16 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2017 Formula 1 Rolex British Grand Prix
+2017-07-16 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2017-07-30 TBD | Race | Winner: Sebastian Vettel | Team: Ferrari
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Pirelli Magyar Nagydíj
+2017-07-30 13:00 UTC | Race | Winner: Sebastian Vettel | Team: Ferrari | Approx
 
-Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2017-08-27 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2017 Formula 1 Pirelli Belgian Grand Prix
+2017-08-27 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2017-09-03 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Heineken d'Italia
+2017-09-03 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 14 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2017-09-17 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 14 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: Singapore Grand Prix
+2017-09-17 12:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 15 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2017-10-01 TBD | Race | Winner: align:"left" nowrap| Max Verstappen | Team: Red
+Round 15 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: 2017 Formula 1 Petronas Malaysia Grand Prix
+2017-10-01 07:00 UTC | Race | Winner: align:"left" nowrap| Max Verstappen | Team: Red | Approx
 
-Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
-2017-10-08 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2017 Formula 1 Japanese Grand Prix
+2017-10-08 05:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 17 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
-2017-10-22 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 17 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: 2017 Formula 1 United States Grand Prix
+2017-10-22 19:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 18 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
-2017-10-29 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-TAG Heuer
+Round 18 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de México
+2017-10-29 20:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-TAG Heuer | Approx
 
-Round 19 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2017-11-12 TBD | Race | Winner: Sebastian Vettel | Team: Ferrari
+Round 19 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio Heineken do Brasil
+2017-11-12 16:00 UTC | Race | Winner: Sebastian Vettel | Team: Ferrari | Approx
 
-Round 20 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2017-11-26 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 20 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: 2017 Formula 1 Etihad Airways Abu Dhabi Grand Prix
+2017-11-26 13:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx

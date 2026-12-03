@@ -3,47 +3,48 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1970-03-07 TBD | Race | Winner: Jack Brabham | Team: Brabham-Ford
+Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Fourth AA Grand Prix of South Africa
+1970-03-07 12:00 UTC | Race | Winner: Jack Brabham | Team: Brabham-Ford | Approx
 
-Round 2 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no
-1970-04-19 TBD | Race | Winner: Jackie Stewart | Team: March-Ford
+Round 2 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no | Country: ES | Official: Gran Premio de España
+1970-04-19 13:00 UTC | Race | Winner: Jackie Stewart | Team: March-Ford | Approx
 
-Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1970-05-10 TBD | Race | Winner: Jochen Rindt | Team: Lotus-Ford
+Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1970-05-10 14:00 UTC | Race | Winner: Jochen Rindt | Team: Lotus-Ford | Approx
 
-Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1970-06-07 TBD | Race | Winner: Pedro Rodríguez | Team: BRM
+Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1970-06-07 14:00 UTC | Race | Winner: Pedro Rodríguez | Team: BRM | Approx
 
-Round 5 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1970-06-21 TBD | Race | Winner: Jochen Rindt | Team: Lotus-Ford
+Round 5 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1970-06-21 14:00 UTC | Race | Winner: Jochen Rindt | Team: Lotus-Ford | Approx
 
-Round 6 | French Grand Prix | Circuit de Charade | Clermont-Ferrand | Sprint: no
-1970-07-05 TBD | Race | Winner: Jochen Rindt | Team: Lotus-Ford
+Round 6 | French Grand Prix | Circuit de Charade | Clermont-Ferrand | Sprint: no | Country: FR | Official: Grand Prix de France
+1970-07-05 13:00 UTC | Race | Winner: Jochen Rindt | Team: Lotus-Ford | Approx
 
-Round 7 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no
-1970-07-18 TBD | Race | Winner: Jochen Rindt | Team: Lotus-Ford
+Round 7 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1970-07-18 13:00 UTC | Race | Winner: Jochen Rindt | Team: Lotus-Ford | Approx
 
-Round 8 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1970-08-02 TBD | Race | Winner: Jochen Rindt | Team: Lotus-Ford
+Round 8 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1970-08-02 13:00 UTC | Race | Winner: Jochen Rindt | Team: Lotus-Ford | Approx
 
-Round 9 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1970-08-16 TBD | Race | Winner: Jacky Ickx | Team: Ferrari
+Round 9 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Großer Preis von Österreich
+1970-08-16 14:00 UTC | Race | Winner: Jacky Ickx | Team: Ferrari | Approx
 
-Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1970-09-06 TBD | Race | Winner: Clay Regazzoni | Team: Ferrari
+Round 10 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1970-09-06 13:00 UTC | Race | Winner: Clay Regazzoni | Team: Ferrari | Approx
 
-Round 11 | Canadian Grand Prix | Circuit Mont-Tremblant | Mont-Tremblant | Sprint: no
-1970-09-20 TBD | Race | Winner: Jacky Ickx | Team: Ferrari
+Round 11 | Canadian Grand Prix | Circuit Mont-Tremblant | Mont-Tremblant | Sprint: no | Country: CA | Official: Player's Grand Prix Canada
+1970-09-20 18:00 UTC | Race | Winner: Jacky Ickx | Team: Ferrari | Approx
 
-Round 12 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1970-10-04 TBD | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford
+Round 12 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1970-10-04 18:00 UTC | Race | Winner: Emerson Fittipaldi | Team: Lotus-Ford | Approx
 
-Round 13 | Mexican Grand Prix | Autódromo Magdalena Mixhuca | Mexico City | Sprint: no
-1970-10-25 TBD | Race | Winner: Jacky Ickx | Team: Ferrari
+Round 13 | Mexican Grand Prix | Autódromo Magdalena Mixhuca | Mexico City | Sprint: no | Country: MX | Official: Mexican Grand Prix
+1970-10-25 20:00 UTC | Race | Winner: Jacky Ickx | Team: Ferrari | Approx

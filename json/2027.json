@@ -7,8 +7,8 @@
       "round": 1,
       "grand_prix": "Bahrain Grand Prix",
       "circuit": "Bahrain International Circuit",
-      "location": "Sakhir",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -41,13 +41,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "BH",
+      "official_name": "Bahrain Grand Prix"
     },
     {
       "round": 2,
       "grand_prix": "Saudi Arabian Grand Prix",
       "circuit": "Jeddah Corniche Circuit",
-      "location": "Jeddah",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -81,14 +83,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "SA",
+      "official_name": "Saudi Arabian Grand Prix"
     },
     {
       "round": 3,
       "grand_prix": "Australian Grand Prix",
       "circuit": "Albert Park Circuit",
-      "location": "Melbourne",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -121,14 +125,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "AU",
+      "official_name": "Australian Grand Prix"
     },
     {
       "round": 4,
       "grand_prix": "Japanese Grand Prix",
-      "circuit": "Suzuka Circuit",
-      "location": "Suzuka",
-      "sprint": true,
+      "circuit": "Suzuka International Racing Course",
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -161,13 +167,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "JP",
+      "official_name": "Japanese Grand Prix"
     },
     {
       "round": 5,
       "grand_prix": "Chinese Grand Prix",
       "circuit": "Shanghai International Circuit",
-      "location": "Shanghai",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -201,13 +209,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "CN",
+      "official_name": "Chinese Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "Miami Grand Prix",
       "circuit": "Miami International Autodrome",
-      "location": "Miami Gardens, Florida",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -241,14 +251,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "US",
+      "official_name": "Miami Grand Prix"
     },
     {
       "round": 7,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -281,14 +293,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "CA",
+      "official_name": "Canadian Grand Prix"
     },
     {
       "round": 8,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monaco",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -321,13 +335,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
     },
     {
       "round": 9,
       "grand_prix": "Portuguese Grand Prix",
-      "circuit": "Algarve International Circuit",
-      "location": "Portimão",
+      "circuit": "Autódromo Internacional do Algarve",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -361,14 +377,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "PT",
+      "official_name": "Portuguese Grand Prix"
     },
     {
       "round": 10,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -401,13 +419,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "GB",
+      "official_name": "British Grand Prix"
     },
     {
       "round": 11,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Red Bull Ring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -441,13 +461,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "AT",
+      "official_name": "Austrian Grand Prix"
     },
     {
       "round": 12,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -481,13 +503,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
     },
     {
       "round": 13,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "Mogyoród",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -521,14 +545,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "HU",
+      "official_name": "Hungarian Grand Prix"
     },
     {
       "round": 14,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Monza Circuit",
-      "location": "Monza",
-      "sprint": true,
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -561,13 +587,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "IT",
+      "official_name": "Italian Grand Prix"
     },
     {
       "round": 15,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Madring",
-      "location": "Madrid",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -601,13 +629,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
     },
     {
       "round": 16,
       "grand_prix": "Azerbaijan Grand Prix",
       "circuit": "Baku City Circuit",
-      "location": "Baku",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -641,13 +671,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "AZ",
+      "official_name": "Azerbaijan Grand Prix"
     },
     {
       "round": 17,
       "grand_prix": "Turkish Grand Prix",
       "circuit": "Istanbul Park",
-      "location": "Istanbul",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -681,13 +713,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "TR",
+      "official_name": "Turkish Grand Prix"
     },
     {
       "round": 18,
       "grand_prix": "Singapore Grand Prix",
       "circuit": "Marina Bay Street Circuit",
-      "location": "Singapore",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -721,13 +755,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "SG",
+      "official_name": "Singapore Grand Prix"
     },
     {
       "round": 19,
       "grand_prix": "United States Grand Prix",
       "circuit": "Circuit of the Americas",
-      "location": "Austin, Texas",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -761,13 +797,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "US",
+      "official_name": "United States Grand Prix"
     },
     {
       "round": 20,
       "grand_prix": "Mexico City Grand Prix",
       "circuit": "Autódromo Hermanos Rodríguez",
-      "location": "Mexico City",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -801,14 +839,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "MX",
+      "official_name": "Mexico City Grand Prix"
     },
     {
       "round": 21,
       "grand_prix": "São Paulo Grand Prix",
-      "circuit": "Interlagos Circuit",
-      "location": "São Paulo",
-      "sprint": true,
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -841,13 +881,15 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "BR",
+      "official_name": "São Paulo Grand Prix"
     },
     {
       "round": 22,
       "grand_prix": "Las Vegas Grand Prix",
       "circuit": "Las Vegas Strip Circuit",
-      "location": "Paradise, Nevada",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -881,14 +923,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "US",
+      "official_name": "Las Vegas Grand Prix"
     },
     {
       "round": 23,
       "grand_prix": "Qatar Grand Prix",
       "circuit": "Lusail International Circuit",
-      "location": "Lusail",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -921,14 +965,16 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "QA",
+      "official_name": "Qatar Grand Prix"
     },
     {
       "round": 24,
       "grand_prix": "Abu Dhabi Grand Prix",
       "circuit": "Yas Marina Circuit",
-      "location": "Abu Dhabi",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -961,7 +1007,9 @@
           "time": null
         }
       ],
-      "result": null
+      "result": null,
+      "country": "AE",
+      "official_name": "Abu Dhabi Grand Prix"
     }
   ]
 }

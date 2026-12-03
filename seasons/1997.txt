@@ -3,59 +3,60 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-1997-03-09 TBD | Race | Winner: David Coulthard | Team: McLaren-Mercedes
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: Qantas Australian Grand Prix
+1997-03-09 04:00 UTC | Race | Winner: David Coulthard | Team: McLaren-Mercedes | Approx
 
-Round 2 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-1997-03-30 TBD | Race | Winner: Jacques Villeneuve | Team: Williams-Renault
+Round 2 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1997-03-30 17:00 UTC | Race | Winner: Jacques Villeneuve | Team: Williams-Renault | Approx
 
-Round 3 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no
-1997-04-13 TBD | Race | Winner: Jacques Villeneuve | Team: Williams-Renault
+Round 3 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio Marlboro de la Republica Argentina
+1997-04-13 17:00 UTC | Race | Winner: Jacques Villeneuve | Team: Williams-Renault | Approx
 
-Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-1997-04-27 TBD | Race | Winner: Heinz-Harald Frentzen | Team: Williams-Renault
+Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio di San Marino
+1997-04-27 13:00 UTC | Race | Winner: Heinz-Harald Frentzen | Team: Williams-Renault | Approx
 
-Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1997-05-11 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1997-05-11 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 6 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-1997-05-25 TBD | Race | Winner: Jacques Villeneuve | Team: Williams-Renault
+Round 6 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: <!--Gran Premio Marlboro de Espana-->
+1997-05-25 13:00 UTC | Race | Winner: Jacques Villeneuve | Team: Williams-Renault | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-1997-06-15 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Players du Canada
+1997-06-15 18:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 8 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-1997-06-29 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 8 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: French Grand Prix
+1997-06-29 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1997-07-13 TBD | Race | Winner: Jacques Villeneuve | Team: Williams-Renault
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1997-07-13 14:00 UTC | Race | Winner: Jacques Villeneuve | Team: Williams-Renault | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1997-07-27 TBD | Race | Winner: Gerhard Berger | Team: Benetton-Renault
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+1997-07-27 12:00 UTC | Race | Winner: Gerhard Berger | Team: Benetton-Renault | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-1997-08-10 TBD | Race | Winner: Jacques Villeneuve | Team: Williams-Renault
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Marlboro Magyar Nagydij
+1997-08-10 13:00 UTC | Race | Winner: Jacques Villeneuve | Team: Williams-Renault | Approx
 
-Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1997-08-24 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Belgian Grand Prix
+1997-08-24 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1997-09-07 TBD | Race | Winner: David Coulthard | Team: McLaren-Mercedes
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Italian Grand Prix
+1997-09-07 13:00 UTC | Race | Winner: David Coulthard | Team: McLaren-Mercedes | Approx
 
-Round 14 | Austrian Grand Prix | A1-Ring | Spielberg | Sprint: no
-1997-09-21 TBD | Race | Winner: Jacques Villeneuve | Team: Williams-Renault
+Round 14 | Austrian Grand Prix | A1-Ring | Spielberg | Sprint: no | Country: AT | Official: Grosser Preis von Österreich
+1997-09-21 13:00 UTC | Race | Winner: Jacques Villeneuve | Team: Williams-Renault | Approx
 
-Round 15 | Luxembourg Grand Prix | Nürburgring | Nürburg | Sprint: no
-1997-09-28 TBD | Race | Winner: Jacques Villeneuve | Team: Williams-Renault
+Round 15 | Luxembourg Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Grosser Preis von Luxemburg
+1997-09-28 12:00 UTC | Race | Winner: Jacques Villeneuve | Team: Williams-Renault | Approx
 
-Round 16 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-1997-10-12 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Fuji Television Japanese Grand Prix
+1997-10-12 05:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 17 | European Grand Prix | Circuito Permanente de Jerez | Jerez de la Frontera | Sprint: no
-1997-10-26 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 17 | European Grand Prix | Circuito de Jerez | Jerez de la Frontera | Sprint: no | Country: ES | Official: European Grand Prix
+1997-10-26 13:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx

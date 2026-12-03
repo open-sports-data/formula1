@@ -3,104 +3,163 @@
 # Sources: race dates, results and session times compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, results and session times where published. FP2/FP3 are missing for many Grands Prix (Wikipedia does not state them); Japan 2022 has no session times at all.
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
+Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Gulf Air Bahrain Grand Prix
 2021-03-26 11:30 UTC | Free Practice 1
 2021-03-26 15:00 UTC | Free Practice 2
-2021-03-28 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+2021-03-27 12:00 UTC | Free Practice 3
+2021-03-27 15:00 UTC | Qualifying
+2021-03-28 15:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
 
-Round 2 | Emilia Romagna Grand Prix | Imola Circuit | Imola | Sprint: no
+Round 2 | Emilia Romagna Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Pirelli Gran Premio del Made in Italy e dell'Emilia Romagna
 2021-04-16 09:00 UTC | Free Practice 1
 2021-04-16 12:30 UTC | Free Practice 2
+2021-04-17 09:00 UTC | Free Practice 3
+2021-04-17 12:00 UTC | Qualifying
 2021-04-18 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 3 | Portuguese Grand Prix | Algarve International Circuit | Portimão | Sprint: no
+Round 3 | Portuguese Grand Prix | Autódromo Internacional do Algarve | Portimão | Sprint: no | Country: PT | Official: Heineken Grande Prémio de Portugal
 2021-04-30 10:30 UTC | Free Practice 1
 2021-04-30 14:00 UTC | Free Practice 2
+2021-05-01 11:00 UTC | Free Practice 3
 2021-05-01 14:00 UTC | Qualifying
 2021-05-02 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
 
-Round 4 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
+Round 4 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: Aramco Gran Premio de España
 2021-05-07 09:30 UTC | Free Practice 1
 2021-05-07 13:00 UTC | Free Practice 2
+2021-05-08 10:00 UTC | Free Practice 3
 2021-05-08 13:00 UTC | Qualifying
 2021-05-09 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
 
-Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2021-05-23 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2021-05-20 09:30 UTC | Free Practice 1
+2021-05-20 13:00 UTC | Free Practice 2
+2021-05-22 10:00 UTC | Free Practice 3
+2021-05-22 13:00 UTC | Qualifying
+2021-05-23 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 6 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no
+Round 6 | Azerbaijan Grand Prix | Baku City Circuit | Baku | Sprint: no | Country: AZ | Official: Azerbaijan Grand Prix
 2021-06-04 08:30 UTC | Free Practice 1
+2021-06-04 12:00 UTC | Free Practice 2
+2021-06-05 09:00 UTC | Free Practice 3
 2021-06-05 12:00 UTC | Qualifying
 2021-06-06 12:00 UTC | Race | Winner: Sergio Pérez | Team: Red Bull Racing-Honda
 
-Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-2021-06-20 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+Round 7 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: Emirates Grand Prix de France
+2021-06-18 09:30 UTC | Free Practice 1
+2021-06-18 13:00 UTC | Free Practice 2
+2021-06-19 10:00 UTC | Free Practice 3
+2021-06-19 13:00 UTC | Qualifying
+2021-06-20 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 8 | Styrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2021-06-27 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+Round 8 | Styrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: BWT Großer Preis der Steiermark
+2021-06-25 09:30 UTC | Free Practice 1
+2021-06-25 13:00 UTC | Free Practice 2
+2021-06-26 10:00 UTC | Free Practice 3
+2021-06-26 13:00 UTC | Qualifying
+2021-06-27 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2021-07-04 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: BWT Großer Preis von Österreich
+2021-07-02 09:30 UTC | Free Practice 1
+2021-07-02 13:00 UTC | Free Practice 2
+2021-07-03 10:00 UTC | Free Practice 3
+2021-07-03 13:00 UTC | Qualifying
+2021-07-04 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: yes | Country: GB | Official: Pirelli British Grand Prix
 2021-07-16 13:30 UTC | Free Practice 1
 2021-07-16 17:00 UTC | Qualifying
 2021-07-17 11:00 UTC | Free Practice 2
 2021-07-17 15:30 UTC | Sprint Qualifying
-2021-07-18 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+2021-07-17 15:30 UTC | Sprint
+2021-07-18 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2021-08-01 TBD | Race | Winner: Esteban Ocon | Team: Alpine-Renault
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Rolex Magyar Nagydíj
+2021-07-30 09:30 UTC | Free Practice 1
+2021-07-30 13:00 UTC | Free Practice 2
+2021-07-31 10:00 UTC | Free Practice 3
+2021-07-31 13:00 UTC | Qualifying
+2021-08-01 13:00 UTC | Race | Winner: Esteban Ocon | Team: Alpine-Renault
 
-Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Rolex Belgian Grand Prix
+2021-08-27 09:30 UTC | Free Practice 1
+2021-08-27 13:00 UTC | Free Practice 2
+2021-08-28 10:00 UTC | Free Practice 3
 2021-08-28 13:00 UTC | Qualifying
-2021-08-29 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+2021-08-29 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 13 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
+Round 13 | Dutch Grand Prix | CM.com Circuit Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Heineken Dutch Grand Prix
+2021-09-03 09:30 UTC | Free Practice 1
+2021-09-03 13:00 UTC | Free Practice 2
+2021-09-04 10:00 UTC | Free Practice 3
 2021-09-04 13:00 UTC | Qualifying
-2021-09-05 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+2021-09-05 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 14 | Italian Grand Prix | Monza Circuit | Monza | Sprint: yes
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: yes | Country: IT | Official: Heineken Gran Premio d'Italia
+2021-09-10 12:30 UTC | Free Practice 1
 2021-09-10 14:30 UTC | Sprint Qualifying
+2021-09-11 14:30 UTC | Sprint
 2021-09-11 16:00 UTC | Qualifying
-2021-09-12 TBD | Race | Winner: Daniel Ricciardo | Team: McLaren-Mercedes
+2021-09-12 13:00 UTC | Race | Winner: Daniel Ricciardo | Team: McLaren-Mercedes
 
-Round 15 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no
-2021-09-24 18:30 UTC | Free Practice 1
-2021-09-25 22:00 UTC | Qualifying
-2021-09-26 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 15 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no | Country: RU | Official: VTB Russian Grand Prix
+2021-09-24 08:30 UTC | Free Practice 1
+2021-09-24 12:00 UTC | Free Practice 2
+2021-09-25 09:00 UTC | Free Practice 3
+2021-09-25 12:00 UTC | Qualifying
+2021-09-26 12:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
 
-Round 16 | Turkish Grand Prix | Istanbul Park | Tuzla | Sprint: no
+Round 16 | Turkish Grand Prix | Istanbul Park | Tuzla | Sprint: no | Country: TR | Official: Rolex Turkish Grand Prix
+2021-10-08 08:30 UTC | Free Practice 1
+2021-10-08 12:00 UTC | Free Practice 2
+2021-10-09 09:00 UTC | Free Practice 3
+2021-10-09 12:00 UTC | Qualifying
 2021-10-10 12:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes
 
-Round 17 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
+Round 17 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: Aramco United States Grand Prix
 2021-10-22 16:30 UTC | Free Practice 1
+2021-10-22 20:00 UTC | Free Practice 2
 2021-10-23 18:00 UTC | Free Practice 3
 2021-10-23 21:00 UTC | Qualifying
 2021-10-24 19:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 18 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
+Round 18 | Mexico City Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de la Ciudad de México
 2021-11-05 17:30 UTC | Free Practice 1
 2021-11-05 21:00 UTC | Free Practice 2
+2021-11-06 17:00 UTC | Free Practice 3
 2021-11-06 20:00 UTC | Qualifying
 2021-11-07 19:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
 
-Round 19 | São Paulo Grand Prix | Interlagos Circuit | São Paulo | Sprint: no
-2021-11-14 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 19 | São Paulo Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: yes | Country: BR | Official: Heineken Grande Prêmio de São Paulo
+2021-11-12 15:30 UTC | Free Practice 1
+2021-11-12 19:00 UTC | Qualifying
+2021-11-13 15:00 UTC | Free Practice 2
+2021-11-13 19:30 UTC | Sprint
+2021-11-14 17:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
 
-Round 20 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: no
-2021-11-21 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 20 | Qatar Grand Prix | Lusail International Circuit | Lusail | Sprint: no | Country: QA | Official: Ooredoo Qatar Grand Prix
+2021-11-19 10:30 UTC | Free Practice 1
+2021-11-19 14:00 UTC | Free Practice 2
+2021-11-20 11:00 UTC | Free Practice 3
+2021-11-20 14:00 UTC | Qualifying
+2021-11-21 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
 
-Round 21 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: no
-2021-12-05 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 21 | Saudi Arabian Grand Prix | Jeddah Corniche Circuit | Jeddah | Sprint: no | Country: SA | Official: STC Saudi Arabian Grand Prix
+2021-12-03 13:30 UTC | Free Practice 1
+2021-12-03 17:00 UTC | Free Practice 2
+2021-12-04 14:00 UTC | Free Practice 3
+2021-12-04 17:00 UTC | Qualifying
+2021-12-05 17:30 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
 
-Round 22 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
+Round 22 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: Etihad Airways Abu Dhabi Grand Prix
 2021-12-10 09:30 UTC | Free Practice 1
+2021-12-10 13:00 UTC | Free Practice 2
+2021-12-11 10:00 UTC | Free Practice 3
 2021-12-11 13:00 UTC | Qualifying
 2021-12-12 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda

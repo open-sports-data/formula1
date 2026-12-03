@@ -3,44 +3,45 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1968-01-01 TBD | Race | Winner: Jim Clark | Team: Lotus-Ford
+Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: AA Grand Prix of South Africa
+1968-01-01 12:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Ford | Approx
 
-Round 2 | Spanish Grand Prix | Circuito Permanente Del Jarama | Madrid | Sprint: no
-1968-05-12 TBD | Race | Winner: Graham Hill | Team: Lotus-Ford
+Round 2 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no | Country: ES | Official: Gran Premio de España
+1968-05-12 13:00 UTC | Race | Winner: Graham Hill | Team: Lotus-Ford | Approx
 
-Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1968-05-26 TBD | Race | Winner: Graham Hill | Team: Lotus-Ford
+Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile de Monaco
+1968-05-26 14:00 UTC | Race | Winner: Graham Hill | Team: Lotus-Ford | Approx
 
-Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1968-06-09 TBD | Race | Winner: Bruce McLaren | Team: McLaren-Ford
+Round 4 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1968-06-09 14:00 UTC | Race | Winner: Bruce McLaren | Team: McLaren-Ford | Approx
 
-Round 5 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1968-06-23 TBD | Race | Winner: Jackie Stewart | Team: Matra-Ford
+Round 5 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1968-06-23 14:00 UTC | Race | Winner: Jackie Stewart | Team: Matra-Ford | Approx
 
-Round 6 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no
-1968-07-07 TBD | Race | Winner: Jacky Ickx | Team: Ferrari
+Round 6 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no | Country: FR | Official: Grand Prix de France
+1968-07-07 13:00 UTC | Race | Winner: Jacky Ickx | Team: Ferrari | Approx
 
-Round 7 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no
-1968-07-20 TBD | Race | Winner: Jo Siffert | Team: Lotus-Ford
+Round 7 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1968-07-20 13:00 UTC | Race | Winner: Jo Siffert | Team: Lotus-Ford | Approx
 
-Round 8 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1968-08-04 TBD | Race | Winner: Jackie Stewart | Team: Matra-Ford
+Round 8 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland<br />XXVIII Grand Prix d'Europe
+1968-08-04 13:00 UTC | Race | Winner: Jackie Stewart | Team: Matra-Ford | Approx
 
-Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1968-09-08 TBD | Race | Winner: Denny Hulme | Team: McLaren-Ford
+Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1968-09-08 13:00 UTC | Race | Winner: Denny Hulme | Team: McLaren-Ford | Approx
 
-Round 10 | Canadian Grand Prix | Circuit Mont-Tremblant | Mont-Tremblant | Sprint: no
-1968-09-22 TBD | Race | Winner: Denny Hulme | Team: McLaren-Ford
+Round 10 | Canadian Grand Prix | Circuit Mont-Tremblant | Mont-Tremblant | Sprint: no | Country: CA | Official: Player's Grand Prix
+1968-09-22 18:00 UTC | Race | Winner: Denny Hulme | Team: McLaren-Ford | Approx
 
-Round 11 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1968-10-06 TBD | Race | Winner: Jackie Stewart | Team: Matra-Ford
+Round 11 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1968-10-06 18:00 UTC | Race | Winner: Jackie Stewart | Team: Matra-Ford | Approx
 
-Round 12 | Mexican Grand Prix | Magdalena Mixhuca | Mexico City | Sprint: no
-1968-11-03 TBD | Race | Winner: Graham Hill | Team: Lotus-Ford
+Round 12 | Mexican Grand Prix | Autódromo Magdalena Mixhuca | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de Mexico
+1968-11-03 20:00 UTC | Race | Winner: Graham Hill | Team: Lotus-Ford | Approx

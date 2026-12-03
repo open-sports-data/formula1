@@ -3,59 +3,60 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2002-03-03 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2002 Foster's Australian Grand Prix
+2002-03-03 04:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2002-03-17 TBD | Race | Winner: Ralf Schumacher | Team: Williams-BMW
+Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: 2002 Petronas Malaysian Grand Prix
+2002-03-17 07:00 UTC | Race | Winner: Ralf Schumacher | Team: Williams-BMW | Approx
 
-Round 3 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2002-03-31 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 3 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: 2002 Grande Prêmio do Brasil
+2002-03-31 17:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-2002-04-14 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio di San Marino
+2002-04-14 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-2002-04-28 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio Marlboro de España
+2002-04-28 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 6 | Austrian Grand Prix | A1-Ring | Spielberg | Sprint: no
-2002-05-12 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 6 | Austrian Grand Prix | A1-Ring | Spielberg | Sprint: no | Country: AT | Official: Grosser A1 Preis von Österreich
+2002-05-12 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 7 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2002-05-26 TBD | Race | Winner: David Coulthard | Team: McLaren-Mercedes
+Round 7 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2002-05-26 13:00 UTC | Race | Winner: David Coulthard | Team: McLaren-Mercedes | Approx
 
-Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2002-06-09 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Air Canada
+2002-06-09 18:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 9 | European Grand Prix | Nürburgring | Nürburg | Sprint: no
-2002-06-23 TBD | Race | Winner: Rubens Barrichello | Team: Ferrari
+Round 9 | European Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: 2002 Allianz Grand Prix of Europe
+2002-06-23 12:00 UTC | Race | Winner: Rubens Barrichello | Team: Ferrari | Approx
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2002-07-07 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2002 Foster's British Grand Prix
+2002-07-07 14:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 11 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-2002-07-21 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 11 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Mobil 1 Grand Prix de France
+2002-07-21 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2002-07-28 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+2002-07-28 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2002-08-18 TBD | Race | Winner: Rubens Barrichello | Team: Ferrari
+Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Marlboro Magyar Nagydíj
+2002-08-18 13:00 UTC | Race | Winner: Rubens Barrichello | Team: Ferrari | Approx
 
-Round 14 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2002-09-01 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 14 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2002 Foster's Belgian Grand Prix
+2002-09-01 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 15 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2002-09-15 TBD | Race | Winner: Rubens Barrichello | Team: Ferrari
+Round 15 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Vodafone d'Italia
+2002-09-15 13:00 UTC | Race | Winner: Rubens Barrichello | Team: Ferrari | Approx
 
-Round 16 | United States Grand Prix | Indianapolis Motor Speedway | Speedway | Sprint: no
-2002-09-29 TBD | Race | Winner: Rubens Barrichello | Team: Ferrari
+Round 16 | United States Grand Prix | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: 2002 SAP United States Grand Prix
+2002-09-29 19:00 UTC | Race | Winner: Rubens Barrichello | Team: Ferrari | Approx
 
-Round 17 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-2002-10-13 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 17 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2002 Fuji Television Japanese Grand Prix
+2002-10-13 05:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx

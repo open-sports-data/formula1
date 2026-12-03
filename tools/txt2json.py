@@ -5,13 +5,18 @@ sync. Only the standard library is used.
 
 Text format (see README.md):
   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+            | Country: <ISO alpha-2> | Official: <official event name>
   YYYY-MM-DD HH:MM UTC | <Session display> [| Winner: <driver> | Team: <team>]
   YYYY-MM-DD TBD | <Session display> [| Winner: ... | Team: ...]
+  YYYY-MM-DD HH:MM UTC | <Session display> [...] | Approx
+            (logical approximation of the time, marked as such — see
+            SOURCES.md; only Race lines carry it, 1950-2020)
 
 JSON per season:
   {"competition": "Formula 1", "season": <year>, "license": "CC0-1.0",
    "rounds": [{"round": n, "grand_prix": ..., "circuit": ...,
-     "location": ..., "sprint": bool,
+     "location": ..., "sprint": bool, "country": "ES",
+     "official_name": "Aramco Gran Premio de España",
      "sessions": [{"session": "FP1", "display": "Free Practice 1",
        "date": "YYYY-MM-DD", "time": "HH:MM"|null}, ...],
      "result": {"winner": ..., "team": ...}|null}]}
@@ -48,10 +53,17 @@ def parse_season(path, year):
                     location, sprint = parts[3], parts[4]
                 else:
                     location, sprint = "", parts[3]
+                country, official = "", gp
+                for p in parts[5:]:
+                    if p.startswith("Country:"):
+                        country = p[len("Country:"):].strip()
+                    elif p.startswith("Official:"):
+                        official = p[len("Official:"):].strip()
                 cur = {"round": n, "grand_prix": gp, "circuit": circuit,
                        "location": location,
                        "sprint": sprint.strip().lower().endswith("yes"),
-                       "sessions": [], "result": None}
+                       "sessions": [], "result": None,
+                       "country": country, "official_name": official}
                 rounds.append(cur)
                 continue
             m = re.match(r"^(\d{4}-\d{2}-\d{2}) "
@@ -64,9 +76,13 @@ def parse_season(path, year):
             kind = DISPLAY_TO_KIND.get(display)
             if kind is None:
                 raise ValueError(f"{path}: unknown session {display!r}")
-            cur["sessions"].append(
-                {"session": kind, "display": display,
-                 "date": date, "time": time})
+            session = {"session": kind, "display": display,
+                       "date": date, "time": time}
+            # "| Approx" trailing marker: a logical approximation of
+            # the time (1950-2020 races), not a published time.
+            if "Approx" in fields:
+                session["approx"] = True
+            cur["sessions"].append(session)
             if kind == "RACE" and len(fields) > 1:
                 wm = re.match(r"Winner:\s*(.+)$", fields[1])
                 tm = (re.match(r"Team:\s*(.+)$", fields[2])

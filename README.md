@@ -26,6 +26,7 @@ the product is what is built on it.
 
 ```text
 Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: yes
+        | Country: BH | Official: Gulf Air Bahrain Grand Prix
 2027-03-12 TBD | Free Practice 1
 2027-03-12 TBD | Sprint Qualifying
 2027-03-13 TBD | Sprint
@@ -33,21 +34,43 @@ Round 1 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: 
 2027-03-14 TBD | Race
 
 Round 12 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+        | Country: GB | Official: Qatar Airways British Grand Prix
 2024-07-05 11:30 UTC | Free Practice 1
 2024-07-05 15:00 UTC | Free Practice 2
 2024-07-06 10:30 UTC | Free Practice 3
 2024-07-06 14:00 UTC | Qualifying
 2024-07-07 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes
+
+Round 1 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
+        | Country: GB | Official: The Royal Automobile Club Grand Prix d'Europe Incorporating The British Grand Prix
+1950-05-13 14:00 UTC | Race | Winner: Giuseppe Farina | Team: Alfa Romeo | Approx
 ```
 
 - One `Round` header per Grand Prix, then one line per session.
+  The header carries the country of the Grand Prix (ISO alpha-2)
+  and the official event name, including the sponsor when it has
+  one (from the Wikipedia per-Grand-Prix article infobox; the
+  plain Grand Prix name when the infobox has none — a sponsor is
+  never invented).
+- The circuit is the **official name of the circuit at the time
+  the race takes place** (it may have changed name over the
+  years); the city is the venue's town, not an address.
 - Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint,
   Qualifying, Race. Standard weekend: FP1/FP2 on Friday, FP3 and
   Qualifying on Saturday, Race on Sunday. Sprint weekend: FP1 and
   Sprint Qualifying on Friday, Sprint and Qualifying on Saturday.
+  2021–2022 sprint weekends: FP1 + Qualifying on Friday, FP2 +
+  Sprint on Saturday (no FP3). 2023 sprint weekends: FP1 +
+  Qualifying + Sprint Qualifying + Sprint (no FP2/FP3).
 - All times are **UTC**. A session whose time is not published yet
-  (future season) or was never published (old seasons) is listed
-  as `TBD` — a time is never invented.
+  (future season) is listed as `TBD` — a future time is never
+  invented or approximated.
+- A past race whose time was never published carries a **logical
+  approximation, marked `| Approx`** (1950–2020 races only): the
+  per-venue pattern from the real times of later years at the
+  same circuit, or 14:00 local time by default. See `SOURCES.md`
+  for the method. An approximation is a placeholder, to be
+  replaced by a real published time when one is found.
 - Finished races carry the result on the Race line
   (`Winner: … | Team: …`).
 
@@ -67,6 +90,8 @@ One file per season, e.g.
       "grand_prix": "Bahrain Grand Prix",
       "circuit": "Bahrain International Circuit",
       "location": "Sakhir",
+      "country": "BH",
+      "official_name": "Gulf Air Bahrain Grand Prix",
       "sprint": true,
       "sessions": [
         {"session": "FP1", "display": "Free Practice 1",
@@ -80,22 +105,22 @@ One file per season, e.g.
 }
 ```
 
+An approximated session time (1950–2020 races only) carries
+`"approx": true` after `"time"`.
+
 ## Coverage
 
 | Era | Races | Session times |
 |---|---|---|
-| 1950–2020 | 1,035 races, dates + winners + constructors | None published anywhere (known gap) |
-| 2021 | 22 | 14/22 Grands Prix |
-| 2022 | 22 | 9/22 (Japan: none) |
-| 2023 | 22 | 18/22 |
-| 2024–2025 | 24 + 24 | All Grands Prix |
-| 2026 | 23 (22 finished + Abu Dhabi) | All finished Grands Prix |
+| 1950–2020 | 1,035 races, dates + winners + constructors | Race only: marked logical approximations (no published times anywhere); FP/qualifying not attempted |
+| 2021–2023 | 22 + 22 + 22 | All Grands Prix, all sessions (real times) |
+| 2024–2025 | 24 + 24 | All Grands Prix (real times) |
+| 2026 | 23 (22 finished + Abu Dhabi) | All finished Grands Prix (real times) |
 | 2027 | 24 (10 sprints) | Dates only — times TBD |
 
-FP2/FP3 times are missing for many 2021–2026 Grands Prix (47 of
-the 111 Grands Prix with sessions have no FP2, 53 have no FP3):
-the source does not state them. See `SOURCES.md` for the full
-per-era coverage and the list of known gaps.
+See `SOURCES.md` for the full per-era coverage, the
+approximation method, the scheduled-vs-actual convention and
+the list of known gaps.
 
 ## Sources and license
 
@@ -115,4 +140,6 @@ does and does not cover.
 - Never edit the `json/` files: they are regenerated daily.
 - Never invent a time. If a session time is not published, list the
   session as `TBD` (future) or leave it out (past, with the gap
-  noted in `SOURCES.md`).
+  noted in `SOURCES.md`). The one exception: a **past race** may
+  carry a logical approximation, but only marked `| Approx` (see
+  `SOURCES.md` for the method) and never for a future season.

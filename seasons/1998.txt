@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-1998-03-08 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 1998 Qantas Australian Grand Prix
+1998-03-08 04:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 2 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-1998-03-29 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 2 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio Marlboro do Brasil
+1998-03-29 17:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 3 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no
-1998-04-12 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 3 | Argentine Grand Prix | Autódromo Oscar Alfredo Gálvez | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio Marlboro Argentina
+1998-04-12 17:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-1998-04-26 TBD | Race | Winner: David Coulthard | Team: McLaren-Mercedes
+Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio di San Marino
+1998-04-26 13:00 UTC | Race | Winner: David Coulthard | Team: McLaren-Mercedes | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-1998-05-10 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio Marlboro de España
+1998-05-10 13:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1998-05-24 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1998-05-24 13:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-1998-06-07 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Player's du Canada
+1998-06-07 18:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 8 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-1998-06-28 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 8 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Mobil 1 Grand Prix de France
+1998-06-28 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1998-07-12 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1998-07-12 14:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 10 | Austrian Grand Prix | A1-Ring | Spielberg, Styria | Sprint: no
-1998-07-26 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 10 | Austrian Grand Prix | A1-Ring | Spielberg, Styria | Sprint: no | Country: AT | Official: Grosser Preis von Österreich
+1998-07-26 13:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1998-08-02 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+1998-08-02 12:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 12 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-1998-08-16 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 12 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Marlboro Magyar Nagydíj
+1998-08-16 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1998-08-30 TBD | Race | Winner: Damon Hill | Team: Jordan-Mugen-Honda
+Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Foster's Belgian Grand Prix
+1998-08-30 13:00 UTC | Race | Winner: Damon Hill | Team: Jordan-Mugen-Honda | Approx
 
-Round 14 | Italian Grand Prix | Autodromo Nazionale Monza | Monza | Sprint: no
-1998-09-13 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Campari d'Italia
+1998-09-13 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 15 | Luxembourg Grand Prix | Nürburgring | Nürburg | Sprint: no
-1998-09-27 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 15 | Luxembourg Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Grosser Warsteiner Preis von Luxemburg
+1998-09-27 12:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 16 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-1998-11-01 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Fuji Television Japanese Grand Prix
+1998-11-01 05:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx

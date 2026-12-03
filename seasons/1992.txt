@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1992-03-01 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Yellow Pages South African Grand Prix
+1992-03-01 12:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 2 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
-1992-03-22 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 2 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de México
+1992-03-22 20:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 3 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-1992-04-05 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 3 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1992-04-05 17:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 4 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
-1992-05-03 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 4 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio Tío Pepe de España
+1992-05-03 13:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 5 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-1992-05-17 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 5 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio Iceberg di San Marino
+1992-05-17 13:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1992-05-31 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: 50ème Grand Prix de Monaco
+1992-05-31 13:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no
-1992-06-14 TBD | Race | Winner: Gerhard Berger | Team: McLaren-Honda
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montréal | Sprint: no | Country: CA | Official: Grand Prix Molson du Canada
+1992-06-14 18:00 UTC | Race | Winner: Gerhard Berger | Team: McLaren-Honda | Approx
 
-Round 8 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-1992-07-05 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 8 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Rhône-Poulenc Grand Prix de France
+1992-07-05 12:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1992-07-12 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: British Grand Prix
+1992-07-12 14:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1992-07-26 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+1992-07-26 12:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-1992-08-16 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Marlboro Magyar Nagydíj
+1992-08-16 13:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1992-08-30 TBD | Race | Winner: Michael Schumacher | Team: Benetton-Ford
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1992-08-30 13:00 UTC | Race | Winner: Michael Schumacher | Team: Benetton-Ford | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1992-09-13 TBD | Race | Winner: Ayrton Senna | Team: McLaren-Honda
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Pioneer 63º Gran Premio d'Italia
+1992-09-13 13:00 UTC | Race | Winner: Ayrton Senna | Team: McLaren-Honda | Approx
 
-Round 14 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no
-1992-09-27 TBD | Race | Winner: Nigel Mansell | Team: Williams-Renault
+Round 14 | Portuguese Grand Prix | Autódromo do Estoril | Estoril | Sprint: no | Country: PT | Official: Grande Premio SG Gigante de Portugal
+1992-09-27 13:00 UTC | Race | Winner: Nigel Mansell | Team: Williams-Renault | Approx
 
-Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
-1992-10-25 TBD | Race | Winner: Riccardo Patrese | Team: Williams-Renault
+Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Fuji Television Japanese Grand Prix
+1992-10-25 05:00 UTC | Race | Winner: Riccardo Patrese | Team: Williams-Renault | Approx
 
-Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no
-1992-11-08 TBD | Race | Winner: Gerhard Berger | Team: McLaren-Honda
+Round 16 | Australian Grand Prix | Adelaide Street Circuit | Adelaide | Sprint: no | Country: AU | Official: Australian Grand Prix
+1992-11-08 03:30 UTC | Race | Winner: Gerhard Berger | Team: McLaren-Honda | Approx

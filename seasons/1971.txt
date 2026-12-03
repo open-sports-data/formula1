@@ -3,41 +3,42 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1971-03-06 TBD | Race | Winner: Mario Andretti | Team: Ferrari
+Round 1 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Fifth AA Grand Prix of South Africa
+1971-03-06 12:00 UTC | Race | Winner: Mario Andretti | Team: Ferrari | Approx
 
-Round 2 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Sprint: no
-1971-04-18 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 2 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Sprint: no | Country: ES | Official: Gran Premio de España
+1971-04-18 13:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1971-05-23 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 3 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1971-05-23 14:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 4 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1971-06-20 TBD | Race | Winner: Jacky Ickx | Team: Ferrari
+Round 4 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1971-06-20 14:00 UTC | Race | Winner: Jacky Ickx | Team: Ferrari | Approx
 
-Round 5 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1971-07-04 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 5 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: French Grand Prix
+1971-07-04 14:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1971-07-17 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 6 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: The Woolmark British Grand Prix
+1971-07-17 14:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 7 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1971-08-01 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 7 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1971-08-01 13:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 8 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1971-08-15 TBD | Race | Winner: Jo Siffert | Team: BRM
+Round 8 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Großer Preis von Österreich
+1971-08-15 14:00 UTC | Race | Winner: Jo Siffert | Team: BRM | Approx
 
-Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1971-09-05 TBD | Race | Winner: Peter Gethin | Team: BRM
+Round 9 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: 42º Gran Premio d'Italia
+1971-09-05 13:00 UTC | Race | Winner: Peter Gethin | Team: BRM | Approx
 
-Round 10 | Canadian Grand Prix | Mosport Park | Bowmanville | Sprint: no
-1971-09-19 TBD | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford
+Round 10 | Canadian Grand Prix | Mosport Park | Bowmanville | Sprint: no | Country: CA | Official: Player's Grand Prix Canada
+1971-09-19 18:00 UTC | Race | Winner: Jackie Stewart | Team: Tyrrell-Ford | Approx
 
-Round 11 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1971-10-03 TBD | Race | Winner: François Cevert | Team: Tyrrell-Ford
+Round 11 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1971-10-03 18:00 UTC | Race | Winner: François Cevert | Team: Tyrrell-Ford | Approx

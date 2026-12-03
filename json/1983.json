@@ -6,287 +6,332 @@
     {
       "round": 1,
       "grand_prix": "Brazilian Grand Prix",
-      "circuit": "Autodromo Jacarepaguá",
-      "location": "Rio de Janeiro",
+      "circuit": "Autódromo de Jacarepaguá",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-03-13",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nelson Piquet",
         "team": "Brabham-BMW"
-      }
+      },
+      "country": "BR",
+      "official_name": "Grande Prêmio do Brasil"
     },
     {
       "round": 2,
       "grand_prix": "United States Grand Prix West",
       "circuit": "Long Beach Street Circuit",
-      "location": "California",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-03-27",
-          "time": null
+          "time": "22:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "John Watson",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach"
     },
     {
       "round": 3,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "Le Castellet",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-04-17",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "Renault"
-      }
+      },
+      "country": "FR",
+      "official_name": "French Grand Prix"
     },
     {
       "round": 4,
       "grand_prix": "San Marino Grand Prix",
       "circuit": "Autodromo Dino Ferrari",
-      "location": "Imola",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-05-01",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Patrick Tambay",
         "team": "Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "San Marino Grand Prix"
     },
     {
       "round": 5,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-05-15",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Keke Rosberg",
         "team": "Williams-Ford"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 6,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-05-22",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "Renault"
-      }
+      },
+      "country": "BE",
+      "official_name": "Grote Prijs van Belgie"
     },
     {
       "round": 7,
       "grand_prix": "Detroit Grand Prix",
       "circuit": "Detroit Street Circuit",
-      "location": "Michigan",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-06-05",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michele Alboreto",
         "team": "Tyrrell-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "Detroit Grand Prix"
     },
     {
       "round": 8,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-06-12",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "René Arnoux",
         "team": "Ferrari"
-      }
+      },
+      "country": "CA",
+      "official_name": "Grand Prix Labatt du Canada"
     },
     {
       "round": 9,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-07-16",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "Renault"
-      }
+      },
+      "country": "GB",
+      "official_name": "Marlboro British Grand Prix"
     },
     {
       "round": 10,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "Hockenheim",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-08-07",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "René Arnoux",
         "team": "Ferrari"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 11,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Österreichring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-08-14",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alain Prost",
         "team": "Renault"
-      }
+      },
+      "country": "AT",
+      "official_name": "Holiday Großer Preis von Osterreich"
     },
     {
       "round": 12,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Park Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-08-28",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "René Arnoux",
         "team": "Ferrari"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 13,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-09-11",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nelson Piquet",
         "team": "Brabham-BMW"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio d'Italia"
     },
     {
       "round": 14,
       "grand_prix": "European Grand Prix",
       "circuit": "Brands Hatch",
-      "location": "West Kingsdown",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-09-25",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nelson Piquet",
         "team": "Brabham-BMW"
-      }
+      },
+      "country": "GB",
+      "official_name": "John Player Grand Prix of Europe"
     },
     {
       "round": 15,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "Midrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1983-10-15",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Riccardo Patrese",
         "team": "Brabham-BMW"
-      }
+      },
+      "country": "ZA",
+      "official_name": "Southern Sun Hotels South African Grand Prix"
     }
   ]
 }

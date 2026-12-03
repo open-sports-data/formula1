@@ -3,50 +3,51 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no
-1975-01-12 TBD | Race | Winner: Emerson Fittipaldi | Team: McLaren-Ford
+Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no | Country: AR | Official: Gran Premio de la Republica Argentina
+1975-01-12 17:00 UTC | Race | Winner: Emerson Fittipaldi | Team: McLaren-Ford | Approx
 
-Round 2 | Brazilian Grand Prix | Autodromo de Interlagos | São Paulo | Sprint: no
-1975-01-26 TBD | Race | Winner: Carlos Pace | Team: Brabham-Ford
+Round 2 | Brazilian Grand Prix | Autódromo de Interlagos | São Paulo | Sprint: no | Country: BR | Official: Brazilian Grand Prix
+1975-01-26 17:00 UTC | Race | Winner: Carlos Pace | Team: Brabham-Ford | Approx
 
-Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1975-03-01 TBD | Race | Winner: Jody Scheckter | Team: Tyrrell-Ford
+Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Lucky Strike Grand Prix of South Africa
+1975-03-01 12:00 UTC | Race | Winner: Jody Scheckter | Team: Tyrrell-Ford | Approx
 
-Round 4 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Sprint: no
-1975-04-27 TBD | Race | Winner: Jochen Mass | Team: McLaren-Ford
+Round 4 | Spanish Grand Prix | Montjuïc Circuit | Barcelona | Sprint: no | Country: ES | Official: Gran Premio de España
+1975-04-27 12:00 UTC | Race | Winner: Jochen Mass | Team: McLaren-Ford | Approx
 
-Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1975-05-11 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Gran Prix de Monaco
+1975-05-11 14:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 6 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
-1975-05-25 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 6 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no | Country: BE | Official: Belgian Grand Prix
+1975-05-25 13:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 7 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no
-1975-06-08 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 7 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no | Country: SE | Official: Swedish Grand Prix
+1975-06-08 13:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 8 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1975-06-22 TBD | Race | Winner: James Hunt | Team: Hesketh-Ford
+Round 8 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grand Prix Zandvoort
+1975-06-22 14:00 UTC | Race | Winner: James Hunt | Team: Hesketh-Ford | Approx
 
-Round 9 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1975-07-06 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 9 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: 61ème Grand Prix de France
+1975-07-06 14:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1975-07-19 TBD | Race | Winner: Emerson Fittipaldi | Team: McLaren-Ford
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: John Player Grand Prix
+1975-07-19 14:00 UTC | Race | Winner: Emerson Fittipaldi | Team: McLaren-Ford | Approx
 
-Round 11 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1975-08-03 TBD | Race | Winner: Carlos Reutemann | Team: Brabham-Ford
+Round 11 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1975-08-03 13:00 UTC | Race | Winner: Carlos Reutemann | Team: Brabham-Ford | Approx
 
-Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1975-08-17 TBD | Race | Winner: Vittorio Brambilla | Team: March-Ford
+Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Memphis Großer Preis von Österreich
+1975-08-17 14:00 UTC | Race | Winner: Vittorio Brambilla | Team: March-Ford | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1975-09-07 TBD | Race | Winner: Clay Regazzoni | Team: Ferrari
+Round 13 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Italian Grand Prix
+1975-09-07 13:00 UTC | Race | Winner: Clay Regazzoni | Team: Ferrari | Approx
 
-Round 14 | United States Grand Prix | Watkins Glen Grand Prix Course | New York | Sprint: no
-1975-10-05 TBD | Race | Winner: Niki Lauda | Team: Ferrari
+Round 14 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1975-10-05 18:00 UTC | Race | Winner: Niki Lauda | Team: Ferrari | Approx

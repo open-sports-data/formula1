@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-1999-03-07 TBD | Race | Winner: Eddie Irvine | Team: Ferrari
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 1999 Qantas Australian Grand Prix
+1999-03-07 04:00 UTC | Race | Winner: Eddie Irvine | Team: Ferrari | Approx
 
-Round 2 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-1999-04-11 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 2 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio Marlboro do Brasil
+1999-04-11 17:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 3 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-1999-05-02 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 3 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio Warsteiner di San Marino
+1999-05-02 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte-Carlo | Sprint: no
-1999-05-16 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 4 | Monaco Grand Prix | Circuit de Monaco | Monte-Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile de Monaco
+1999-05-16 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-1999-05-30 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio Marlboro de España
+1999-05-30 13:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-1999-06-13 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 6 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Air Canada
+1999-06-13 18:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 7 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-1999-06-27 TBD | Race | Winner: Heinz-Harald Frentzen | Team: Jordan-Mugen-Honda
+Round 7 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Mobil 1 Grand Prix de France
+1999-06-27 12:00 UTC | Race | Winner: Heinz-Harald Frentzen | Team: Jordan-Mugen-Honda | Approx
 
-Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1999-07-11 TBD | Race | Winner: David Coulthard | Team: McLaren-Mercedes
+Round 8 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 1999 RAC British Grand Prix
+1999-07-11 14:00 UTC | Race | Winner: David Coulthard | Team: McLaren-Mercedes | Approx
 
-Round 9 | Austrian Grand Prix | A1-Ring | Spielberg | Sprint: no
-1999-07-25 TBD | Race | Winner: Eddie Irvine | Team: Ferrari
+Round 9 | Austrian Grand Prix | A1-Ring | Spielberg | Sprint: no | Country: AT | Official: Großer Preis von Österreich
+1999-07-25 13:00 UTC | Race | Winner: Eddie Irvine | Team: Ferrari | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1999-08-01 TBD | Race | Winner: Eddie Irvine | Team: Ferrari
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+1999-08-01 12:00 UTC | Race | Winner: Eddie Irvine | Team: Ferrari | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-1999-08-15 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Marlboro Magyar Nagydíj
+1999-08-15 13:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1999-08-29 TBD | Race | Winner: David Coulthard | Team: McLaren-Mercedes
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Foster's Belgian Grand Prix
+1999-08-29 13:00 UTC | Race | Winner: David Coulthard | Team: McLaren-Mercedes | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1999-09-12 TBD | Race | Winner: Heinz-Harald Frentzen | Team: Jordan-Mugen-Honda
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: 70º Gran Premio Campari d'Italia
+1999-09-12 13:00 UTC | Race | Winner: Heinz-Harald Frentzen | Team: Jordan-Mugen-Honda | Approx
 
-Round 14 | European Grand Prix | Nürburgring | Nürburg | Sprint: no
-1999-09-26 TBD | Race | Winner: Johnny Herbert | Team: Stewart-Ford
+Round 14 | European Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: 1999 Warsteiner Grand Prix of Europe
+1999-09-26 12:00 UTC | Race | Winner: Johnny Herbert | Team: Stewart-Ford | Approx
 
-Round 15 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-1999-10-17 TBD | Race | Winner: Eddie Irvine | Team: Ferrari
+Round 15 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: 1999 Petronas Malaysian Grand Prix
+1999-10-17 07:00 UTC | Race | Winner: Eddie Irvine | Team: Ferrari | Approx
 
-Round 16 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-1999-10-31 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 16 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: Fuji Television Japanese Grand Prix
+1999-10-31 05:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx

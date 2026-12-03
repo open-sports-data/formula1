@@ -3,65 +3,66 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2014-03-16 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2014 Formula 1 Rolex Australian Grand Prix
+2014-03-16 04:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2014-03-30 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: Malaysian Grand Prix
+2014-03-30 07:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 3 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2014-04-06 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 3 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Bahrain Grand Prix
+2014-04-06 15:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 4 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2014-04-20 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 4 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: Chinese Grand Prix
+2014-04-20 07:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
-2014-05-11 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio de España Pirelli
+2014-05-11 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2014-05-25 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2014-05-25 13:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2014-06-08 TBD | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-Renault
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2014-06-08 18:00 UTC | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-Renault | Approx
 
-Round 8 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2014-06-22 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 8 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: DHL Grosser Preis Von Österreich
+2014-06-22 13:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2014-07-06 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Santander British Grand Prix
+2014-07-06 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2014-07-20 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: 2014 Formula 1 Grosser Preis Santander von Deutschland
+2014-07-20 12:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2014-07-27 TBD | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-Renault
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Pirelli Magyar Nagydíj
+2014-07-27 13:00 UTC | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-Renault | Approx
 
-Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2014-08-24 TBD | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-Renault
+Round 12 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2014 Formula 1 Shell Belgian Grand Prix
+2014-08-24 13:00 UTC | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-Renault | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2014-09-07 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+2014-09-07 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 14 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2014-09-21 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 14 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: 2014 Formula 1 Singapore Airlines Singapore Grand Prix
+2014-09-21 12:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 15 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-2014-10-05 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 15 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2014 Formula 1 Japanese Grand Prix
+2014-10-05 05:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 16 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no
-2014-10-12 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 16 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no | Country: RU | Official: 2014 Formula 1 Russian Grand Prix
+2014-10-12 11:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 17 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
-2014-11-02 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 17 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: 2014 Formula 1 United States Grand Prix
+2014-11-02 20:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 18 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2014-11-09 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 18 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio Petrobras do Brasil
+2014-11-09 16:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 19 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2014-11-23 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 19 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: 2014 Formula 1 Etihad Airways Abu Dhabi Grand Prix
+2014-11-23 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx

@@ -7,343 +7,397 @@
       "round": 1,
       "grand_prix": "Australian Grand Prix",
       "circuit": "Albert Park Circuit",
-      "location": "Melbourne",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-03-07",
-          "time": null
+          "time": "04:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "AU",
+      "official_name": "2004 Foster's Australian Grand Prix"
     },
     {
       "round": 2,
       "grand_prix": "Malaysian Grand Prix",
       "circuit": "Sepang International Circuit",
-      "location": "Sepang",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-03-21",
-          "time": null
+          "time": "07:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "MY",
+      "official_name": "2004 Petronas Malaysian Grand Prix"
     },
     {
       "round": 3,
       "grand_prix": "Bahrain Grand Prix",
       "circuit": "Bahrain International Circuit",
-      "location": "Sakhir",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-04-04",
-          "time": null
+          "time": "15:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "BH",
+      "official_name": "2004 Gulf Air Bahrain Grand Prix"
     },
     {
       "round": 4,
       "grand_prix": "San Marino Grand Prix",
       "circuit": "Autodromo Enzo e Dino Ferrari",
-      "location": "Imola",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-04-25",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio Foster's di San Marino"
     },
     {
       "round": 5,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuit de Catalunya",
-      "location": "Montmeló",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-05-09",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de España"
     },
     {
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monaco",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-05-23",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jarno Trulli",
         "team": "Renault"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 7,
       "grand_prix": "European Grand Prix",
       "circuit": "Nürburgring",
-      "location": "Nürburg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-05-30",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "DE",
+      "official_name": "2004 Formula 1 Allianz Grand Prix of Europe"
     },
     {
       "round": 8,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-06-13",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "CA",
+      "official_name": "Grand Prix du Canada"
     },
     {
       "round": 9,
       "grand_prix": "United States Grand Prix",
       "circuit": "Indianapolis Motor Speedway",
-      "location": "Speedway",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-06-20",
-          "time": null
+          "time": "19:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "US",
+      "official_name": "2004 Formula 1 United States Grand Prix"
     },
     {
       "round": 10,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit de Nevers Magny-Cours",
-      "location": "Magny Cours",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-07-04",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "FR",
+      "official_name": "Mobil 1 Grand Prix de France"
     },
     {
       "round": 11,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-07-11",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "GB",
+      "official_name": "2004 Formula 1 Foster's British Grand Prix"
     },
     {
       "round": 12,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "Hockenheim",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-07-25",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "DE",
+      "official_name": "Grosser Mobil 1 Preis von Deutschland"
     },
     {
       "round": 13,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "Mogyoród",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-08-15",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "HU",
+      "official_name": "Marlboro Magyar Nagydíj"
     },
     {
       "round": 14,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-08-29",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Kimi Räikkönen",
         "team": "McLaren-Mercedes"
-      }
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
     },
     {
       "round": 15,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-09-12",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Rubens Barrichello",
         "team": "Ferrari"
-      }
+      },
+      "country": "IT",
+      "official_name": "Gran Premio Vodafone d'Italia"
     },
     {
       "round": 16,
       "grand_prix": "Chinese Grand Prix",
       "circuit": "Shanghai International Circuit",
-      "location": "Shanghai",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-09-26",
-          "time": null
+          "time": "07:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Rubens Barrichello",
         "team": "Ferrari"
-      }
+      },
+      "country": "CN",
+      "official_name": "2004 Formula 1 Sinopec Chinese Grand Prix"
     },
     {
       "round": 17,
       "grand_prix": "Japanese Grand Prix",
-      "circuit": "Suzuka Circuit",
-      "location": "Suzuka",
+      "circuit": "Suzuka International Racing Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-10-10",
-          "time": null
+          "time": "05:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Michael Schumacher",
         "team": "Ferrari"
-      }
+      },
+      "country": "JP",
+      "official_name": "2004 Formula 1 Fuji Television Japanese Grand Prix"
     },
     {
       "round": 18,
       "grand_prix": "Brazilian Grand Prix",
       "circuit": "Autódromo José Carlos Pace",
-      "location": "São Paulo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-10-24",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Juan Pablo Montoya",
         "team": "Williams-BMW"
-      }
+      },
+      "country": "BR",
+      "official_name": "Grande Prêmio do Brasil"
     }
   ]
 }

@@ -7,286 +7,331 @@
       "round": 1,
       "grand_prix": "Argentine Grand Prix",
       "circuit": "Autódromo de Buenos Aires",
-      "location": "Buenos Aires",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-01-28",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Emerson Fittipaldi",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "AR",
+      "official_name": "Gran Premio de la Republica Argentina"
     },
     {
       "round": 2,
       "grand_prix": "Brazilian Grand Prix",
-      "circuit": "Autodromo de Interlagos",
-      "location": "São Paulo",
+      "circuit": "Autódromo de Interlagos",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-02-11",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Emerson Fittipaldi",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "BR",
+      "official_name": "Grande Prêmio do Brasil"
     },
     {
       "round": 3,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "Midrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-03-03",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "Tyrrell-Ford"
-      }
+      },
+      "country": "ZA",
+      "official_name": "Seventh AA Grand Prix of South Africa"
     },
     {
       "round": 4,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Montjuïc Circuit",
-      "location": "Barcelona",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-04-29",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Emerson Fittipaldi",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "ES",
+      "official_name": "Spanish Grand Prix"
     },
     {
       "round": 5,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit Zolder",
-      "location": "Heusden-Zolder",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-05-20",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "Tyrrell-Ford"
-      }
+      },
+      "country": "BE",
+      "official_name": "GROTE PRIJS VAN BELGIE"
     },
     {
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-06-03",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "Tyrrell-Ford"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 7,
       "grand_prix": "Swedish Grand Prix",
       "circuit": "Scandinavian Raceway",
-      "location": "Anderstorp",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-06-17",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Denny Hulme",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "SE",
+      "official_name": "Hitachi Grand Prix of Sweden"
     },
     {
       "round": 8,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "Le Castellet",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-07-01",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ronnie Peterson",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "FR",
+      "official_name": "French Grand Prix"
     },
     {
       "round": 9,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-07-14",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Peter Revson",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "GB",
+      "official_name": "John Player Grand Prix"
     },
     {
       "round": 10,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Park Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-07-29",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "Tyrrell-Ford"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grand Prix Zandvoort"
     },
     {
       "round": 11,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "Nürburg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-08-05",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jackie Stewart",
         "team": "Tyrrell-Ford"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 12,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Österreichring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-08-19",
-          "time": null
+          "time": "14:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ronnie Peterson",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "AT",
+      "official_name": "Memphis Großer Preis von Osterreich"
     },
     {
       "round": 13,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-09-09",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ronnie Peterson",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "IT",
+      "official_name": "44º Gran Premio d'Italia"
     },
     {
       "round": 14,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Mosport Park",
-      "location": "Bowmanville",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-09-23",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Peter Revson",
         "team": "McLaren-Ford"
-      }
+      },
+      "country": "CA",
+      "official_name": "Labatt's Grand Prix of Canada"
     },
     {
       "round": 15,
       "grand_prix": "United States Grand Prix",
-      "circuit": "Watkins Glen International",
-      "location": "New York",
+      "circuit": "Watkins Glen Grand Prix Race Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1973-10-07",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Ronnie Peterson",
         "team": "Lotus-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "United States Grand Prix"
     }
   ]
 }

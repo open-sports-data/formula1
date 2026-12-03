@@ -7,267 +7,309 @@
       "round": 1,
       "grand_prix": "Argentine Grand Prix",
       "circuit": "Autódromo de Buenos Aires",
-      "location": "Buenos Aires",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-01-13",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alan Jones",
         "team": "Williams-Ford"
-      }
+      },
+      "country": "AR",
+      "official_name": "Gran Premio de la Republica Argentina"
     },
     {
       "round": 2,
       "grand_prix": "Brazilian Grand Prix",
-      "circuit": "Autodromo de Interlagos",
-      "location": "São Paulo",
+      "circuit": "Autódromo de Interlagos",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-01-27",
-          "time": null
+          "time": "17:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "René Arnoux",
         "team": "Renault"
-      }
+      },
+      "country": "BR",
+      "official_name": "Grande Prêmio do Brasil"
     },
     {
       "round": 3,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "Midrand",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-03-01",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "René Arnoux",
         "team": "Renault"
-      }
+      },
+      "country": "ZA",
+      "official_name": "South African Nashua Grand Prix"
     },
     {
       "round": 4,
       "grand_prix": "United States Grand Prix West",
       "circuit": "Long Beach Street Circuit",
-      "location": "California",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-03-30",
-          "time": null
+          "time": "22:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nelson Piquet",
         "team": "Brabham-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "Toyota Grand Prix of Long Beach"
     },
     {
       "round": 5,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit Zolder",
-      "location": "Heusden-Zolder",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-05-04",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Didier Pironi",
         "team": "Ligier-Ford"
-      }
+      },
+      "country": "BE",
+      "official_name": "Belgian Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monte Carlo",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-05-18",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Carlos Reutemann",
         "team": "Williams-Ford"
-      }
+      },
+      "country": "MC",
+      "official_name": "Monaco Grand Prix"
     },
     {
       "round": 7,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "Le Castellet",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-06-29",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alan Jones",
         "team": "Williams-Ford"
-      }
+      },
+      "country": "FR",
+      "official_name": "French Grand Prix"
     },
     {
       "round": 8,
       "grand_prix": "British Grand Prix",
       "circuit": "Brands Hatch",
-      "location": "Kent",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-07-13",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alan Jones",
         "team": "Williams-Ford"
-      }
+      },
+      "country": "GB",
+      "official_name": "Marlboro British Grand Prix"
     },
     {
       "round": 9,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "Hockenheim",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-08-10",
-          "time": null
+          "time": "12:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jacques Laffite",
         "team": "Ligier-Ford"
-      }
+      },
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland"
     },
     {
       "round": 10,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Österreichring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-08-17",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Jean-Pierre Jabouille",
         "team": "Renault"
-      }
+      },
+      "country": "AT",
+      "official_name": "Großer Preis von Osterreich"
     },
     {
       "round": 11,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Park Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "Circuit van Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-08-31",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nelson Piquet",
         "team": "Brabham-Ford"
-      }
+      },
+      "country": "NL",
+      "official_name": "Grote Prijs van Nederland"
     },
     {
       "round": 12,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Dino Ferrari",
-      "location": "Imola",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-09-14",
-          "time": null
+          "time": "13:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Nelson Piquet",
         "team": "Brabham-Ford"
-      }
+      },
+      "country": "IT",
+      "official_name": "51º Gran Premio d'Italia"
     },
     {
       "round": 13,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Île Notre-Dame Circuit",
-      "location": "Montréal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-09-28",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alan Jones",
         "team": "Williams-Ford"
-      }
+      },
+      "country": "CA",
+      "official_name": "Grand Prix Labatt du Canada"
     },
     {
       "round": 14,
       "grand_prix": "United States Grand Prix",
-      "circuit": "Watkins Glen Grand Prix Course",
-      "location": "New York State",
+      "circuit": "Watkins Glen Grand Prix Race Course",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "RACE",
           "display": "Race",
           "date": "1980-10-05",
-          "time": null
+          "time": "18:00",
+          "approx": true
         }
       ],
       "result": {
         "winner": "Alan Jones",
         "team": "Williams-Ford"
-      }
+      },
+      "country": "US",
+      "official_name": "Toyota United States Grand Prix"
     }
   ]
 }

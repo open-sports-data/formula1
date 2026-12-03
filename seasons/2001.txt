@@ -3,59 +3,60 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2001-03-04 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2001 Qantas Australian Grand Prix
+2001-03-04 04:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2001-03-18 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 2 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: 2001 Petronas Malaysian Grand Prix
+2001-03-18 07:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 3 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2001-04-01 TBD | Race | Winner: David Coulthard | Team: McLaren-Mercedes
+Round 3 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio Marlboro do Brasil
+2001-04-01 17:00 UTC | Race | Winner: David Coulthard | Team: McLaren-Mercedes | Approx
 
-Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no
-2001-04-15 TBD | Race | Winner: Ralf Schumacher | Team: Williams-BMW
+Round 4 | San Marino Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Gran Premio Warsteiner di San Marino
+2001-04-15 13:00 UTC | Race | Winner: Ralf Schumacher | Team: Williams-BMW | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no
-2001-04-29 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 5 | Spanish Grand Prix | Circuit de Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio Marlboro de Espana
+2001-04-29 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 6 | Austrian Grand Prix | A1-Ring | Spielberg | Sprint: no
-2001-05-13 TBD | Race | Winner: David Coulthard | Team: McLaren-Mercedes
+Round 6 | Austrian Grand Prix | A1-Ring | Spielberg | Sprint: no | Country: AT | Official: Grosser A1 Preis von Österreich
+2001-05-13 13:00 UTC | Race | Winner: David Coulthard | Team: McLaren-Mercedes | Approx
 
-Round 7 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-2001-05-27 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 7 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2001-05-27 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2001-06-10 TBD | Race | Winner: Ralf Schumacher | Team: Williams-BMW
+Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Air Canada
+2001-06-10 18:00 UTC | Race | Winner: Ralf Schumacher | Team: Williams-BMW | Approx
 
-Round 9 | European Grand Prix | Nürburgring | Nürburg | Sprint: no
-2001-06-24 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 9 | European Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: 2001 Warsteiner Grand Prix of Europe
+2001-06-24 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 10 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no
-2001-07-01 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 10 | French Grand Prix | Circuit de Nevers Magny-Cours | Magny-Cours | Sprint: no | Country: FR | Official: Mobil 1 Grand Prix de France
+2001-07-01 12:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 11 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2001-07-15 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 11 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2001 Foster's British Grand Prix
+2001-07-15 14:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2001-07-29 TBD | Race | Winner: Ralf Schumacher | Team: Williams-BMW
+Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Mobil 1 Preis von Deutschland
+2001-07-29 12:00 UTC | Race | Winner: Ralf Schumacher | Team: Williams-BMW | Approx
 
-Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2001-08-19 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 13 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Marlboro Magyar Nagydíj
+2001-08-19 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 14 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2001-09-02 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 14 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2001 Foster's Belgian Grand Prix
+2001-09-02 13:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx
 
-Round 15 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2001-09-16 TBD | Race | Winner: Juan Pablo Montoya | Team: Williams-BMW
+Round 15 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Campari d'Italia
+2001-09-16 13:00 UTC | Race | Winner: Juan Pablo Montoya | Team: Williams-BMW | Approx
 
-Round 16 | United States Grand Prix | Indianapolis Motor Speedway | Speedway | Sprint: no
-2001-09-30 TBD | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes
+Round 16 | United States Grand Prix | Indianapolis Motor Speedway | Speedway | Sprint: no | Country: US | Official: 2001 SAP United States Grand Prix
+2001-09-30 19:00 UTC | Race | Winner: Mika Häkkinen | Team: McLaren-Mercedes | Approx
 
-Round 17 | Japanese Grand Prix | Suzuka Circuit | Suzuka | Sprint: no
-2001-10-14 TBD | Race | Winner: Michael Schumacher | Team: Ferrari
+Round 17 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2001 Fuji Television Japanese Grand Prix
+2001-10-14 05:00 UTC | Race | Winner: Michael Schumacher | Team: Ferrari | Approx

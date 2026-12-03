@@ -3,35 +3,36 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1966-05-22 TBD | Race | Winner: Jackie Stewart | Team: BRM
+Round 1 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix Automobile de Monaco
+1966-05-22 14:00 UTC | Race | Winner: Jackie Stewart | Team: BRM | Approx
 
-Round 2 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1966-06-12 TBD | Race | Winner: John Surtees | Team: Ferrari
+Round 2 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1966-06-12 14:00 UTC | Race | Winner: John Surtees | Team: Ferrari | Approx
 
-Round 3 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no
-1966-07-03 TBD | Race | Winner: Jack Brabham | Team: Brabham-Repco
+Round 3 | French Grand Prix | Reims-Gueux | Gueux | Sprint: no | Country: FR | Official: Grand Prix de l'ACF
+1966-07-03 13:00 UTC | Race | Winner: Jack Brabham | Team: Brabham-Repco | Approx
 
-Round 4 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no
-1966-07-16 TBD | Race | Winner: Jack Brabham | Team: Brabham-Repco
+Round 4 | British Grand Prix | Brands Hatch | West Kingsdown | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1966-07-16 13:00 UTC | Race | Winner: Jack Brabham | Team: Brabham-Repco | Approx
 
-Round 5 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1966-07-24 TBD | Race | Winner: Jack Brabham | Team: Brabham-Repco
+Round 5 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1966-07-24 14:00 UTC | Race | Winner: Jack Brabham | Team: Brabham-Repco | Approx
 
-Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1966-08-07 TBD | Race | Winner: Jack Brabham | Team: Brabham-Repco
+Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1966-08-07 13:00 UTC | Race | Winner: Jack Brabham | Team: Brabham-Repco | Approx
 
-Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1966-09-04 TBD | Race | Winner: Ludovico Scarfiotti | Team: Ferrari
+Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1966-09-04 13:00 UTC | Race | Winner: Ludovico Scarfiotti | Team: Ferrari | Approx
 
-Round 8 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1966-10-02 TBD | Race | Winner: Jim Clark | Team: Lotus-BRM
+Round 8 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1966-10-02 18:00 UTC | Race | Winner: Jim Clark | Team: Lotus-BRM | Approx
 
-Round 9 | Mexican Grand Prix | Magdalena Mixhuca | Mexico City | Sprint: no
-1966-10-23 TBD | Race | Winner: John Surtees | Team: Cooper-Maserati
+Round 9 | Mexican Grand Prix | Autódromo Magdalena Mixhuca | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de Mexico
+1966-10-23 20:00 UTC | Race | Winner: John Surtees | Team: Cooper-Maserati | Approx

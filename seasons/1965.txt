@@ -3,38 +3,39 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | South African Grand Prix | Prince George Circuit | East London | Sprint: no
-1965-01-01 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 1 | South African Grand Prix | Prince George Circuit | East London | Sprint: no | Country: ZA | Official: International RAC Grand Prix of South Africa
+1965-01-01 12:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1965-05-30 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1965-05-30 14:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1965-06-13 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1965-06-13 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 4 | French Grand Prix | Charade Circuit | Clermont-Ferrand | Sprint: no
-1965-06-27 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 4 | French Grand Prix | Circuit de Charade | Clermont-Ferrand | Sprint: no | Country: FR | Official: Grand Prix de l'ACF
+1965-06-27 13:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1965-07-10 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 5 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1965-07-10 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 6 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1965-07-18 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 6 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1965-07-18 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 7 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1965-08-01 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 7 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1965-08-01 13:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1965-09-12 TBD | Race | Winner: Jackie Stewart | Team: BRM
+Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1965-09-12 14:00 UTC | Race | Winner: Jackie Stewart | Team: BRM | Approx
 
-Round 9 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1965-10-03 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 9 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1965-10-03 18:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 10 | Mexican Grand Prix | Magdalena Mixhuca | Mexico City | Sprint: no
-1965-10-24 TBD | Race | Winner: Richie Ginther | Team: Honda
+Round 10 | Mexican Grand Prix | Autódromo Magdalena Mixhuca | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de Mexico
+1965-10-24 20:00 UTC | Race | Winner: Richie Ginther | Team: Honda | Approx

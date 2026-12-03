@@ -3,59 +3,60 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2020-07-05 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 1 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: Rolex Großer Preis von Österreich
+2020-07-05 13:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx
 
-Round 2 | Styrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2020-07-12 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 2 | Styrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: Pirelli Grosser Preis der Steiermark
+2020-07-12 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 3 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2020-07-19 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 3 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Aramco Magyar Nagydíj
+2020-07-19 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2020-08-02 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 4 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Pirelli British Grand Prix
+2020-08-02 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 5 | 70th Anniversary Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2020-08-09 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+Round 5 | 70th Anniversary Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Emirates Formula 1 70th Anniversary Grand Prix
+2020-08-09 14:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda | Approx
 
-Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
-2020-08-16 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 6 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: Aramco Gran Premio de España
+2020-08-16 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2020-08-30 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 7 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Rolex Belgian Grand Prix
+2020-08-30 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2020-09-06 TBD | Race | Winner: Pierre Gasly | Team: AlphaTauri-Honda
+Round 8 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Heineken d'Italia
+2020-09-06 13:00 UTC | Race | Winner: Pierre Gasly | Team: AlphaTauri-Honda | Approx
 
-Round 9 | Tuscan Grand Prix | Autodromo Internazionale del Mugello | Scarperia e San Piero | Sprint: no
-2020-09-13 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 9 | Tuscan Grand Prix | Autodromo Internazionale del Mugello | Scarperia e San Piero | Sprint: no | Country: IT | Official: Pirelli Gran Premio della Toscana Ferrari 1000
+2020-09-13 12:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 10 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no
-2020-09-27 TBD | Race | Winner: Valtteri Bottas | Team: Mercedes
+Round 10 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no | Country: RU | Official: VTB Russian Grand Prix
+2020-09-27 12:00 UTC | Race | Winner: Valtteri Bottas | Team: Mercedes | Approx
 
-Round 11 | Eifel Grand Prix | Nürburgring | Nürburg | Sprint: no
-2020-10-11 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 11 | Eifel Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Aramco Großer Preis der Eifel
+2020-10-11 12:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 12 | Portuguese Grand Prix | Autódromo Internacional do Algarve | Portimão | Sprint: no
-2020-10-25 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 12 | Portuguese Grand Prix | Autódromo Internacional do Algarve | Portimão | Sprint: no | Country: PT | Official: Heineken Grande Prémio de Portugal
+2020-10-25 15:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 13 | Emilia Romagna Grand Prix | Autodromo Internazionale Enzo e Dino Ferrari | Imola | Sprint: no
-2020-11-01 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 13 | Emilia Romagna Grand Prix | Autodromo Enzo e Dino Ferrari | Imola | Sprint: no | Country: IT | Official: Emirates Gran Premio dell'Emilia Romagna
+2020-11-01 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 14 | Turkish Grand Prix | Istanbul Park | Tuzla | Sprint: no
-2020-11-15 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 14 | Turkish Grand Prix | Istanbul Park | Tuzla | Sprint: no | Country: TR | Official: DHL Turkish Grand Prix
+2020-11-15 12:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 15 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2020-11-29 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 15 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Gulf Air Bahrain Grand Prix
+2020-11-29 15:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 16 | Sakhir Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2020-12-06 TBD | Race | Winner: Sergio Pérez | Team: nowrap data-sort-value="RA
+Round 16 | Sakhir Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: Rolex Sakhir Grand Prix
+2020-12-06 15:00 UTC | Race | Winner: Sergio Pérez | Team: nowrap data-sort-value="RA | Approx
 
-Round 17 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2020-12-13 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda
+Round 17 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: Etihad Airways Abu Dhabi Grand Prix
+2020-12-13 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Honda | Approx

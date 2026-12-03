@@ -3,71 +3,72 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no
-2016-03-20 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 1 | Australian Grand Prix | Albert Park Circuit | Melbourne | Sprint: no | Country: AU | Official: 2016 Formula 1 Rolex Australian Grand Prix
+2016-03-20 04:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 2 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no
-2016-04-03 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 2 | Bahrain Grand Prix | Bahrain International Circuit | Sakhir | Sprint: no | Country: BH | Official: 2016 Formula 1 Gulf Air Bahrain Grand Prix
+2016-04-03 15:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 3 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no
-2016-04-17 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 3 | Chinese Grand Prix | Shanghai International Circuit | Shanghai | Sprint: no | Country: CN | Official: 2016 Formula 1 Pirelli Chinese Grand Prix
+2016-04-17 07:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 4 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no
-2016-05-01 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 4 | Russian Grand Prix | Sochi Autodrom | Sochi | Sprint: no | Country: RU | Official: 2016 Formula 1 Russian Grand Prix
+2016-05-01 12:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no
-2016-05-15 TBD | Race | Winner: Max Verstappen | Team: Red Bull Racing-TAG Heuer
+Round 5 | Spanish Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Sprint: no | Country: ES | Official: Gran Premio de España Pirelli
+2016-05-15 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-TAG Heuer | Approx
 
-Round 6 | Monaco Grand Prix | &nbsp;Circuit de Monaco | Monte Carlo | Sprint: no
-2016-05-29 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 6 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+2016-05-29 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-2016-06-12 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 7 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix du Canada
+2016-06-12 18:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 8 | European Grand Prix | Baku City Circuit | Baku | Sprint: no
-2016-06-19 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 8 | European Grand Prix | Baku City Circuit | Baku | Sprint: no | Country: AZ | Official: Rolex Grand Prix of Europe
+2016-06-19 11:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no
-2016-07-03 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 9 | Austrian Grand Prix | Red Bull Ring | Spielberg | Sprint: no | Country: AT | Official: Pirelli Grosser Preis von Österreich
+2016-07-03 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-2016-07-10 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 10 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: 2016 Formula 1 British Grand Prix
+2016-07-10 14:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no
-2016-07-24 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 11 | Hungarian Grand Prix | Hungaroring | Mogyoród | Sprint: no | Country: HU | Official: Magyar Nagydíj
+2016-07-24 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-2016-07-31 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 12 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Grosser Preis von Deutschland
+2016-07-31 12:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-2016-08-28 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 13 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: 2016 Formula 1 Belgian Grand Prix
+2016-08-28 13:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-2016-09-04 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio Heineken d'Italia
+2016-09-04 13:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no
-2016-09-18 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 15 | Singapore Grand Prix | Marina Bay Street Circuit | Singapore | Sprint: no | Country: SG | Official: Singapore Grand Prix
+2016-09-18 12:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 16 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no
-2016-10-02 TBD | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-TAG Heu
+Round 16 | Malaysian Grand Prix | Sepang International Circuit | Kuala Lumpur | Sprint: no | Country: MY | Official: 2016 Formula 1 Petronas Malaysia Grand Prix
+2016-10-02 07:00 UTC | Race | Winner: Daniel Ricciardo | Team: Red Bull Racing-TAG Heu | Approx
 
-Round 17 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no
-2016-10-09 TBD | Race | Winner: Nico Rosberg | Team: Mercedes
+Round 17 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Sprint: no | Country: JP | Official: 2016 Formula 1 Emirates Japanese Grand Prix
+2016-10-09 05:00 UTC | Race | Winner: Nico Rosberg | Team: Mercedes | Approx
 
-Round 18 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no
-2016-10-23 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 18 | United States Grand Prix | Circuit of the Americas | Austin, Texas | Sprint: no | Country: US | Official: 2016 Formula 1 United States Grand Prix
+2016-10-23 19:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 19 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no
-2016-10-30 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 19 | Mexican Grand Prix | Autódromo Hermanos Rodríguez | Mexico City | Sprint: no | Country: MX | Official: Gran Premio de México
+2016-10-30 20:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 20 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no
-2016-11-13 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 20 | Brazilian Grand Prix | Autódromo José Carlos Pace | São Paulo | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+2016-11-13 16:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx
 
-Round 21 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no
-2016-11-27 TBD | Race | Winner: Lewis Hamilton | Team: Mercedes
+Round 21 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | Country: AE | Official: 2016 Formula 1 Etihad Airways Abu Dhabi Grand Prix
+2016-11-27 13:00 UTC | Race | Winner: Lewis Hamilton | Team: Mercedes | Approx

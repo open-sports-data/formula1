@@ -3,56 +3,57 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Argentine Grand Prix | Autodromo de Buenos Aires | Buenos Aires | Sprint: no
-1978-01-15 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+Round 1 | Argentine Grand Prix | Autódromo de Buenos Aires | Buenos Aires | Sprint: no | Country: AR | Official: Argentine Grand Prix
+1978-01-15 17:00 UTC | Race | Winner: Mario Andretti | Team: Lotus-Ford | Approx
 
-Round 2 | Brazilian Grand Prix | Jacarepaguá | Rio de Janeiro | Sprint: no
-1978-01-29 TBD | Race | Winner: Carlos Reutemann | Team: Ferrari
+Round 2 | Brazilian Grand Prix | Autódromo de Jacarepaguá | Rio de Janeiro | Sprint: no | Country: BR | Official: Brazilian Grand Prix
+1978-01-29 17:00 UTC | Race | Winner: Carlos Reutemann | Team: Ferrari | Approx
 
-Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1978-03-04 TBD | Race | Winner: Ronnie Peterson | Team: Lotus-Ford
+Round 3 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Citizen and Asseng Grand Prix of South Africa
+1978-03-04 12:00 UTC | Race | Winner: Ronnie Peterson | Team: Lotus-Ford | Approx
 
-Round 4 | United States Grand Prix West | Long Beach Street Circuit | Long Beach | Sprint: no
-1978-04-02 TBD | Race | Winner: Carlos Reutemann | Team: Ferrari
+Round 4 | United States Grand Prix West | Long Beach Street Circuit | Long Beach | Sprint: no | Country: US | Official: Long Beach Grand Prix
+1978-04-02 22:00 UTC | Race | Winner: Carlos Reutemann | Team: Ferrari | Approx
 
-Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1978-05-07 TBD | Race | Winner: Patrick Depailler | Team: Tyrrell-Ford
+Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Monaco Grand Prix
+1978-05-07 13:00 UTC | Race | Winner: Patrick Depailler | Team: Tyrrell-Ford | Approx
 
-Round 6 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no
-1978-05-21 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+Round 6 | Belgian Grand Prix | Circuit Zolder | Heusden-Zolder | Sprint: no | Country: BE | Official: Belgian Grand Prix
+1978-05-21 12:00 UTC | Race | Winner: Mario Andretti | Team: Lotus-Ford | Approx
 
-Round 7 | Spanish Grand Prix | Circuito Permanente Del Jarama | Madrid | Sprint: no
-1978-06-04 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+Round 7 | Spanish Grand Prix | Circuito Permanente del Jarama | Madrid | Sprint: no | Country: ES | Official: Gran Premio de España
+1978-06-04 12:00 UTC | Race | Winner: Mario Andretti | Team: Lotus-Ford | Approx
 
-Round 8 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no
-1978-06-17 TBD | Race | Winner: Niki Lauda | Team: Brabham-Alfa Romeo
+Round 8 | Swedish Grand Prix | Scandinavian Raceway | Anderstorp | Sprint: no | Country: SE | Official: Swedish Grand Prix
+1978-06-17 13:00 UTC | Race | Winner: Niki Lauda | Team: Brabham-Alfa Romeo | Approx
 
-Round 9 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1978-07-02 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+Round 9 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: Grand Prix de France
+1978-07-02 13:00 UTC | Race | Winner: Mario Andretti | Team: Lotus-Ford | Approx
 
-Round 10 | British Grand Prix | Brands Hatch | Kent | Sprint: no
-1978-07-16 TBD | Race | Winner: Carlos Reutemann | Team: Ferrari
+Round 10 | British Grand Prix | Brands Hatch | Kent | Sprint: no | Country: GB | Official: John Player British Grand Prix
+1978-07-16 13:00 UTC | Race | Winner: Carlos Reutemann | Team: Ferrari | Approx
 
-Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1978-07-30 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+Round 11 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: German Grand Prix
+1978-07-30 13:00 UTC | Race | Winner: Mario Andretti | Team: Lotus-Ford | Approx
 
-Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1978-08-13 TBD | Race | Winner: Ronnie Peterson | Team: Lotus-Ford
+Round 12 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Großer Preis von Österreich
+1978-08-13 14:00 UTC | Race | Winner: Ronnie Peterson | Team: Lotus-Ford | Approx
 
-Round 13 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1978-08-27 TBD | Race | Winner: Mario Andretti | Team: Lotus-Ford
+Round 13 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1978-08-27 13:00 UTC | Race | Winner: Mario Andretti | Team: Lotus-Ford | Approx
 
-Round 14 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1978-09-10 TBD | Race | Winner: Niki Lauda | Team: Brabham-Alfa Romeo
+Round 14 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Italian Grand Prix
+1978-09-10 13:00 UTC | Race | Winner: Niki Lauda | Team: Brabham-Alfa Romeo | Approx
 
-Round 15 | United States Grand Prix | Watkins Glen Grand Prix Course | New York | Sprint: no
-1978-10-01 TBD | Race | Winner: Carlos Reutemann | Team: Ferrari
+Round 15 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: Toyota Grand Prix of the United States
+1978-10-01 18:00 UTC | Race | Winner: Carlos Reutemann | Team: Ferrari | Approx
 
-Round 16 | Canadian Grand Prix | Île Notre-Dame Circuit | Montréal | Sprint: no
-1978-10-08 TBD | Race | Winner: Gilles Villeneuve | Team: Ferrari
+Round 16 | Canadian Grand Prix | Île Notre-Dame Circuit | Montréal | Sprint: no | Country: CA | Official: Canadian Grand Prix
+1978-10-08 18:00 UTC | Race | Winner: Gilles Villeneuve | Team: Ferrari | Approx

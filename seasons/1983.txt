@@ -3,53 +3,54 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Brazilian Grand Prix | Autodromo Jacarepaguá | Rio de Janeiro | Sprint: no
-1983-03-13 TBD | Race | Winner: Nelson Piquet | Team: Brabham-BMW
+Round 1 | Brazilian Grand Prix | Autódromo de Jacarepaguá | Rio de Janeiro | Sprint: no | Country: BR | Official: Grande Prêmio do Brasil
+1983-03-13 17:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-BMW | Approx
 
-Round 2 | United States Grand Prix West | Long Beach Street Circuit | California | Sprint: no
-1983-03-27 TBD | Race | Winner: John Watson | Team: McLaren-Ford
+Round 2 | United States Grand Prix West | Long Beach Street Circuit | California | Sprint: no | Country: US | Official: Toyota Grand Prix of Long Beach
+1983-03-27 22:00 UTC | Race | Winner: John Watson | Team: McLaren-Ford | Approx
 
-Round 3 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no
-1983-04-17 TBD | Race | Winner: Alain Prost | Team: Renault
+Round 3 | French Grand Prix | Circuit Paul Ricard | Le Castellet | Sprint: no | Country: FR | Official: French Grand Prix
+1983-04-17 13:00 UTC | Race | Winner: Alain Prost | Team: Renault | Approx
 
-Round 4 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no
-1983-05-01 TBD | Race | Winner: Patrick Tambay | Team: Ferrari
+Round 4 | San Marino Grand Prix | Autodromo Dino Ferrari | Imola | Sprint: no | Country: IT | Official: San Marino Grand Prix
+1983-05-01 13:00 UTC | Race | Winner: Patrick Tambay | Team: Ferrari | Approx
 
-Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1983-05-15 TBD | Race | Winner: Keke Rosberg | Team: Williams-Ford
+Round 5 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1983-05-15 13:00 UTC | Race | Winner: Keke Rosberg | Team: Williams-Ford | Approx
 
-Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1983-05-22 TBD | Race | Winner: Alain Prost | Team: Renault
+Round 6 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grote Prijs van Belgie
+1983-05-22 13:00 UTC | Race | Winner: Alain Prost | Team: Renault | Approx
 
-Round 7 | Detroit Grand Prix | Detroit Street Circuit | Michigan | Sprint: no
-1983-06-05 TBD | Race | Winner: Michele Alboreto | Team: Tyrrell-Ford
+Round 7 | Detroit Grand Prix | Detroit Street Circuit | Michigan | Sprint: no | Country: US | Official: Detroit Grand Prix
+1983-06-05 18:00 UTC | Race | Winner: Michele Alboreto | Team: Tyrrell-Ford | Approx
 
-Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no
-1983-06-12 TBD | Race | Winner: René Arnoux | Team: Ferrari
+Round 8 | Canadian Grand Prix | Circuit Gilles Villeneuve | Montreal | Sprint: no | Country: CA | Official: Grand Prix Labatt du Canada
+1983-06-12 18:00 UTC | Race | Winner: René Arnoux | Team: Ferrari | Approx
 
-Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no
-1983-07-16 TBD | Race | Winner: Alain Prost | Team: Renault
+Round 9 | British Grand Prix | Silverstone Circuit | Silverstone | Sprint: no | Country: GB | Official: Marlboro British Grand Prix
+1983-07-16 14:00 UTC | Race | Winner: Alain Prost | Team: Renault | Approx
 
-Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no
-1983-08-07 TBD | Race | Winner: René Arnoux | Team: Ferrari
+Round 10 | German Grand Prix | Hockenheimring | Hockenheim | Sprint: no | Country: DE | Official: Großer Preis von Deutschland
+1983-08-07 12:00 UTC | Race | Winner: René Arnoux | Team: Ferrari | Approx
 
-Round 11 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no
-1983-08-14 TBD | Race | Winner: Alain Prost | Team: Renault
+Round 11 | Austrian Grand Prix | Österreichring | Spielberg | Sprint: no | Country: AT | Official: Holiday Großer Preis von Osterreich
+1983-08-14 13:00 UTC | Race | Winner: Alain Prost | Team: Renault | Approx
 
-Round 12 | Dutch Grand Prix | Circuit Park Zandvoort | Zandvoort | Sprint: no
-1983-08-28 TBD | Race | Winner: René Arnoux | Team: Ferrari
+Round 12 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1983-08-28 13:00 UTC | Race | Winner: René Arnoux | Team: Ferrari | Approx
 
-Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1983-09-11 TBD | Race | Winner: Nelson Piquet | Team: Brabham-BMW
+Round 13 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1983-09-11 13:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-BMW | Approx
 
-Round 14 | European Grand Prix | Brands Hatch | West Kingsdown | Sprint: no
-1983-09-25 TBD | Race | Winner: Nelson Piquet | Team: Brabham-BMW
+Round 14 | European Grand Prix | Brands Hatch | West Kingsdown | Sprint: no | Country: GB | Official: John Player Grand Prix of Europe
+1983-09-25 13:00 UTC | Race | Winner: Nelson Piquet | Team: Brabham-BMW | Approx
 
-Round 15 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no
-1983-10-15 TBD | Race | Winner: Riccardo Patrese | Team: Brabham-BMW
+Round 15 | South African Grand Prix | Kyalami Grand Prix Circuit | Midrand | Sprint: no | Country: ZA | Official: Southern Sun Hotels South African Grand Prix
+1983-10-15 12:00 UTC | Race | Winner: Riccardo Patrese | Team: Brabham-BMW | Approx

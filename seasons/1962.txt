@@ -3,35 +3,36 @@
 # Sources: race dates, circuits and results compiled from Wikipedia Grand Prix articles (CC BY-SA 4.0).
 # Coverage: race dates, circuits and results only. No session times are published for this era (known gap — see SOURCES.md).
 # Format:
-#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no
+#   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
 #   YYYY-MM-DD HH:MM UTC | Race | Winner: <driver> | Team: <constructor>   (finished race)
 #   YYYY-MM-DD TBD | <Session>   (time not yet official / not published)
+#   YYYY-MM-DD HH:MM UTC | <Session> | Approx   (logical approximation, marked as such — see SOURCES.md)
 # Sessions: Free Practice 1/2/3, Sprint Qualifying, Sprint, Qualifying, Race. Times are UTC.
 
-Round 1 | Dutch Grand Prix | Circuit Zandvoort | Zandvoort | Sprint: no
-1962-05-20 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 1 | Dutch Grand Prix | Circuit van Zandvoort | Zandvoort | Sprint: no | Country: NL | Official: Grote Prijs van Nederland
+1962-05-20 14:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no
-1962-06-03 TBD | Race | Winner: Bruce McLaren | Team: Cooper-Climax
+Round 2 | Monaco Grand Prix | Circuit de Monaco | Monte Carlo | Sprint: no | Country: MC | Official: Grand Prix de Monaco
+1962-06-03 14:00 UTC | Race | Winner: Bruce McLaren | Team: Cooper-Climax | Approx
 
-Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no
-1962-06-17 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 3 | Belgian Grand Prix | Circuit de Spa-Francorchamps | Stavelot | Sprint: no | Country: BE | Official: Grand Prix de Belgique
+1962-06-17 14:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no
-1962-07-08 TBD | Race | Winner: Dan Gurney | Team: Porsche
+Round 4 | French Grand Prix | Rouen-Les-Essarts | Orival | Sprint: no | Country: FR | Official: Grand Prix de l'A.C.F
+1962-07-08 13:00 UTC | Race | Winner: Dan Gurney | Team: Porsche | Approx
 
-Round 5 | British Grand Prix | Aintree Motor Racing Circuit | Merseyside | Sprint: no
-1962-07-21 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 5 | British Grand Prix | Aintree Motor Racing Circuit | Merseyside | Sprint: no | Country: GB | Official: RAC British Grand Prix
+1962-07-21 13:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no
-1962-08-05 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 6 | German Grand Prix | Nürburgring | Nürburg | Sprint: no | Country: DE | Official: Grosser Preis von Deutschland
+1962-08-05 13:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 7 | Italian Grand Prix | Autodromo Nazionale di Monza | Monza | Sprint: no
-1962-09-16 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 7 | Italian Grand Prix | Autodromo di Monza | Monza | Sprint: no | Country: IT | Official: Gran Premio d'Italia
+1962-09-16 14:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx
 
-Round 8 | United States Grand Prix | Watkins Glen International | New York | Sprint: no
-1962-10-07 TBD | Race | Winner: Jim Clark | Team: Lotus-Climax
+Round 8 | United States Grand Prix | Watkins Glen Grand Prix Race Course | New York | Sprint: no | Country: US | Official: United States Grand Prix
+1962-10-07 18:00 UTC | Race | Winner: Jim Clark | Team: Lotus-Climax | Approx
 
-Round 9 | South African Grand Prix | Prince George Circuit | East London | Sprint: no
-1962-12-29 TBD | Race | Winner: Graham Hill | Team: BRM
+Round 9 | South African Grand Prix | Prince George Circuit | East London | Sprint: no | Country: ZA | Official: International RAC Grand Prix of South Africa
+1962-12-29 12:00 UTC | Race | Winner: Graham Hill | Team: BRM | Approx

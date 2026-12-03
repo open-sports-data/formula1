@@ -7,85 +7,207 @@
       "round": 1,
       "grand_prix": "Bahrain Grand Prix",
       "circuit": "Bahrain International Circuit",
-      "location": "Sakhir",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-03-03",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-03-03",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-03-04",
+          "time": "11:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-03-04",
+          "time": "15:00"
+        },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2023-03-05",
-          "time": null
+          "time": "15:00"
         }
       ],
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "BH",
+      "official_name": "Gulf Air Bahrain Grand Prix"
     },
     {
       "round": 2,
       "grand_prix": "Saudi Arabian Grand Prix",
       "circuit": "Jeddah Corniche Circuit",
-      "location": "Jeddah",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-03-17",
+          "time": "13:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-03-17",
+          "time": "17:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-03-18",
+          "time": "13:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-03-18",
+          "time": "17:00"
+        },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2023-03-19",
-          "time": null
+          "time": "17:00"
         }
       ],
       "result": {
         "winner": "Sergio Pérez",
         "team": "Red Bull Racing-Honda RBPT"
-      }
+      },
+      "country": "SA",
+      "official_name": "STC Saudi Arabian Grand Prix"
     },
     {
       "round": 3,
       "grand_prix": "Australian Grand Prix",
       "circuit": "Albert Park Circuit",
-      "location": "Melbourne",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-03-31",
+          "time": "01:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-03-31",
+          "time": "05:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-04-01",
+          "time": "01:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-04-01",
+          "time": "05:00"
+        },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2023-04-02",
-          "time": null
+          "time": "05:00"
         }
       ],
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "AU",
+      "official_name": "Rolex Australian Grand Prix"
     },
     {
       "round": 4,
       "grand_prix": "Azerbaijan Grand Prix",
       "circuit": "Baku City Circuit",
-      "location": "Baku",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-04-28",
+          "time": "09:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-04-28",
+          "time": "13:00"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2023-04-29",
+          "time": "08:30"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-04-29",
+          "time": "13:30"
+        },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2023-04-30",
-          "time": null
+          "time": "11:00"
         }
       ],
       "result": {
         "winner": "Sergio Pérez",
         "team": "Red Bull Racing-Honda RBPT"
-      }
+      },
+      "country": "AZ",
+      "official_name": "Azerbaijan Grand Prix"
     },
     {
       "round": 5,
       "grand_prix": "Miami Grand Prix",
       "circuit": "Miami International Autodrome",
-      "location": "Miami Gardens, Florida",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-05-05",
+          "time": "18:00"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-05-05",
+          "time": "21:30"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-05-06",
+          "time": "16:30"
+        },
         {
           "session": "Q",
           "display": "Qualifying",
@@ -102,13 +224,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "US",
+      "official_name": "Crypto.com Miami Grand Prix"
     },
     {
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "Monaco",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -145,13 +269,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "MC",
+      "official_name": "Grand Prix de Monaco"
     },
     {
       "round": 7,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuit de Barcelona-Catalunya",
-      "location": "Montmeló",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -188,13 +314,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "ES",
+      "official_name": "AWS Gran Premio de España"
     },
     {
       "round": 8,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "Montreal",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -202,6 +330,18 @@
           "display": "Free Practice 1",
           "date": "2023-06-16",
           "time": "17:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-06-16",
+          "time": "20:30"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-06-17",
+          "time": "16:30"
         },
         {
           "session": "Q",
@@ -219,15 +359,41 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "CA",
+      "official_name": "Pirelli Grand Prix du Canada"
     },
     {
       "round": 9,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Red Bull Ring",
-      "location": "Spielberg",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-06-30",
+          "time": "11:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-06-30",
+          "time": "15:00"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2023-07-01",
+          "time": "10:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-07-01",
+          "time": "14:30"
+        },
         {
           "session": "RACE",
           "display": "Race",
@@ -238,15 +404,35 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "AT",
+      "official_name": "Rolex Großer Preis von Österreich"
     },
     {
       "round": 10,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "Silverstone",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-07-07",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-07-07",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-07-08",
+          "time": "10:30"
+        },
         {
           "session": "Q",
           "display": "Qualifying",
@@ -263,15 +449,35 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "GB",
+      "official_name": "Aramco British Grand Prix"
     },
     {
       "round": 11,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "Mogyoród",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-07-21",
+          "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-07-21",
+          "time": "15:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-07-22",
+          "time": "10:30"
+        },
         {
           "session": "Q",
           "display": "Qualifying",
@@ -288,15 +494,41 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "HU",
+      "official_name": "Qatar Airways Hungarian Grand Prix"
     },
     {
       "round": 12,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "Stavelot",
+      "location": "",
       "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-07-28",
+          "time": "11:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-07-28",
+          "time": "15:00"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2023-07-29",
+          "time": "10:00"
+        },
+        {
+          "session": "SPRINT",
+          "display": "Sprint",
+          "date": "2023-07-29",
+          "time": "14:30"
+        },
         {
           "session": "RACE",
           "display": "Race",
@@ -307,13 +539,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "BE",
+      "official_name": "MSC Cruises Belgian Grand Prix"
     },
     {
       "round": 13,
       "grand_prix": "Dutch Grand Prix",
-      "circuit": "Circuit Zandvoort",
-      "location": "Zandvoort",
+      "circuit": "CM.com Circuit Zandvoort",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -350,13 +584,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "NL",
+      "official_name": "Heineken Dutch Grand Prix"
     },
     {
       "round": 14,
       "grand_prix": "Italian Grand Prix",
-      "circuit": "Monza Circuit",
-      "location": "Monza",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -364,6 +600,12 @@
           "display": "Free Practice 1",
           "date": "2023-09-01",
           "time": "11:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-09-01",
+          "time": "15:00"
         },
         {
           "session": "FP3",
@@ -381,19 +623,21 @@
           "session": "RACE",
           "display": "Race",
           "date": "2023-09-03",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "IT",
+      "official_name": "Pirelli Gran Premio d'Italia"
     },
     {
       "round": 15,
       "grand_prix": "Singapore Grand Prix",
       "circuit": "Marina Bay Street Circuit",
-      "location": "Singapore",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -412,7 +656,7 @@
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2023-09-16",
-          "time": "09:00"
+          "time": "09:30"
         },
         {
           "session": "Q",
@@ -430,13 +674,15 @@
       "result": {
         "winner": "Carlos Sainz Jr.",
         "team": "Ferrari"
-      }
+      },
+      "country": "SG",
+      "official_name": "Singapore Airlines Singapore Grand Prix"
     },
     {
       "round": 16,
       "grand_prix": "Japanese Grand Prix",
       "circuit": "Suzuka International Racing Course",
-      "location": "Suzuka",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -473,20 +719,34 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "JP",
+      "official_name": "Lenovo Japanese Grand Prix"
     },
     {
       "round": 17,
       "grand_prix": "Qatar Grand Prix",
       "circuit": "Lusail International Circuit",
-      "location": "Lusail",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
+        {
+          "session": "FP1",
+          "display": "Free Practice 1",
+          "date": "2023-10-06",
+          "time": "13:30"
+        },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2023-10-06",
           "time": "17:00"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2023-10-07",
+          "time": "13:20"
         },
         {
           "session": "SPRINT",
@@ -504,14 +764,16 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "QA",
+      "official_name": "Qatar Airways Qatar Grand Prix"
     },
     {
       "round": 18,
       "grand_prix": "United States Grand Prix",
       "circuit": "Circuit of the Americas",
-      "location": "Austin, Texas",
-      "sprint": true,
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
@@ -524,6 +786,12 @@
           "display": "Qualifying",
           "date": "2023-10-20",
           "time": "21:00"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2023-10-21",
+          "time": "17:30"
         },
         {
           "session": "SPRINT",
@@ -541,13 +809,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "US",
+      "official_name": "Lenovo United States Grand Prix"
     },
     {
       "round": 19,
       "grand_prix": "Mexico City Grand Prix",
       "circuit": "Autódromo Hermanos Rodríguez",
-      "location": "Mexico City",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -555,6 +825,18 @@
           "display": "Free Practice 1",
           "date": "2023-10-27",
           "time": "18:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-10-27",
+          "time": "22:00"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-10-28",
+          "time": "17:30"
         },
         {
           "session": "Q",
@@ -572,20 +854,34 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "MX",
+      "official_name": "Gran Premio de la Ciudad de México"
     },
     {
       "round": 20,
       "grand_prix": "São Paulo Grand Prix",
-      "circuit": "Interlagos Circuit",
-      "location": "São Paulo",
-      "sprint": true,
+      "circuit": "Autódromo José Carlos Pace",
+      "location": "",
+      "sprint": false,
       "sessions": [
         {
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2023-11-03",
           "time": "14:30"
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "2023-11-03",
+          "time": "18:00"
+        },
+        {
+          "session": "SQ",
+          "display": "Sprint Qualifying",
+          "date": "2023-11-04",
+          "time": "14:00"
         },
         {
           "session": "SPRINT",
@@ -603,19 +899,33 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "BR",
+      "official_name": "Rolex Grande Prêmio de São Paulo"
     },
     {
       "round": 21,
       "grand_prix": "Las Vegas Grand Prix",
       "circuit": "Las Vegas Strip Circuit",
-      "location": "Paradise, Nevada",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2023-11-17",
+          "time": "04:30"
+        },
+        {
+          "session": "FP2",
+          "display": "Free Practice 2",
+          "date": "2023-11-17",
+          "time": "10:30"
+        },
+        {
+          "session": "FP3",
+          "display": "Free Practice 3",
+          "date": "2023-11-18",
           "time": "04:30"
         },
         {
@@ -634,13 +944,15 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "US",
+      "official_name": "Heineken Silver Las Vegas Grand Prix"
     },
     {
       "round": 22,
       "grand_prix": "Abu Dhabi Grand Prix",
       "circuit": "Yas Marina Circuit",
-      "location": "Abu Dhabi",
+      "location": "",
       "sprint": false,
       "sessions": [
         {
@@ -677,7 +989,9 @@
       "result": {
         "winner": "Max Verstappen",
         "team": "Red Bull Racing-Honda RBP"
-      }
+      },
+      "country": "AE",
+      "official_name": "Etihad Airways Abu Dhabi Grand Prix"
     }
   ]
 }
