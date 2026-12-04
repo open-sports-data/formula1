@@ -65,7 +65,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -85,7 +85,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -287,7 +287,7 @@
        "team": "Minardi-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -333,7 +333,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -353,7 +353,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -483,7 +483,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -569,26 +569,16 @@
       },
       {
        "pos": 28,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
+       "driver": "Nigel Mansell",
+       "number": 7,
+       "nationality": "GB",
+       "team": "McLaren-Mercedes",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
        "pos": 29,
-       "driver": "Nigel Mansell",
-       "number": 7,
-       "nationality": "GB",
-       "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 30,
        "driver": "Olivier Panis",
        "number": 26,
        "nationality": "FR",
@@ -598,7 +588,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -608,7 +598,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Pierluigi Martini",
        "number": 23,
        "nationality": "IT",
@@ -618,7 +608,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -628,7 +618,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Rubens Barrichello",
        "number": 14,
        "nationality": "BR",
@@ -638,7 +628,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Taki Inoue",
        "number": 10,
        "nationality": "JP",
@@ -648,7 +638,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Ukyo Katayama",
        "number": 3,
        "nationality": "JP",
@@ -683,7 +673,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 4.0,
        "champion": false
       },
@@ -820,7 +810,7 @@
        "number": null,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.399",
        "status": "finished"
       },
@@ -840,7 +830,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.779",
        "status": "finished"
       },
@@ -1222,7 +1212,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1252,7 +1242,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1284,7 +1274,7 @@
        "team": "Minardi-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1350,7 +1340,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -1380,7 +1370,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -1510,7 +1500,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1586,26 +1576,16 @@
       },
       {
        "pos": 30,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
+       "driver": "Nigel Mansell",
+       "number": 7,
+       "nationality": "GB",
+       "team": "McLaren-Mercedes",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
        "pos": 31,
-       "driver": "Nigel Mansell",
-       "number": 7,
-       "nationality": "GB",
-       "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 32,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -1615,7 +1595,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Pierluigi Martini",
        "number": 23,
        "nationality": "IT",
@@ -1625,7 +1605,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -1635,7 +1615,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Rubens Barrichello",
        "number": 14,
        "nationality": "BR",
@@ -1645,7 +1625,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Taki Inoue",
        "number": 10,
        "nationality": "JP",
@@ -1680,7 +1660,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 4.0,
        "champion": false
       },
@@ -1797,7 +1777,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:54.529",
        "status": "finished"
       },
@@ -1917,7 +1897,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:58.767",
        "status": "finished"
       },
@@ -2069,7 +2049,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -2119,7 +2099,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -2347,7 +2327,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -2377,7 +2357,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -2467,7 +2447,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2517,7 +2497,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2593,16 +2573,6 @@
       },
       {
        "pos": 31,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 32,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -2612,7 +2582,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Pierluigi Martini",
        "number": 23,
        "nationality": "IT",
@@ -2622,7 +2592,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -2632,7 +2602,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Rubens Barrichello",
        "number": 14,
        "nationality": "BR",
@@ -2642,7 +2612,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Taki Inoue",
        "number": 10,
        "nationality": "JP",
@@ -2677,7 +2647,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -2804,7 +2774,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:28.343",
        "status": "finished"
       },
@@ -2834,7 +2804,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:29.966",
        "status": "finished"
       },
@@ -3196,7 +3166,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -3256,7 +3226,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -3278,7 +3248,7 @@
        "team": "Pacific-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -3354,7 +3324,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -3394,7 +3364,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -3484,7 +3454,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3534,7 +3504,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3600,16 +3570,6 @@
       },
       {
        "pos": 32,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -3619,7 +3579,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Pierluigi Martini",
        "number": 23,
        "nationality": "IT",
@@ -3629,7 +3589,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -3639,7 +3599,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Taki Inoue",
        "number": 10,
        "nationality": "JP",
@@ -3674,7 +3634,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -3831,7 +3791,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.833",
        "status": "finished"
       },
@@ -3841,7 +3801,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.927",
        "status": "finished"
       },
@@ -4063,7 +4023,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -4215,7 +4175,7 @@
        "team": "Pacific-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 21,
@@ -4253,7 +4213,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -4265,7 +4225,7 @@
        "team": "Simtek-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 26,
@@ -4275,7 +4235,7 @@
        "team": "Simtek-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -4351,7 +4311,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -4371,7 +4331,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -4511,7 +4471,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4551,7 +4511,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4607,16 +4567,6 @@
       },
       {
        "pos": 33,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 34,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -4626,7 +4576,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -4636,7 +4586,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Taki Inoue",
        "number": 10,
        "nationality": "JP",
@@ -4671,7 +4621,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 8.0,
        "champion": false
       },
@@ -4798,7 +4748,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.857",
        "status": "finished"
       },
@@ -4838,7 +4788,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:24.933",
        "status": "finished"
       },
@@ -5160,7 +5110,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5250,7 +5200,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -5348,7 +5298,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -5378,7 +5328,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -5508,7 +5458,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5548,7 +5498,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5594,16 +5544,6 @@
       },
       {
        "pos": 34,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 35,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -5613,7 +5553,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -5655,7 +5595,7 @@
       {
        "pos": 5,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 8.0,
        "champion": false
       },
@@ -5785,7 +5725,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:28.910",
        "status": "finished"
       },
@@ -5815,7 +5755,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:29.641",
        "status": "finished"
       },
@@ -6037,7 +5977,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6077,7 +6017,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6305,7 +6245,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -6345,7 +6285,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -6465,7 +6405,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6505,7 +6445,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6551,16 +6491,6 @@
       },
       {
        "pos": 34,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 35,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -6570,7 +6500,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -6612,7 +6542,7 @@
       {
        "pos": 5,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 8.0,
        "champion": false
       },
@@ -6752,7 +6682,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.238",
        "status": "finished"
       },
@@ -6802,7 +6732,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:20.527",
        "status": "finished"
       },
@@ -6974,7 +6904,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -7114,7 +7044,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -7272,7 +7202,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -7282,7 +7212,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -7422,7 +7352,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7462,7 +7392,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7508,16 +7438,6 @@
       },
       {
        "pos": 34,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 35,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -7527,7 +7447,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -7576,7 +7496,7 @@
       {
        "pos": 6,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 10.0,
        "champion": false
       },
@@ -7709,7 +7629,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:30.140",
        "status": "finished"
       },
@@ -7729,7 +7649,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "56:10.060",
        "status": "finished"
       },
@@ -7981,7 +7901,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -8041,7 +7961,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -8229,7 +8149,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -8239,7 +8159,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -8379,7 +8299,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8419,7 +8339,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8465,16 +8385,6 @@
       },
       {
        "pos": 34,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 35,
        "driver": "Pedro Lamy",
        "number": 23,
        "nationality": "PT",
@@ -8484,7 +8394,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -8533,7 +8443,7 @@
       {
        "pos": 6,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 10.0,
        "champion": false
       },
@@ -8656,7 +8566,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:45.849",
        "status": "finished"
       },
@@ -8666,7 +8576,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:46.221",
        "status": "finished"
       },
@@ -8998,7 +8908,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -9014,7 +8924,7 @@
       },
       {
        "pos": 18,
-       "driver": "Max Papis",
+       "driver": "Massimiliano Papis",
        "number": 9,
        "nationality": "IT",
        "team": "Footwork-Hart",
@@ -9078,7 +8988,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -9196,7 +9106,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -9206,7 +9116,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -9346,7 +9256,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9386,7 +9296,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9432,16 +9342,6 @@
       },
       {
        "pos": 35,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 36,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -9490,7 +9390,7 @@
       {
        "pos": 6,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 10.0,
        "champion": false
       },
@@ -9593,7 +9493,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:18.363",
        "status": "finished"
       },
@@ -9673,7 +9573,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:20.640",
        "status": "finished"
       },
@@ -9845,7 +9745,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -10035,7 +9935,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -10153,7 +10053,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -10173,7 +10073,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -10303,7 +10203,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -10343,7 +10243,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -10389,16 +10289,6 @@
       },
       {
        "pos": 35,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 36,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -10447,7 +10337,7 @@
       {
        "pos": 6,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 12.0,
        "champion": false
       },
@@ -10530,7 +10420,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:55.435",
        "status": "finished"
       },
@@ -10560,7 +10450,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:56.622",
        "status": "finished"
       },
@@ -10772,7 +10662,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -10792,7 +10682,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -10984,7 +10874,7 @@
        "team": "Pacific-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 24,
@@ -10994,7 +10884,7 @@
        "team": "Forti-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -11080,7 +10970,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 11,
        "champion": false
       },
@@ -11090,7 +10980,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -11270,7 +11160,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -11310,7 +11200,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -11346,16 +11236,6 @@
       },
       {
        "pos": 35,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 36,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -11390,7 +11270,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 21.0,
        "champion": false
       },
@@ -11527,7 +11407,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:25.920",
        "status": "finished"
       },
@@ -11547,7 +11427,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:26.472",
        "status": "finished"
       },
@@ -11799,7 +11679,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -11899,7 +11779,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -12037,7 +11917,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 11,
        "champion": false
       },
@@ -12047,7 +11927,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -12227,7 +12107,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -12267,7 +12147,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -12303,16 +12183,6 @@
       },
       {
        "pos": 35,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 36,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -12347,7 +12217,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 21.0,
        "champion": false
       },
@@ -12534,7 +12404,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.914",
        "status": "finished"
       },
@@ -12544,7 +12414,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.114",
        "status": "finished"
       },
@@ -12746,7 +12616,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -12896,7 +12766,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -12994,7 +12864,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 11,
        "champion": false
       },
@@ -13014,7 +12884,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -13184,7 +13054,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -13224,7 +13094,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -13260,16 +13130,6 @@
       },
       {
        "pos": 35,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 36,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -13304,7 +13164,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 21.0,
        "champion": false
       },
@@ -13461,7 +13321,7 @@
        "number": null,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:20.968",
        "status": "finished"
       },
@@ -13471,7 +13331,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.583",
        "status": "finished"
       },
@@ -13713,7 +13573,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13723,7 +13583,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13951,7 +13811,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 11,
        "champion": false
       },
@@ -13971,7 +13831,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -14141,7 +14001,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -14151,7 +14011,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -14217,16 +14077,6 @@
       },
       {
        "pos": 35,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 36,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -14261,7 +14111,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 21.0,
        "champion": false
       },
@@ -14428,7 +14278,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.166",
        "status": "finished"
       },
@@ -14448,7 +14298,7 @@
        "number": null,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.368",
        "status": "finished"
       },
@@ -14600,7 +14450,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -14650,7 +14500,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -14822,7 +14672,7 @@
        "team": "Ligier-Mugen-Honda",
        "team_nationality": "FR",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -14898,7 +14748,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 17,
        "champion": false
       },
@@ -14948,7 +14798,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -15098,7 +14948,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -15108,7 +14958,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -15174,16 +15024,6 @@
       },
       {
        "pos": 35,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 36,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -15218,7 +15058,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 27.0,
        "champion": false
       },
@@ -15315,7 +15155,7 @@
        "number": null,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:38.954",
        "status": "finished"
       },
@@ -15525,7 +15365,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "16:42.640",
        "status": "finished"
       }
@@ -15577,7 +15417,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -15769,7 +15609,7 @@
        "team": "Minardi-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 24,
@@ -15777,9 +15617,9 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -15855,7 +15695,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 17,
        "champion": false
       },
@@ -15885,7 +15725,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 13,
        "champion": false
       },
@@ -16065,7 +15905,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -16075,7 +15915,7 @@
        "number": 8,
        "nationality": "DK",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -16131,16 +15971,6 @@
       },
       {
        "pos": 35,
-       "driver": "Max Papis",
-       "number": 9,
-       "nationality": "IT",
-       "team": "Footwork-Hart",
-       "team_nationality": null,
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 36,
        "driver": "Roberto Moreno",
        "number": 22,
        "nationality": "BR",
@@ -16175,7 +16005,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 30.0,
        "champion": false
       },
@@ -16342,7 +16172,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:17.721",
        "status": "finished"
       },
@@ -16482,7 +16312,7 @@
        "number": 8,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:37.998",
        "status": "finished"
       }

@@ -45,7 +45,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -55,7 +55,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -195,7 +195,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -245,7 +245,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       }
@@ -273,7 +273,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "champion": false
       },
@@ -283,7 +283,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -363,7 +363,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -393,7 +393,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -443,7 +443,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -473,7 +473,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -522,7 +522,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 14.0,
        "champion": false
       },
@@ -578,7 +578,7 @@
       {
        "pos": 9,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       },
@@ -616,7 +616,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:26.493",
        "status": "finished"
       },
@@ -636,7 +636,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:26.755",
        "status": "finished"
       },
@@ -806,7 +806,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:29.339",
        "status": "finished"
       },
@@ -816,7 +816,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:31.932",
        "status": "finished"
       }
@@ -838,7 +838,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -848,7 +848,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -1038,7 +1038,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -1048,7 +1048,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       }
@@ -1066,7 +1066,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 18,
        "champion": false
       },
@@ -1086,7 +1086,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 14,
        "champion": false
       },
@@ -1186,7 +1186,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -1206,7 +1206,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -1246,7 +1246,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -1276,7 +1276,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -1325,7 +1325,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 32.0,
        "champion": false
       },
@@ -1381,7 +1381,7 @@
       {
        "pos": 9,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       },
@@ -1419,7 +1419,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:35.310",
        "status": "finished"
       },
@@ -1439,7 +1439,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:36.045",
        "status": "finished"
       },
@@ -1609,7 +1609,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:38.279",
        "status": "finished"
       },
@@ -1619,7 +1619,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:38.415",
        "status": "finished"
       }
@@ -1651,7 +1651,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -1681,7 +1681,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -1771,7 +1771,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -1781,7 +1781,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -1869,7 +1869,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 22,
        "champion": false
       },
@@ -1889,7 +1889,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 22,
        "champion": false
       },
@@ -1999,7 +1999,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -2019,7 +2019,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -2059,7 +2059,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -2079,7 +2079,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -2128,7 +2128,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 44.0,
        "champion": false
       },
@@ -2184,7 +2184,7 @@
       {
        "pos": 9,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       },
@@ -2222,7 +2222,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:32.935",
        "status": "finished"
       },
@@ -2242,7 +2242,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:33.192",
        "status": "finished"
       },
@@ -2402,7 +2402,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:35.280",
        "status": "finished"
       },
@@ -2422,7 +2422,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:35.533",
        "status": "finished"
       }
@@ -2454,7 +2454,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -2464,7 +2464,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -2564,7 +2564,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -2574,7 +2574,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -2672,7 +2672,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 30,
        "champion": false
       },
@@ -2682,7 +2682,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 28,
        "champion": false
       },
@@ -2832,7 +2832,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -2852,7 +2852,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -2882,7 +2882,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -2892,7 +2892,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -2931,7 +2931,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 58.0,
        "champion": false
       },
@@ -2994,7 +2994,7 @@
       {
        "pos": 10,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       },
@@ -3025,7 +3025,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.451",
        "status": "finished"
       },
@@ -3045,7 +3045,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.785",
        "status": "finished"
       },
@@ -3205,7 +3205,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:23.811",
        "status": "finished"
       },
@@ -3215,7 +3215,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:23.990",
        "status": "finished"
       },
@@ -3247,7 +3247,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -3257,7 +3257,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -3427,7 +3427,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -3437,7 +3437,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -3475,7 +3475,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 38,
        "champion": false
       },
@@ -3485,7 +3485,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 38,
        "champion": false
       },
@@ -3645,7 +3645,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -3665,7 +3665,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -3695,7 +3695,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -3705,7 +3705,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -3734,7 +3734,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 76.0,
        "champion": false
       },
@@ -3804,7 +3804,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -3818,7 +3818,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.726",
        "status": "finished"
       },
@@ -3828,7 +3828,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.905",
        "status": "finished"
       },
@@ -3998,7 +3998,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:18.418",
        "status": "finished"
       },
@@ -4028,7 +4028,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": null,
        "status": "no_time"
       }
@@ -4050,7 +4050,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -4110,7 +4110,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -4190,7 +4190,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -4220,7 +4220,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -4252,7 +4252,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 22,
@@ -4262,7 +4262,7 @@
        "team": "Renault",
        "team_nationality": "FR",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -4278,7 +4278,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -4288,7 +4288,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 40,
        "champion": false
       },
@@ -4448,7 +4448,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -4468,7 +4468,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -4498,7 +4498,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -4508,7 +4508,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -4537,7 +4537,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 88.0,
        "champion": false
       },
@@ -4607,7 +4607,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -4621,7 +4621,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.707",
        "status": "finished"
       },
@@ -4631,7 +4631,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.163",
        "status": "finished"
       },
@@ -4821,7 +4821,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:18.536",
        "status": "finished"
       },
@@ -4831,7 +4831,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:19.196",
        "status": "finished"
       }
@@ -4853,7 +4853,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -4863,7 +4863,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -4983,7 +4983,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -4993,7 +4993,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -5081,7 +5081,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 58,
        "champion": false
       },
@@ -5091,7 +5091,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -5261,7 +5261,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -5281,7 +5281,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -5311,7 +5311,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -5321,7 +5321,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -5340,7 +5340,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 106.0,
        "champion": false
       },
@@ -5410,7 +5410,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -5424,7 +5424,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:12.331",
        "status": "finished"
       },
@@ -5434,7 +5434,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:12.500",
        "status": "finished"
       },
@@ -5624,7 +5624,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:14.122",
        "status": "finished"
       },
@@ -5634,7 +5634,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:14.597",
        "status": "finished"
       }
@@ -5676,7 +5676,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -5716,7 +5716,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -5816,7 +5816,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -5836,7 +5836,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -5884,7 +5884,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 64,
        "champion": false
       },
@@ -5894,7 +5894,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 50,
        "champion": false
       },
@@ -6074,7 +6074,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -6094,7 +6094,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -6114,7 +6114,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -6124,7 +6124,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -6143,7 +6143,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 114.0,
        "champion": false
       },
@@ -6213,7 +6213,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -6237,7 +6237,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.104",
        "status": "finished"
       },
@@ -6317,7 +6317,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.084",
        "status": "finished"
       },
@@ -6427,7 +6427,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:17.826",
        "status": "finished"
       },
@@ -6437,7 +6437,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:17.915",
        "status": "finished"
       }
@@ -6469,7 +6469,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -6479,7 +6479,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -6599,7 +6599,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -6659,7 +6659,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -6687,7 +6687,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 70,
        "champion": false
       },
@@ -6697,7 +6697,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 58,
        "champion": false
       },
@@ -6877,7 +6877,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -6897,7 +6897,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -6917,7 +6917,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -6927,7 +6927,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -6946,7 +6946,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 128.0,
        "champion": false
       },
@@ -7016,7 +7016,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -7030,7 +7030,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.997",
        "status": "finished"
       },
@@ -7050,7 +7050,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:20.147",
        "status": "finished"
       },
@@ -7220,7 +7220,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:22.019",
        "status": "finished"
       },
@@ -7240,7 +7240,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:22.586",
        "status": "finished"
       }
@@ -7262,7 +7262,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -7342,7 +7342,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -7422,7 +7422,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -7442,7 +7442,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -7490,7 +7490,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 70,
        "champion": false
       },
@@ -7500,7 +7500,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 68,
        "champion": false
       },
@@ -7680,7 +7680,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -7700,7 +7700,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -7720,7 +7720,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -7730,7 +7730,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -7749,7 +7749,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 138.0,
        "champion": false
       },
@@ -7819,7 +7819,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -7843,7 +7843,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:31.741",
        "status": "finished"
       },
@@ -7923,7 +7923,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:33.833",
        "status": "finished"
       },
@@ -8033,7 +8033,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:34.500",
        "status": "finished"
       },
@@ -8043,7 +8043,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:35.940",
        "status": "finished"
       }
@@ -8065,7 +8065,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -8095,7 +8095,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "status": "finished"
       },
@@ -8225,7 +8225,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -8275,7 +8275,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       }
@@ -8293,7 +8293,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 80,
        "champion": false
       },
@@ -8303,7 +8303,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 73,
        "champion": false
       },
@@ -8483,7 +8483,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -8503,7 +8503,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -8523,7 +8523,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -8533,7 +8533,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -8552,7 +8552,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 153.0,
        "champion": false
       },
@@ -8622,7 +8622,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -8636,7 +8636,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.674",
        "status": "finished"
       },
@@ -8646,7 +8646,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.781",
        "status": "finished"
       },
@@ -8836,7 +8836,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:22.737",
        "status": "finished"
       },
@@ -8846,7 +8846,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:23.774",
        "status": "finished"
       }
@@ -8888,7 +8888,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -8908,7 +8908,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -9058,7 +9058,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -9068,7 +9068,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -9096,7 +9096,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 84,
        "champion": false
       },
@@ -9106,7 +9106,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 79,
        "champion": false
       },
@@ -9286,7 +9286,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -9306,7 +9306,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -9326,7 +9326,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -9336,7 +9336,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -9355,7 +9355,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 163.0,
        "champion": false
       },
@@ -9425,7 +9425,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -9449,7 +9449,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:27.373",
        "status": "finished"
       },
@@ -9469,7 +9469,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:27.574",
        "status": "finished"
       },
@@ -9639,7 +9639,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:29.861",
        "status": "finished"
       },
@@ -9649,7 +9649,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:31.479",
        "status": "finished"
       }
@@ -9671,7 +9671,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -9681,7 +9681,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -9851,7 +9851,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -9861,7 +9861,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -9899,7 +9899,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 92,
        "champion": false
       },
@@ -9909,7 +9909,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 89,
        "champion": false
       },
@@ -10089,7 +10089,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -10109,7 +10109,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -10129,7 +10129,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -10139,7 +10139,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -10158,7 +10158,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 181.0,
        "champion": false
       },
@@ -10228,7 +10228,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -10242,7 +10242,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.997",
        "status": "finished"
       },
@@ -10252,7 +10252,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.034",
        "status": "finished"
       },
@@ -10442,7 +10442,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:24.699",
        "status": "finished"
       },
@@ -10452,7 +10452,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:25.084",
        "status": "finished"
       }
@@ -10494,7 +10494,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -10504,7 +10504,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "status": "finished"
       },
@@ -10604,7 +10604,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -10634,7 +10634,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -10702,7 +10702,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 97,
        "champion": false
       },
@@ -10712,7 +10712,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 95,
        "champion": false
       },
@@ -10892,7 +10892,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -10912,7 +10912,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -10932,7 +10932,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -10942,7 +10942,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -10961,7 +10961,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 192.0,
        "champion": false
       },
@@ -11031,7 +11031,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 0.0,
        "champion": false
       }
@@ -11065,7 +11065,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:46.091",
        "status": "finished"
       },
@@ -11075,7 +11075,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:46.406",
        "status": "finished"
       },
@@ -11235,7 +11235,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:48.044",
        "status": "finished"
       },
@@ -11255,7 +11255,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:49.557",
        "status": "finished"
       }
@@ -11277,7 +11277,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -11347,7 +11347,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 1,
        "status": "finished"
       },
@@ -11387,7 +11387,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -11477,7 +11477,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -11505,7 +11505,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 107,
        "champion": false
       },
@@ -11515,7 +11515,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 95,
        "champion": false
       },
@@ -11675,7 +11675,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 1,
        "champion": false
       },
@@ -11725,7 +11725,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -11745,7 +11745,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -11755,7 +11755,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       }
@@ -11764,7 +11764,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 202.0,
        "champion": false
       },
@@ -11827,7 +11827,7 @@
       {
        "pos": 10,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 1.0,
        "champion": false
       },
@@ -11848,7 +11848,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:25.368",
        "status": "finished"
       },
@@ -11858,7 +11858,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:25.438",
        "status": "finished"
       },
@@ -12038,7 +12038,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:28.628",
        "status": "finished"
       },
@@ -12058,7 +12058,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:29.668",
        "status": "finished"
       }
@@ -12090,7 +12090,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -12240,7 +12240,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "finished"
       },
@@ -12260,7 +12260,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -12280,7 +12280,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -12308,7 +12308,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 107,
        "champion": false
       },
@@ -12318,7 +12318,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 103,
        "champion": false
       },
@@ -12488,7 +12488,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 1,
        "champion": false
       },
@@ -12528,7 +12528,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -12548,7 +12548,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -12558,7 +12558,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       }
@@ -12567,7 +12567,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 210.0,
        "champion": true
       },
@@ -12637,7 +12637,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 1.0,
        "champion": false
       }
@@ -12651,7 +12651,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:35.908",
        "status": "finished"
       },
@@ -12681,7 +12681,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:36.576",
        "status": "finished"
       },
@@ -12851,7 +12851,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:38.668",
        "status": "finished"
       },
@@ -12861,7 +12861,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:39.336",
        "status": "finished"
       }
@@ -12903,7 +12903,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -12943,7 +12943,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -13023,7 +13023,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -13083,7 +13083,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "status": "DNF"
       },
@@ -13121,7 +13121,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 109,
        "champion": false
       },
@@ -13131,7 +13131,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 109,
        "champion": false
       },
@@ -13291,7 +13291,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 1,
        "champion": false
       },
@@ -13341,7 +13341,7 @@
        "number": 21,
        "nationality": "NL",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -13351,7 +13351,7 @@
        "number": 21,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       },
@@ -13361,7 +13361,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "points": 0,
        "champion": false
       }
@@ -13370,7 +13370,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 218.0,
        "champion": true
       },
@@ -13440,7 +13440,7 @@
       {
        "pos": 11,
        "constructor": "Spyker-Ferrari",
-       "nationality": "IT",
+       "nationality": "NL",
        "points": 1.0,
        "champion": false
       }
@@ -13464,7 +13464,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:12.082",
        "status": "finished"
       },
@@ -13484,7 +13484,7 @@
        "number": 1,
        "nationality": "ES",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:12.356",
        "status": "finished"
       },
@@ -13654,7 +13654,7 @@
        "number": 20,
        "nationality": "DE",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:15.217",
        "status": "finished"
       },
@@ -13664,7 +13664,7 @@
        "number": 21,
        "nationality": "JP",
        "team": "Spyker-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "NL",
        "time": "1:15.487",
        "status": "finished"
       }

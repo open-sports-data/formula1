@@ -504,7 +504,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -794,7 +794,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -910,16 +910,6 @@
       },
       {
        "pos": 68,
-       "driver": "Nino Farina",
-       "number": 34,
-       "nationality": "IT",
-       "team": "Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 69,
        "driver": "Onofre Marimón",
        "number": 50,
        "nationality": "AR",
@@ -929,7 +919,7 @@
        "champion": false
       },
       {
-       "pos": 70,
+       "pos": 69,
        "driver": "Paco Godia",
        "number": 44,
        "nationality": "ES",
@@ -939,7 +929,7 @@
        "champion": false
       },
       {
-       "pos": 71,
+       "pos": 70,
        "driver": "Paul Pietsch",
        "number": 78,
        "nationality": "DE",
@@ -949,7 +939,7 @@
        "champion": false
       },
       {
-       "pos": 72,
+       "pos": 71,
        "driver": "Peter Hirt",
        "number": 52,
        "nationality": "CH",
@@ -959,7 +949,7 @@
        "champion": false
       },
       {
-       "pos": 73,
+       "pos": 72,
        "driver": "Peter Walker",
        "number": 7,
        "nationality": "GB",
@@ -969,7 +959,7 @@
        "champion": false
       },
       {
-       "pos": 74,
+       "pos": 73,
        "driver": "Peter Whitehead",
        "number": 16,
        "nationality": "GB",
@@ -979,7 +969,7 @@
        "champion": false
       },
       {
-       "pos": 75,
+       "pos": 74,
        "driver": "Philip Fotheringham-Parker",
        "number": 17,
        "nationality": "GB",
@@ -989,7 +979,7 @@
        "champion": false
       },
       {
-       "pos": 76,
+       "pos": 75,
        "driver": "Pierre Levegh",
        "number": 26,
        "nationality": "FR",
@@ -999,7 +989,7 @@
        "champion": false
       },
       {
-       "pos": 77,
+       "pos": 76,
        "driver": "Reg Parnell",
        "number": 26,
        "nationality": "GB",
@@ -1009,7 +999,7 @@
        "champion": false
       },
       {
-       "pos": 78,
+       "pos": 77,
        "driver": "Robert Manzon",
        "number": 30,
        "nationality": "FR",
@@ -1019,7 +1009,7 @@
        "champion": false
       },
       {
-       "pos": 79,
+       "pos": 78,
        "driver": "Rodger Ward",
        "number": 48,
        "nationality": "US",
@@ -1029,7 +1019,7 @@
        "champion": false
       },
       {
-       "pos": 80,
+       "pos": 79,
        "driver": "Rudi Fischer",
        "number": 38,
        "nationality": "CH",
@@ -1039,7 +1029,7 @@
        "champion": false
       },
       {
-       "pos": 81,
+       "pos": 80,
        "driver": "Sam Hanks",
        "number": 25,
        "nationality": "US",
@@ -1049,7 +1039,7 @@
        "champion": false
       },
       {
-       "pos": 82,
+       "pos": 81,
        "driver": "Toni Branca",
        "number": 92,
        "nationality": "CH",
@@ -1059,7 +1049,7 @@
        "champion": false
       },
       {
-       "pos": 83,
+       "pos": 82,
        "driver": "Tony Bettenhausen",
        "number": 5,
        "nationality": "US",
@@ -1069,7 +1059,7 @@
        "champion": false
       },
       {
-       "pos": 84,
+       "pos": 83,
        "driver": "Troy Ruttman",
        "number": 98,
        "nationality": "US",
@@ -1079,7 +1069,7 @@
        "champion": false
       },
       {
-       "pos": 85,
+       "pos": 84,
        "driver": "Walt Brown",
        "number": 44,
        "nationality": "US",
@@ -1089,7 +1079,7 @@
        "champion": false
       },
       {
-       "pos": 86,
+       "pos": 85,
        "driver": "Walt Faulkner",
        "number": 2,
        "nationality": "US",
@@ -1099,7 +1089,7 @@
        "champion": false
       },
       {
-       "pos": 87,
+       "pos": 86,
        "driver": "Yves Giraud Cabantous",
        "number": 87,
        "nationality": "FR",
@@ -1109,7 +1099,7 @@
        "champion": false
       },
       {
-       "pos": 88,
+       "pos": 87,
        "driver": "Yves Giraud-Cabantous",
        "number": 6,
        "nationality": "FR",
@@ -1703,7 +1693,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1823,7 +1813,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "status": "DNF"
       },
@@ -2186,7 +2176,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2436,7 +2426,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -2522,16 +2512,6 @@
       },
       {
        "pos": 69,
-       "driver": "Nino Farina",
-       "number": 34,
-       "nationality": "IT",
-       "team": "Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 70,
        "driver": "Onofre Marimón",
        "number": 50,
        "nationality": "AR",
@@ -2541,7 +2521,7 @@
        "champion": false
       },
       {
-       "pos": 71,
+       "pos": 70,
        "driver": "Paco Godia",
        "number": 44,
        "nationality": "ES",
@@ -2551,7 +2531,7 @@
        "champion": false
       },
       {
-       "pos": 72,
+       "pos": 71,
        "driver": "Paul Pietsch",
        "number": 78,
        "nationality": "DE",
@@ -2561,7 +2541,7 @@
        "champion": false
       },
       {
-       "pos": 73,
+       "pos": 72,
        "driver": "Peter Hirt",
        "number": 52,
        "nationality": "CH",
@@ -2571,7 +2551,7 @@
        "champion": false
       },
       {
-       "pos": 74,
+       "pos": 73,
        "driver": "Peter Walker",
        "number": 7,
        "nationality": "GB",
@@ -2581,7 +2561,7 @@
        "champion": false
       },
       {
-       "pos": 75,
+       "pos": 74,
        "driver": "Peter Whitehead",
        "number": 16,
        "nationality": "GB",
@@ -2591,7 +2571,7 @@
        "champion": false
       },
       {
-       "pos": 76,
+       "pos": 75,
        "driver": "Philip Fotheringham-Parker",
        "number": 17,
        "nationality": "GB",
@@ -2601,7 +2581,7 @@
        "champion": false
       },
       {
-       "pos": 77,
+       "pos": 76,
        "driver": "Pierre Levegh",
        "number": 26,
        "nationality": "FR",
@@ -2611,7 +2591,7 @@
        "champion": false
       },
       {
-       "pos": 78,
+       "pos": 77,
        "driver": "Reg Parnell",
        "number": 26,
        "nationality": "GB",
@@ -2621,7 +2601,7 @@
        "champion": false
       },
       {
-       "pos": 79,
+       "pos": 78,
        "driver": "Robert Manzon",
        "number": 30,
        "nationality": "FR",
@@ -2631,7 +2611,7 @@
        "champion": false
       },
       {
-       "pos": 80,
+       "pos": 79,
        "driver": "Rodger Ward",
        "number": 48,
        "nationality": "US",
@@ -2641,7 +2621,7 @@
        "champion": false
       },
       {
-       "pos": 81,
+       "pos": 80,
        "driver": "Rudi Fischer",
        "number": 38,
        "nationality": "CH",
@@ -2651,7 +2631,7 @@
        "champion": false
       },
       {
-       "pos": 82,
+       "pos": 81,
        "driver": "Sam Hanks",
        "number": 25,
        "nationality": "US",
@@ -2661,7 +2641,7 @@
        "champion": false
       },
       {
-       "pos": 83,
+       "pos": 82,
        "driver": "Toni Branca",
        "number": 92,
        "nationality": "CH",
@@ -2671,7 +2651,7 @@
        "champion": false
       },
       {
-       "pos": 84,
+       "pos": 83,
        "driver": "Troy Ruttman",
        "number": 98,
        "nationality": "US",
@@ -2681,7 +2661,7 @@
        "champion": false
       },
       {
-       "pos": 85,
+       "pos": 84,
        "driver": "Walt Brown",
        "number": 44,
        "nationality": "US",
@@ -2691,7 +2671,7 @@
        "champion": false
       },
       {
-       "pos": 86,
+       "pos": 85,
        "driver": "Walt Faulkner",
        "number": 2,
        "nationality": "US",
@@ -2701,7 +2681,7 @@
        "champion": false
       },
       {
-       "pos": 87,
+       "pos": 86,
        "driver": "Yves Giraud Cabantous",
        "number": 87,
        "nationality": "FR",
@@ -2711,7 +2691,7 @@
        "champion": false
       },
       {
-       "pos": 88,
+       "pos": 87,
        "driver": "Yves Giraud-Cabantous",
        "number": 6,
        "nationality": "FR",
@@ -3443,7 +3423,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3683,7 +3663,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -3759,16 +3739,6 @@
       },
       {
        "pos": 71,
-       "driver": "Nino Farina",
-       "number": 34,
-       "nationality": "IT",
-       "team": "Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 72,
        "driver": "Onofre Marimón",
        "number": 50,
        "nationality": "AR",
@@ -3778,7 +3748,7 @@
        "champion": false
       },
       {
-       "pos": 73,
+       "pos": 72,
        "driver": "Paco Godia",
        "number": 44,
        "nationality": "ES",
@@ -3788,7 +3758,7 @@
        "champion": false
       },
       {
-       "pos": 74,
+       "pos": 73,
        "driver": "Paul Pietsch",
        "number": 78,
        "nationality": "DE",
@@ -3798,7 +3768,7 @@
        "champion": false
       },
       {
-       "pos": 75,
+       "pos": 74,
        "driver": "Peter Hirt",
        "number": 52,
        "nationality": "CH",
@@ -3808,7 +3778,7 @@
        "champion": false
       },
       {
-       "pos": 76,
+       "pos": 75,
        "driver": "Peter Walker",
        "number": 7,
        "nationality": "GB",
@@ -3818,7 +3788,7 @@
        "champion": false
       },
       {
-       "pos": 77,
+       "pos": 76,
        "driver": "Peter Whitehead",
        "number": 16,
        "nationality": "GB",
@@ -3828,7 +3798,7 @@
        "champion": false
       },
       {
-       "pos": 78,
+       "pos": 77,
        "driver": "Philip Fotheringham-Parker",
        "number": 17,
        "nationality": "GB",
@@ -3838,7 +3808,7 @@
        "champion": false
       },
       {
-       "pos": 79,
+       "pos": 78,
        "driver": "Reg Parnell",
        "number": 26,
        "nationality": "GB",
@@ -3848,7 +3818,7 @@
        "champion": false
       },
       {
-       "pos": 80,
+       "pos": 79,
        "driver": "Robert Manzon",
        "number": 30,
        "nationality": "FR",
@@ -3858,7 +3828,7 @@
        "champion": false
       },
       {
-       "pos": 81,
+       "pos": 80,
        "driver": "Rodger Ward",
        "number": 48,
        "nationality": "US",
@@ -3868,7 +3838,7 @@
        "champion": false
       },
       {
-       "pos": 82,
+       "pos": 81,
        "driver": "Rudi Fischer",
        "number": 38,
        "nationality": "CH",
@@ -3878,7 +3848,7 @@
        "champion": false
       },
       {
-       "pos": 83,
+       "pos": 82,
        "driver": "Sam Hanks",
        "number": 25,
        "nationality": "US",
@@ -3888,7 +3858,7 @@
        "champion": false
       },
       {
-       "pos": 84,
+       "pos": 83,
        "driver": "Toni Branca",
        "number": 92,
        "nationality": "CH",
@@ -3898,7 +3868,7 @@
        "champion": false
       },
       {
-       "pos": 85,
+       "pos": 84,
        "driver": "Troy Ruttman",
        "number": 98,
        "nationality": "US",
@@ -3908,7 +3878,7 @@
        "champion": false
       },
       {
-       "pos": 86,
+       "pos": 85,
        "driver": "Walt Brown",
        "number": 44,
        "nationality": "US",
@@ -3918,7 +3888,7 @@
        "champion": false
       },
       {
-       "pos": 87,
+       "pos": 86,
        "driver": "Walt Faulkner",
        "number": 2,
        "nationality": "US",
@@ -3928,7 +3898,7 @@
        "champion": false
       },
       {
-       "pos": 88,
+       "pos": 87,
        "driver": "Yves Giraud Cabantous",
        "number": 87,
        "nationality": "FR",
@@ -4910,7 +4880,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5130,7 +5100,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -5186,16 +5156,6 @@
       },
       {
        "pos": 72,
-       "driver": "Nino Farina",
-       "number": 34,
-       "nationality": "IT",
-       "team": "Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 73,
        "driver": "Onofre Marimón",
        "number": 50,
        "nationality": "AR",
@@ -5205,7 +5165,7 @@
        "champion": false
       },
       {
-       "pos": 74,
+       "pos": 73,
        "driver": "Paco Godia",
        "number": 44,
        "nationality": "ES",
@@ -5215,7 +5175,7 @@
        "champion": false
       },
       {
-       "pos": 75,
+       "pos": 74,
        "driver": "Paul Pietsch",
        "number": 78,
        "nationality": "DE",
@@ -5225,7 +5185,7 @@
        "champion": false
       },
       {
-       "pos": 76,
+       "pos": 75,
        "driver": "Peter Hirt",
        "number": 52,
        "nationality": "CH",
@@ -5235,7 +5195,7 @@
        "champion": false
       },
       {
-       "pos": 77,
+       "pos": 76,
        "driver": "Peter Walker",
        "number": 7,
        "nationality": "GB",
@@ -5245,7 +5205,7 @@
        "champion": false
       },
       {
-       "pos": 78,
+       "pos": 77,
        "driver": "Peter Whitehead",
        "number": 16,
        "nationality": "GB",
@@ -5255,7 +5215,7 @@
        "champion": false
       },
       {
-       "pos": 79,
+       "pos": 78,
        "driver": "Philip Fotheringham-Parker",
        "number": 17,
        "nationality": "GB",
@@ -5265,7 +5225,7 @@
        "champion": false
       },
       {
-       "pos": 80,
+       "pos": 79,
        "driver": "Robert Manzon",
        "number": 30,
        "nationality": "FR",
@@ -5275,7 +5235,7 @@
        "champion": false
       },
       {
-       "pos": 81,
+       "pos": 80,
        "driver": "Rodger Ward",
        "number": 48,
        "nationality": "US",
@@ -5285,7 +5245,7 @@
        "champion": false
       },
       {
-       "pos": 82,
+       "pos": 81,
        "driver": "Rudi Fischer",
        "number": 38,
        "nationality": "CH",
@@ -5295,7 +5255,7 @@
        "champion": false
       },
       {
-       "pos": 83,
+       "pos": 82,
        "driver": "Sam Hanks",
        "number": 25,
        "nationality": "US",
@@ -5305,7 +5265,7 @@
        "champion": false
       },
       {
-       "pos": 84,
+       "pos": 83,
        "driver": "Toni Branca",
        "number": 92,
        "nationality": "CH",
@@ -5315,7 +5275,7 @@
        "champion": false
       },
       {
-       "pos": 85,
+       "pos": 84,
        "driver": "Troy Ruttman",
        "number": 98,
        "nationality": "US",
@@ -5325,7 +5285,7 @@
        "champion": false
       },
       {
-       "pos": 86,
+       "pos": 85,
        "driver": "Walt Brown",
        "number": 44,
        "nationality": "US",
@@ -5335,7 +5295,7 @@
        "champion": false
       },
       {
-       "pos": 87,
+       "pos": 86,
        "driver": "Walt Faulkner",
        "number": 2,
        "nationality": "US",
@@ -5345,7 +5305,7 @@
        "champion": false
       },
       {
-       "pos": 88,
+       "pos": 87,
        "driver": "Yves Giraud Cabantous",
        "number": 87,
        "nationality": "FR",
@@ -6387,7 +6347,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6597,7 +6557,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -6653,16 +6613,6 @@
       },
       {
        "pos": 74,
-       "driver": "Nino Farina",
-       "number": 34,
-       "nationality": "IT",
-       "team": "Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 75,
        "driver": "Onofre Marimón",
        "number": 50,
        "nationality": "AR",
@@ -6672,7 +6622,7 @@
        "champion": false
       },
       {
-       "pos": 76,
+       "pos": 75,
        "driver": "Paco Godia",
        "number": 44,
        "nationality": "ES",
@@ -6682,7 +6632,7 @@
        "champion": false
       },
       {
-       "pos": 77,
+       "pos": 76,
        "driver": "Paul Pietsch",
        "number": 78,
        "nationality": "DE",
@@ -6692,7 +6642,7 @@
        "champion": false
       },
       {
-       "pos": 78,
+       "pos": 77,
        "driver": "Peter Hirt",
        "number": 52,
        "nationality": "CH",
@@ -6702,7 +6652,7 @@
        "champion": false
       },
       {
-       "pos": 79,
+       "pos": 78,
        "driver": "Philip Fotheringham-Parker",
        "number": 17,
        "nationality": "GB",
@@ -6712,7 +6662,7 @@
        "champion": false
       },
       {
-       "pos": 80,
+       "pos": 79,
        "driver": "Robert Manzon",
        "number": 30,
        "nationality": "FR",
@@ -6722,7 +6672,7 @@
        "champion": false
       },
       {
-       "pos": 81,
+       "pos": 80,
        "driver": "Rodger Ward",
        "number": 48,
        "nationality": "US",
@@ -6732,7 +6682,7 @@
        "champion": false
       },
       {
-       "pos": 82,
+       "pos": 81,
        "driver": "Rudi Fischer",
        "number": 38,
        "nationality": "CH",
@@ -6742,7 +6692,7 @@
        "champion": false
       },
       {
-       "pos": 83,
+       "pos": 82,
        "driver": "Sam Hanks",
        "number": 25,
        "nationality": "US",
@@ -6752,7 +6702,7 @@
        "champion": false
       },
       {
-       "pos": 84,
+       "pos": 83,
        "driver": "Toni Branca",
        "number": 92,
        "nationality": "CH",
@@ -6762,7 +6712,7 @@
        "champion": false
       },
       {
-       "pos": 85,
+       "pos": 84,
        "driver": "Troy Ruttman",
        "number": 98,
        "nationality": "US",
@@ -6772,7 +6722,7 @@
        "champion": false
       },
       {
-       "pos": 86,
+       "pos": 85,
        "driver": "Walt Brown",
        "number": 44,
        "nationality": "US",
@@ -6782,7 +6732,7 @@
        "champion": false
       },
       {
-       "pos": 87,
+       "pos": 86,
        "driver": "Walt Faulkner",
        "number": 2,
        "nationality": "US",
@@ -6792,7 +6742,7 @@
        "champion": false
       },
       {
-       "pos": 88,
+       "pos": 87,
        "driver": "Yves Giraud Cabantous",
        "number": 87,
        "nationality": "FR",
@@ -7874,7 +7824,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8074,7 +8024,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -8130,16 +8080,6 @@
       },
       {
        "pos": 76,
-       "driver": "Nino Farina",
-       "number": 34,
-       "nationality": "IT",
-       "team": "Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 77,
        "driver": "Onofre Marimón",
        "number": 50,
        "nationality": "AR",
@@ -8149,7 +8089,7 @@
        "champion": false
       },
       {
-       "pos": 78,
+       "pos": 77,
        "driver": "Paco Godia",
        "number": 44,
        "nationality": "ES",
@@ -8159,7 +8099,7 @@
        "champion": false
       },
       {
-       "pos": 79,
+       "pos": 78,
        "driver": "Paul Pietsch",
        "number": 78,
        "nationality": "DE",
@@ -8169,7 +8109,7 @@
        "champion": false
       },
       {
-       "pos": 80,
+       "pos": 79,
        "driver": "Peter Hirt",
        "number": 52,
        "nationality": "CH",
@@ -8179,7 +8119,7 @@
        "champion": false
       },
       {
-       "pos": 81,
+       "pos": 80,
        "driver": "Philip Fotheringham-Parker",
        "number": 17,
        "nationality": "GB",
@@ -8189,7 +8129,7 @@
        "champion": false
       },
       {
-       "pos": 82,
+       "pos": 81,
        "driver": "Rodger Ward",
        "number": 48,
        "nationality": "US",
@@ -8199,7 +8139,7 @@
        "champion": false
       },
       {
-       "pos": 83,
+       "pos": 82,
        "driver": "Sam Hanks",
        "number": 25,
        "nationality": "US",
@@ -8209,7 +8149,7 @@
        "champion": false
       },
       {
-       "pos": 84,
+       "pos": 83,
        "driver": "Toni Branca",
        "number": 92,
        "nationality": "CH",
@@ -8219,7 +8159,7 @@
        "champion": false
       },
       {
-       "pos": 85,
+       "pos": 84,
        "driver": "Troy Ruttman",
        "number": 98,
        "nationality": "US",
@@ -8229,7 +8169,7 @@
        "champion": false
       },
       {
-       "pos": 86,
+       "pos": 85,
        "driver": "Walt Brown",
        "number": 44,
        "nationality": "US",
@@ -8239,7 +8179,7 @@
        "champion": false
       },
       {
-       "pos": 87,
+       "pos": 86,
        "driver": "Walt Faulkner",
        "number": 2,
        "nationality": "US",
@@ -8249,7 +8189,7 @@
        "champion": false
       },
       {
-       "pos": 88,
+       "pos": 87,
        "driver": "Yves Giraud Cabantous",
        "number": 87,
        "nationality": "FR",
@@ -8758,7 +8698,7 @@
       },
       {
        "pos": 16,
-       "driver": "Nino Farina",
+       "driver": "Giuseppe Farina",
        "number": 34,
        "nationality": "IT",
        "team": "Alfa Romeo",
@@ -8814,7 +8754,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 22,
@@ -8824,7 +8764,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 23,
@@ -8834,7 +8774,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 24,
@@ -8844,7 +8784,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 25,
@@ -8854,7 +8794,7 @@
        "team": "Simca-Gordini",
        "team_nationality": "FR",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -9370,7 +9310,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9560,7 +9500,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -9616,16 +9556,6 @@
       },
       {
        "pos": 76,
-       "driver": "Nino Farina",
-       "number": 34,
-       "nationality": "IT",
-       "team": "Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 77,
        "driver": "Onofre Marimón",
        "number": 50,
        "nationality": "AR",
@@ -9635,7 +9565,7 @@
        "champion": false
       },
       {
-       "pos": 78,
+       "pos": 77,
        "driver": "Paco Godia",
        "number": 44,
        "nationality": "ES",
@@ -9645,7 +9575,7 @@
        "champion": false
       },
       {
-       "pos": 79,
+       "pos": 78,
        "driver": "Paul Pietsch",
        "number": 78,
        "nationality": "DE",
@@ -9655,7 +9585,7 @@
        "champion": false
       },
       {
-       "pos": 80,
+       "pos": 79,
        "driver": "Peter Hirt",
        "number": 52,
        "nationality": "CH",
@@ -9665,7 +9595,7 @@
        "champion": false
       },
       {
-       "pos": 81,
+       "pos": 80,
        "driver": "Philip Fotheringham-Parker",
        "number": 17,
        "nationality": "GB",
@@ -9675,7 +9605,7 @@
        "champion": false
       },
       {
-       "pos": 82,
+       "pos": 81,
        "driver": "Rodger Ward",
        "number": 48,
        "nationality": "US",
@@ -9685,7 +9615,7 @@
        "champion": false
       },
       {
-       "pos": 83,
+       "pos": 82,
        "driver": "Sam Hanks",
        "number": 25,
        "nationality": "US",
@@ -9695,7 +9625,7 @@
        "champion": false
       },
       {
-       "pos": 84,
+       "pos": 83,
        "driver": "Toni Branca",
        "number": 92,
        "nationality": "CH",
@@ -9705,7 +9635,7 @@
        "champion": false
       },
       {
-       "pos": 85,
+       "pos": 84,
        "driver": "Troy Ruttman",
        "number": 98,
        "nationality": "US",
@@ -9715,7 +9645,7 @@
        "champion": false
       },
       {
-       "pos": 86,
+       "pos": 85,
        "driver": "Walt Brown",
        "number": 44,
        "nationality": "US",
@@ -9725,7 +9655,7 @@
        "champion": false
       },
       {
-       "pos": 87,
+       "pos": 86,
        "driver": "Walt Faulkner",
        "number": 2,
        "nationality": "US",
@@ -9735,7 +9665,7 @@
        "champion": false
       },
       {
-       "pos": 88,
+       "pos": 87,
        "driver": "Yves Giraud Cabantous",
        "number": 87,
        "nationality": "FR",
@@ -10290,7 +10220,7 @@
        "team": "Maserati",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -10816,7 +10746,7 @@
        "number": 8,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -11006,7 +10936,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -11062,16 +10992,6 @@
       },
       {
        "pos": 77,
-       "driver": "Nino Farina",
-       "number": 34,
-       "nationality": "IT",
-       "team": "Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 78,
        "driver": "Onofre Marimón",
        "number": 50,
        "nationality": "AR",
@@ -11081,7 +11001,7 @@
        "champion": false
       },
       {
-       "pos": 79,
+       "pos": 78,
        "driver": "Paul Pietsch",
        "number": 78,
        "nationality": "DE",
@@ -11091,7 +11011,7 @@
        "champion": false
       },
       {
-       "pos": 80,
+       "pos": 79,
        "driver": "Peter Hirt",
        "number": 52,
        "nationality": "CH",
@@ -11101,7 +11021,7 @@
        "champion": false
       },
       {
-       "pos": 81,
+       "pos": 80,
        "driver": "Philip Fotheringham-Parker",
        "number": 17,
        "nationality": "GB",
@@ -11111,7 +11031,7 @@
        "champion": false
       },
       {
-       "pos": 82,
+       "pos": 81,
        "driver": "Rodger Ward",
        "number": 48,
        "nationality": "US",
@@ -11121,7 +11041,7 @@
        "champion": false
       },
       {
-       "pos": 83,
+       "pos": 82,
        "driver": "Sam Hanks",
        "number": 25,
        "nationality": "US",
@@ -11131,7 +11051,7 @@
        "champion": false
       },
       {
-       "pos": 84,
+       "pos": 83,
        "driver": "Toni Branca",
        "number": 92,
        "nationality": "CH",
@@ -11141,7 +11061,7 @@
        "champion": false
       },
       {
-       "pos": 85,
+       "pos": 84,
        "driver": "Troy Ruttman",
        "number": 98,
        "nationality": "US",
@@ -11151,7 +11071,7 @@
        "champion": false
       },
       {
-       "pos": 86,
+       "pos": 85,
        "driver": "Walt Brown",
        "number": 44,
        "nationality": "US",
@@ -11161,7 +11081,7 @@
        "champion": false
       },
       {
-       "pos": 87,
+       "pos": 86,
        "driver": "Walt Faulkner",
        "number": 2,
        "nationality": "US",
@@ -11171,7 +11091,7 @@
        "champion": false
       },
       {
-       "pos": 88,
+       "pos": 87,
        "driver": "Yves Giraud Cabantous",
        "number": 87,
        "nationality": "FR",

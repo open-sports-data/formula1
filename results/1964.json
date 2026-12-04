@@ -190,7 +190,7 @@
        "team": "Lotus-BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1094,7 +1094,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1898,7 +1898,7 @@
        "team": "Lotus-BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 12,
@@ -1978,7 +1978,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 20,
@@ -1988,7 +1988,7 @@
        "team": "Brabham-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -2881,7 +2881,7 @@
        "team": "Lotus-BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -3825,7 +3825,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -4829,7 +4829,7 @@
        "team": "Porsche",
        "team_nationality": "DE",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -6715,7 +6715,7 @@
        "team": "Cooper-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {

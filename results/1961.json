@@ -52,7 +52,7 @@
       },
       {
        "pos": 4,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -86,7 +86,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -188,7 +188,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -234,7 +234,7 @@
       },
       {
        "pos": 4,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -268,7 +268,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -348,7 +348,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -528,7 +528,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -548,7 +548,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -608,7 +608,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -741,16 +741,6 @@
        "team_nationality": "GB",
        "points": 0,
        "champion": false
-      },
-      {
-       "pos": 55,
-       "driver": "Wolfgang von Trips",
-       "number": 20,
-       "nationality": "DE",
-       "team": "Ferrari",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
       }
      ],
      "standings_constructors": [
@@ -785,7 +775,7 @@
       {
        "pos": 5,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -834,7 +824,7 @@
       {
        "pos": 12,
        "constructor": "Lotus-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       }
@@ -894,7 +884,7 @@
       },
       {
        "pos": 6,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -997,7 +987,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:42.4",
        "status": "finished"
       },
@@ -1065,7 +1055,7 @@
      "classification": [
       {
        "pos": 1,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 3,
        "nationality": "DE",
        "team": "Ferrari",
@@ -1221,7 +1211,7 @@
        "team": "Cooper-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 17,
@@ -1231,7 +1221,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1253,7 +1243,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -1327,7 +1317,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1427,7 +1417,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1577,7 +1567,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1597,7 +1587,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1657,7 +1647,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1780,16 +1770,6 @@
        "team_nationality": "GB",
        "points": 0,
        "champion": false
-      },
-      {
-       "pos": 55,
-       "driver": "Wolfgang von Trips",
-       "number": 20,
-       "nationality": "DE",
-       "team": "Ferrari",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
       }
      ],
      "standings_constructors": [
@@ -1824,7 +1804,7 @@
       {
        "pos": 5,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -1873,7 +1853,7 @@
       {
        "pos": 12,
        "constructor": "Lotus-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       }
@@ -1893,7 +1873,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 3,
        "nationality": "DE",
        "team": "Ferrari",
@@ -2085,7 +2065,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 2,
        "nationality": "DE",
        "team": "Ferrari",
@@ -2219,7 +2199,7 @@
        "number": 26,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -2229,7 +2209,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -2291,7 +2271,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 23,
@@ -2301,7 +2281,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 24,
@@ -2311,7 +2291,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 25,
@@ -2321,7 +2301,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -2343,7 +2323,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -2437,7 +2417,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2557,7 +2537,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2687,7 +2667,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2707,7 +2687,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2747,7 +2727,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2870,16 +2850,6 @@
        "team_nationality": "GB",
        "points": 0,
        "champion": false
-      },
-      {
-       "pos": 55,
-       "driver": "Wolfgang von Trips",
-       "number": 20,
-       "nationality": "DE",
-       "team": "Ferrari",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
       }
      ],
      "standings_constructors": [
@@ -2914,7 +2884,7 @@
       {
        "pos": 5,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -2963,7 +2933,7 @@
       {
        "pos": 12,
        "constructor": "Lotus-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       }
@@ -2983,7 +2953,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 2,
        "nationality": "DE",
        "team": "Ferrari",
@@ -3137,7 +3107,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "4:19.0",
        "status": "finished"
       },
@@ -3167,7 +3137,7 @@
        "number": 26,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "4:21.4",
        "status": "finished"
       },
@@ -3359,7 +3329,7 @@
        "number": 32,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3501,7 +3471,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 28,
@@ -3511,7 +3481,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -3533,7 +3503,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -3667,7 +3637,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3787,7 +3757,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3887,7 +3857,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3907,7 +3877,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3947,7 +3917,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4060,16 +4030,6 @@
        "team_nationality": "GB",
        "points": 0,
        "champion": false
-      },
-      {
-       "pos": 55,
-       "driver": "Wolfgang von Trips",
-       "number": 20,
-       "nationality": "DE",
-       "team": "Ferrari",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
       }
      ],
      "standings_constructors": [
@@ -4111,7 +4071,7 @@
       {
        "pos": 6,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -4153,7 +4113,7 @@
       {
        "pos": 12,
        "constructor": "Lotus-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       }
@@ -4387,7 +4347,7 @@
        "number": 32,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "2:38.8",
        "status": "finished"
       },
@@ -4435,7 +4395,7 @@
      "classification": [
       {
        "pos": 1,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 4,
        "nationality": "DE",
        "team": "Ferrari",
@@ -4549,7 +4509,7 @@
        "number": 60,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -4621,7 +4581,7 @@
        "team": "Ferguson-Climax",
        "team_nationality": null,
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 19,
@@ -4631,7 +4591,7 @@
        "team": "Ferguson-Climax",
        "team_nationality": null,
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 20,
@@ -4739,7 +4699,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -4753,7 +4713,7 @@
      "standings_drivers": [
       {
        "pos": 1,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -4907,7 +4867,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5017,7 +4977,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5117,7 +5077,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5137,7 +5097,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5177,7 +5137,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5290,16 +5250,6 @@
        "team_nationality": "GB",
        "points": 0,
        "champion": false
-      },
-      {
-       "pos": 55,
-       "driver": "Wolfgang von Trips",
-       "number": 20,
-       "nationality": "DE",
-       "team": "Ferrari",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
       }
      ],
      "standings_constructors": [
@@ -5341,7 +5291,7 @@
       {
        "pos": 6,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -5383,7 +5333,7 @@
       {
        "pos": 12,
        "constructor": "Lotus-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       }
@@ -5423,7 +5373,7 @@
       },
       {
        "pos": 4,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 4,
        "nationality": "DE",
        "team": "Ferrari",
@@ -5596,7 +5546,7 @@
        "number": 60,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "2:23.0",
        "status": "finished"
       },
@@ -5666,7 +5616,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "2:10.2",
        "status": "finished"
       },
@@ -5714,7 +5664,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 3,
        "nationality": "DE",
        "team": "Ferrari",
@@ -5878,7 +5828,7 @@
        "number": 20,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5898,7 +5848,7 @@
        "number": 32,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5970,7 +5920,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -5982,7 +5932,7 @@
      "standings_drivers": [
       {
        "pos": 1,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -6136,7 +6086,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6246,7 +6196,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6346,7 +6296,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6366,7 +6316,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6406,7 +6356,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6519,16 +6469,6 @@
        "team_nationality": "GB",
        "points": 0,
        "champion": false
-      },
-      {
-       "pos": 55,
-       "driver": "Wolfgang von Trips",
-       "number": 20,
-       "nationality": "DE",
-       "team": "Ferrari",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
       }
      ],
      "standings_constructors": [
@@ -6570,7 +6510,7 @@
       {
        "pos": 6,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -6612,7 +6552,7 @@
       {
        "pos": 12,
        "constructor": "Lotus-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       }
@@ -6662,7 +6602,7 @@
       },
       {
        "pos": 5,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 3,
        "team": "Ferrari",
        "team_nationality": "IT",
@@ -6804,7 +6744,7 @@
        "number": 32,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "9:40.9",
        "status": "finished"
       },
@@ -6824,7 +6764,7 @@
        "number": 20,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "9:38.5",
        "status": "finished"
       },
@@ -6975,7 +6915,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6985,7 +6925,7 @@
        "number": 48,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -7015,7 +6955,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -7045,7 +6985,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -7227,7 +7167,7 @@
        "team": "Porsche",
        "team_nationality": "DE",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -7249,7 +7189,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -7413,7 +7353,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7443,7 +7383,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7523,7 +7463,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7633,7 +7573,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7673,7 +7613,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7776,16 +7716,6 @@
        "team_nationality": "GB",
        "points": 0,
        "champion": false
-      },
-      {
-       "pos": 55,
-       "driver": "Wolfgang von Trips",
-       "number": 20,
-       "nationality": "DE",
-       "team": "Ferrari",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
       }
      ],
      "standings_constructors": [
@@ -7827,7 +7757,7 @@
       {
        "pos": 6,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -7869,7 +7799,7 @@
       {
        "pos": 12,
        "constructor": "Lotus-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -8083,7 +8013,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "2:58.2",
        "status": "finished"
       },
@@ -8093,7 +8023,7 @@
        "number": 48,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "2:58.7",
        "status": "finished"
       },
@@ -8163,7 +8093,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "3:06.5",
        "status": "finished"
       },
@@ -8173,7 +8103,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "3:07.9",
        "status": "finished"
       },
@@ -8437,7 +8367,7 @@
       },
       {
        "pos": 2,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 40,
        "nationality": "DE",
        "team": "Ferrari",
@@ -8601,7 +8531,7 @@
        "number": 42,
        "nationality": "FR",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8631,7 +8561,7 @@
        "number": 46,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8741,7 +8671,7 @@
        "number": 72,
        "nationality": "IT",
        "team": "Lotus-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8841,7 +8771,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8871,7 +8801,7 @@
        "number": 58,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8964,16 +8894,6 @@
        "team_nationality": "GB",
        "points": 0,
        "champion": false
-      },
-      {
-       "pos": 55,
-       "driver": "Wolfgang von Trips",
-       "number": 20,
-       "nationality": "DE",
-       "team": "Ferrari",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
       }
      ],
      "standings_constructors": [
@@ -9015,7 +8935,7 @@
       {
        "pos": 6,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -9057,7 +8977,7 @@
       {
        "pos": 12,
        "constructor": "Lotus-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }

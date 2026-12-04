@@ -4369,7 +4369,7 @@
        "team": "Maserati",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 15,
@@ -4379,7 +4379,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 16,
@@ -4389,7 +4389,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -6987,7 +6987,7 @@
        "team": "Connaught-Alta",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -8366,7 +8366,7 @@
        "team": "Lancia",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 22,
@@ -8376,7 +8376,7 @@
        "team": "Lancia",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 23,
@@ -8386,7 +8386,7 @@
        "team": "Arzani-Volpini-Maserati",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {

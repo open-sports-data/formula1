@@ -7499,7 +7499,7 @@
        "team": "Fittipaldi-Ford",
        "team_nationality": "BR",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -8430,7 +8430,7 @@
        "team": "Lotus-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 15,
@@ -11664,7 +11664,7 @@
        "team": "McLaren-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -14720,7 +14720,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 18,

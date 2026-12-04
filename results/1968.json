@@ -90,7 +90,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -146,11 +146,11 @@
       },
       {
        "pos": 13,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -230,7 +230,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -250,7 +250,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       }
@@ -328,7 +328,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -418,7 +418,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -534,21 +534,21 @@
       },
       {
        "pos": 28,
-       "driver": "Jo Bonnier",
-       "number": 20,
-       "nationality": "SE",
-       "team": "Cooper-Maserati",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 29,
        "driver": "Jo Schlesser",
        "number": 18,
        "nationality": "FR",
        "team": "Honda",
        "team_nationality": "JP",
+       "points": 0,
+       "champion": false
+      },
+      {
+       "pos": 29,
+       "driver": "Joakim Bonnier",
+       "number": 20,
+       "nationality": "SE",
+       "team": "Cooper-Maserati",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -588,7 +588,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -732,7 +732,7 @@
       {
        "pos": 6,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -963,7 +963,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:26.3",
        "status": "finished"
       },
@@ -973,7 +973,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:26.4",
        "status": "finished"
       },
@@ -998,11 +998,11 @@
       },
       {
        "pos": 19,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:27.3",
        "status": "finished"
       },
@@ -1022,7 +1022,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:28.0",
        "status": "finished"
       },
@@ -1204,7 +1204,7 @@
        "team": "Brabham-Repco",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1260,7 +1260,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -1280,7 +1280,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -1310,7 +1310,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1506,21 +1506,21 @@
       },
       {
        "pos": 30,
-       "driver": "Jo Bonnier",
-       "number": 20,
-       "nationality": "SE",
-       "team": "Cooper-Maserati",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 31,
        "driver": "Jo Schlesser",
        "number": 18,
        "nationality": "FR",
        "team": "Honda",
        "team_nationality": "JP",
+       "points": 0,
+       "champion": false
+      },
+      {
+       "pos": 31,
+       "driver": "Joakim Bonnier",
+       "number": 20,
+       "nationality": "SE",
+       "team": "Cooper-Maserati",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1705,7 +1705,7 @@
       {
        "pos": 9,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -2145,7 +2145,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -2165,7 +2165,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -2225,7 +2225,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2421,21 +2421,21 @@
       },
       {
        "pos": 33,
-       "driver": "Jo Bonnier",
-       "number": 20,
-       "nationality": "SE",
-       "team": "Cooper-Maserati",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 34,
        "driver": "Jo Schlesser",
        "number": 18,
        "nationality": "FR",
        "team": "Honda",
        "team_nationality": "JP",
+       "points": 0,
+       "champion": false
+      },
+      {
+       "pos": 34,
+       "driver": "Joakim Bonnier",
+       "number": 20,
+       "nationality": "SE",
+       "team": "Cooper-Maserati",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2597,7 +2597,7 @@
       {
        "pos": 10,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -2816,7 +2816,7 @@
       },
       {
        "pos": 17,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 18,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -3028,7 +3028,7 @@
       },
       {
        "pos": 18,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 17,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -3110,7 +3110,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -3140,7 +3140,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -3210,7 +3210,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3366,21 +3366,21 @@
       },
       {
        "pos": 33,
-       "driver": "Jo Bonnier",
-       "number": 20,
-       "nationality": "SE",
-       "team": "Cooper-Maserati",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 34,
        "driver": "Jo Schlesser",
        "number": 18,
        "nationality": "FR",
        "team": "Honda",
        "team_nationality": "JP",
+       "points": 0,
+       "champion": false
+      },
+      {
+       "pos": 34,
+       "driver": "Joakim Bonnier",
+       "number": 20,
+       "nationality": "SE",
+       "team": "Cooper-Maserati",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3542,7 +3542,7 @@
       {
        "pos": 10,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -3751,7 +3751,7 @@
       },
       {
        "pos": 16,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 17,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -3863,7 +3863,7 @@
       },
       {
        "pos": 8,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 19,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -4085,7 +4085,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -4115,7 +4115,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -4165,7 +4165,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4181,11 +4181,11 @@
       },
       {
        "pos": 20,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4494,7 +4494,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -4726,7 +4726,7 @@
       },
       {
        "pos": 19,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 19,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -4736,7 +4736,7 @@
       },
       {
        "pos": 19,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 19,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -4934,7 +4934,7 @@
        "team": "Lotus-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -5050,7 +5050,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -5080,7 +5080,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -5140,17 +5140,17 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
        "pos": 21,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5449,7 +5449,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -5883,7 +5883,7 @@
       },
       {
        "pos": 19,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 23,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -5985,7 +5985,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -6035,7 +6035,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -6065,7 +6065,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -6111,11 +6111,11 @@
       },
       {
        "pos": 21,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6414,7 +6414,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -6656,7 +6656,7 @@
       },
       {
        "pos": 20,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 23,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -6884,7 +6884,7 @@
        "team": "Brabham-Repco",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -6970,7 +6970,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -7030,7 +7030,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -7050,7 +7050,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -7106,11 +7106,11 @@
       },
       {
        "pos": 22,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7399,7 +7399,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -7723,7 +7723,7 @@
       },
       {
        "pos": 6,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 3,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -7879,7 +7879,7 @@
        "team": "Lotus-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 22,
@@ -7889,7 +7889,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -7985,7 +7985,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -8045,7 +8045,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -8065,7 +8065,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -8121,11 +8121,11 @@
       },
       {
        "pos": 23,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -8404,7 +8404,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -8646,7 +8646,7 @@
       },
       {
        "pos": 20,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 3,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -8908,7 +8908,7 @@
       },
       {
        "pos": 20,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 22,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -8924,7 +8924,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 22,
@@ -8934,7 +8934,7 @@
        "team": "Eagle-Climax",
        "team_nationality": "US",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -9030,7 +9030,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -9090,7 +9090,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -9120,7 +9120,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -9166,11 +9166,11 @@
       },
       {
        "pos": 23,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -9449,7 +9449,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -9671,7 +9671,7 @@
       },
       {
        "pos": 18,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 22,
        "nationality": "SE",
        "team": "McLaren-BRM",
@@ -9863,7 +9863,7 @@
       },
       {
        "pos": 14,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 17,
        "nationality": null,
        "team": "McLaren-BRM",
@@ -9929,7 +9929,7 @@
        "team": "Lotus-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 21,
@@ -9939,7 +9939,7 @@
        "team": "Matra",
        "team_nationality": "FR",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -10025,7 +10025,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 11,
        "champion": false
       },
@@ -10095,7 +10095,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -10125,7 +10125,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -10181,11 +10181,11 @@
       },
       {
        "pos": 24,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -10454,7 +10454,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -10665,7 +10665,7 @@
       },
       {
        "pos": 18,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 17,
        "team": "McLaren-BRM",
        "team_nationality": "GB",
@@ -10753,7 +10753,7 @@
       },
       {
        "pos": 5,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 17,
        "nationality": "SE",
        "team": "Honda",
@@ -10923,13 +10923,13 @@
       },
       {
        "pos": 22,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 17,
        "nationality": "SE",
        "team": "McLaren-BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -11005,7 +11005,7 @@
        "number": 19,
        "nationality": "CH",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -11095,7 +11095,7 @@
        "number": 15,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -11125,7 +11125,7 @@
        "number": 14,
        "nationality": "GB",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -11151,11 +11151,11 @@
       },
       {
        "pos": 22,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 20,
        "nationality": "SE",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -11444,7 +11444,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -11666,7 +11666,7 @@
       },
       {
        "pos": 18,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 17,
        "nationality": "SE",
        "team": "Honda",

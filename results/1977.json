@@ -41,11 +41,11 @@
       },
       {
        "pos": 2,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -125,7 +125,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -237,7 +237,7 @@
        "team": "Lotus-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -259,11 +259,11 @@
       },
       {
        "pos": 2,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -343,7 +343,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -609,16 +609,6 @@
       },
       {
        "pos": 37,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 38,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -628,7 +618,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -638,7 +628,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -648,7 +638,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Niki Lauda",
        "number": 11,
        "nationality": "AT",
@@ -658,7 +648,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -668,7 +658,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Patrick Depailler",
        "number": 4,
        "nationality": "FR",
@@ -678,7 +668,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -688,7 +678,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -698,7 +688,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Renzo Zorzi",
        "number": 17,
        "nationality": "IT",
@@ -708,7 +698,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -718,7 +708,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Ronnie Peterson",
        "number": 3,
        "nationality": "SE",
@@ -728,7 +718,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -738,7 +728,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -759,7 +749,7 @@
       {
        "pos": 2,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -902,7 +892,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:48.96",
        "status": "finished"
       },
@@ -938,11 +928,11 @@
       },
       {
        "pos": 6,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 6,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:49.97",
        "status": "finished"
       },
@@ -1194,7 +1184,7 @@
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1224,7 +1214,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1368,11 +1358,11 @@
       },
       {
        "pos": 3,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -1478,16 +1468,6 @@
       },
       {
        "pos": 14,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 15,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -1497,17 +1477,17 @@
        "champion": false
       },
       {
-       "pos": 16,
+       "pos": 15,
        "driver": "John Watson",
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 17,
+       "pos": 16,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -1517,7 +1497,7 @@
        "champion": false
       },
       {
-       "pos": 18,
+       "pos": 17,
        "driver": "Alan Jones",
        "number": 17,
        "nationality": "AU",
@@ -1527,7 +1507,7 @@
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -1537,7 +1517,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -1547,7 +1527,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -1557,7 +1537,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -1567,7 +1547,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -1577,7 +1557,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -1587,7 +1567,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -1597,7 +1577,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -1607,7 +1587,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -1617,7 +1597,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -1627,7 +1607,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -1637,7 +1617,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Hans-Joachim Stuck",
        "number": 10,
        "nationality": "DE",
@@ -1647,7 +1627,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -1657,7 +1637,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -1667,7 +1647,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -1677,7 +1657,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -1687,7 +1667,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -1697,7 +1677,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jacques Laffite",
        "number": 26,
        "nationality": "FR",
@@ -1707,7 +1687,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -1717,7 +1697,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jean-Pierre Jarier",
        "number": 34,
        "nationality": "FR",
@@ -1727,7 +1707,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Jochen Mass",
        "number": 2,
        "nationality": "DE",
@@ -1737,7 +1717,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -1747,7 +1727,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -1757,7 +1737,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -1767,7 +1747,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -1777,7 +1757,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Patrick Depailler",
        "number": 4,
        "nationality": "FR",
@@ -1787,7 +1767,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -1797,7 +1777,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -1807,7 +1787,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -1817,7 +1797,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Ronnie Peterson",
        "number": 3,
        "nationality": "SE",
@@ -1827,7 +1807,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -1837,7 +1817,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -1865,7 +1845,7 @@
       {
        "pos": 3,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -2031,7 +2011,7 @@
        "number": 5,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "2:30.57",
        "status": "finished"
       },
@@ -2051,7 +2031,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "2:31.09",
        "status": "finished"
       },
@@ -2283,7 +2263,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -2349,11 +2329,11 @@
       },
       {
        "pos": 13,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -2507,11 +2487,11 @@
       },
       {
        "pos": 5,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -2581,7 +2561,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -2627,16 +2607,6 @@
       },
       {
        "pos": 17,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 18,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -2646,7 +2616,7 @@
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -2656,7 +2626,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Alan Jones",
        "number": 17,
        "nationality": "AU",
@@ -2666,7 +2636,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -2676,7 +2646,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -2686,7 +2656,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -2696,7 +2666,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -2706,7 +2676,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -2716,7 +2686,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -2726,7 +2696,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -2736,7 +2706,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -2746,7 +2716,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -2756,7 +2726,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -2766,7 +2736,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -2776,7 +2746,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Hans-Joachim Stuck",
        "number": 10,
        "nationality": "DE",
@@ -2786,7 +2756,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -2796,7 +2766,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -2806,7 +2776,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -2816,7 +2786,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -2826,7 +2796,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -2836,7 +2806,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jacques Laffite",
        "number": 26,
        "nationality": "FR",
@@ -2846,7 +2816,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -2856,7 +2826,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Jean-Pierre Jarier",
        "number": 34,
        "nationality": "FR",
@@ -2866,7 +2836,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -2876,7 +2846,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -2886,7 +2856,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -2896,7 +2866,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -2906,7 +2876,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -2916,7 +2886,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -2926,7 +2896,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -2936,7 +2906,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Ronnie Peterson",
        "number": 3,
        "nationality": "SE",
@@ -2946,7 +2916,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -2956,7 +2926,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -2991,7 +2961,7 @@
       {
        "pos": 4,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 7.0,
        "champion": false
       },
@@ -3115,10 +3085,10 @@
       },
       {
        "pos": 2,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 2,
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:16",
        "status": "finished"
       },
@@ -3199,7 +3169,7 @@
        "driver": "John Watson",
        "number": 11,
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:16",
        "status": "finished"
       },
@@ -3469,7 +3439,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -3499,9 +3469,9 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 18,
@@ -3633,11 +3603,11 @@
       },
       {
        "pos": 8,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -3677,7 +3647,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -3733,16 +3703,6 @@
       },
       {
        "pos": 18,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 19,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -3752,7 +3712,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Jacques Laffite",
        "number": 26,
        "nationality": "FR",
@@ -3762,7 +3722,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -3772,7 +3732,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -3782,7 +3742,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Alan Jones",
        "number": 17,
        "nationality": "AU",
@@ -3792,7 +3752,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -3802,7 +3762,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -3812,7 +3772,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -3822,7 +3782,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -3832,7 +3792,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -3842,7 +3802,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -3852,7 +3812,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -3862,7 +3822,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -3872,7 +3832,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -3882,7 +3842,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -3892,7 +3852,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Hans-Joachim Stuck",
        "number": 10,
        "nationality": "DE",
@@ -3902,7 +3862,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -3912,7 +3872,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -3922,7 +3882,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -3932,7 +3892,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -3942,7 +3902,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -3952,7 +3912,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -3962,7 +3922,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -3972,7 +3932,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -3982,7 +3942,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -3992,7 +3952,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -4002,7 +3962,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -4012,7 +3972,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -4022,7 +3982,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -4032,7 +3992,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Ronnie Peterson",
        "number": 3,
        "nationality": "SE",
@@ -4042,7 +4002,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -4052,7 +4012,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -4101,7 +4061,7 @@
       {
        "pos": 6,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 7.0,
        "champion": false
       },
@@ -4256,7 +4216,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -4366,7 +4326,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -4488,7 +4448,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -4578,7 +4538,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -4680,7 +4640,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -4762,11 +4722,11 @@
       },
       {
        "pos": 8,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -4806,7 +4766,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -4882,16 +4842,6 @@
       },
       {
        "pos": 20,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 21,
        "driver": "Ronnie Peterson",
        "number": 3,
        "nationality": "SE",
@@ -4901,7 +4851,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -4911,7 +4861,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -4921,7 +4871,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -4931,7 +4881,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -4941,7 +4891,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Alan Jones",
        "number": 17,
        "nationality": "AU",
@@ -4951,7 +4901,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -4961,7 +4911,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -4971,7 +4921,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -4981,7 +4931,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -4991,7 +4941,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -5001,7 +4951,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -5011,7 +4961,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -5021,7 +4971,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -5031,7 +4981,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -5041,7 +4991,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -5051,7 +5001,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -5061,7 +5011,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -5071,7 +5021,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -5081,7 +5031,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -5091,7 +5041,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -5101,7 +5051,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -5111,7 +5061,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -5121,7 +5071,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -5131,7 +5081,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -5141,7 +5091,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -5151,7 +5101,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -5161,7 +5111,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -5171,7 +5121,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -5181,7 +5131,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -5223,7 +5173,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 8.0,
        "champion": false
       },
@@ -5385,7 +5335,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -5455,7 +5405,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -5794,7 +5744,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5844,7 +5794,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5948,11 +5898,11 @@
       },
       {
        "pos": 9,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -5982,7 +5932,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -6068,16 +6018,6 @@
       },
       {
        "pos": 21,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 22,
        "driver": "Ronnie Peterson",
        "number": 3,
        "nationality": "SE",
@@ -6087,7 +6027,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -6097,7 +6037,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -6107,7 +6047,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -6117,7 +6057,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -6127,7 +6067,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -6137,7 +6077,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -6147,7 +6087,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -6157,7 +6097,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -6167,7 +6107,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -6177,7 +6117,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -6187,7 +6127,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -6197,7 +6137,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -6207,7 +6147,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -6217,7 +6157,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -6227,7 +6167,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -6237,7 +6177,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -6247,7 +6187,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -6257,7 +6197,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -6267,7 +6207,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -6277,7 +6217,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -6287,7 +6227,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -6297,7 +6237,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -6307,7 +6247,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -6317,7 +6257,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -6327,7 +6267,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -6337,7 +6277,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -6347,7 +6287,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -6357,7 +6297,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -6399,7 +6339,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 8.0,
        "champion": false
       },
@@ -6511,7 +6451,7 @@
        "number": 1,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:29.86",
        "status": "finished"
       },
@@ -6551,7 +6491,7 @@
        "number": 5,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:30.73",
        "status": "finished"
       },
@@ -6851,7 +6791,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -7051,7 +6991,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -7063,7 +7003,7 @@
        "team": "McLaren-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -7165,11 +7105,11 @@
       },
       {
        "pos": 10,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -7229,7 +7169,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -7285,16 +7225,6 @@
       },
       {
        "pos": 22,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 23,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -7304,7 +7234,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -7314,7 +7244,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -7324,7 +7254,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -7334,7 +7264,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -7344,7 +7274,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -7354,7 +7284,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -7364,7 +7294,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -7374,7 +7304,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -7384,7 +7314,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -7394,7 +7324,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -7404,7 +7334,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -7414,7 +7344,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -7424,7 +7354,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -7434,7 +7364,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -7444,7 +7374,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -7454,7 +7384,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -7464,7 +7394,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -7474,7 +7404,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -7484,7 +7414,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -7494,7 +7424,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -7504,7 +7434,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -7514,7 +7444,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -7524,7 +7454,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -7534,7 +7464,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -7544,7 +7474,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -7554,7 +7484,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -7564,7 +7494,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -7613,7 +7543,7 @@
       {
        "pos": 6,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 9.0,
        "champion": false
       },
@@ -7728,7 +7658,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:26.18",
        "status": "finished"
       },
@@ -7888,7 +7818,7 @@
        "number": 18,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:27.75",
        "status": "finished"
       },
@@ -8107,7 +8037,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -8157,7 +8087,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -8411,11 +8341,11 @@
       },
       {
        "pos": 11,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -8445,7 +8375,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -8521,16 +8451,6 @@
       },
       {
        "pos": 22,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 23,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -8540,7 +8460,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -8550,7 +8470,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -8560,7 +8480,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -8570,7 +8490,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -8580,7 +8500,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -8590,7 +8510,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -8600,7 +8520,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -8610,7 +8530,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -8620,7 +8540,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -8630,7 +8550,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -8640,7 +8560,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -8650,7 +8570,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -8660,7 +8580,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -8670,7 +8590,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -8680,7 +8600,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -8690,7 +8610,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -8700,7 +8620,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -8710,7 +8630,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -8720,7 +8640,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -8730,7 +8650,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -8740,7 +8660,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -8750,7 +8670,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -8760,7 +8680,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -8770,7 +8690,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -8780,7 +8700,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -8790,7 +8710,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -8800,7 +8720,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -8849,7 +8769,7 @@
       {
        "pos": 6,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 11.0,
        "champion": false
       },
@@ -8964,7 +8884,7 @@
        "number": null,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:25.545",
        "status": "finished"
       },
@@ -8994,7 +8914,7 @@
        "number": null,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:26.127",
        "status": "finished"
       },
@@ -9303,7 +9223,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -9443,7 +9363,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -9611,7 +9531,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -9627,11 +9547,11 @@
       },
       {
        "pos": 12,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -9727,16 +9647,6 @@
       },
       {
        "pos": 22,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 23,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -9746,7 +9656,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -9756,7 +9666,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -9766,7 +9676,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -9776,7 +9686,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -9786,7 +9696,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -9796,7 +9706,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -9806,7 +9716,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -9816,7 +9726,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -9826,7 +9736,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -9836,7 +9746,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -9846,7 +9756,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -9856,7 +9766,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -9866,7 +9776,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -9876,7 +9786,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -9886,7 +9796,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -9896,7 +9806,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -9906,7 +9816,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -9916,7 +9826,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -9926,7 +9836,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -9936,7 +9846,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -9946,7 +9856,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -9956,7 +9866,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -9966,7 +9876,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -9976,7 +9886,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -9986,7 +9896,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -9996,7 +9906,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -10006,7 +9916,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -10048,7 +9958,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 17.0,
        "champion": false
       },
@@ -10190,7 +10100,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:12.83",
        "status": "finished"
       },
@@ -10280,7 +10190,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:13.67",
        "status": "finished"
       },
@@ -10529,7 +10439,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -10639,7 +10549,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10847,7 +10757,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -10863,11 +10773,11 @@
       },
       {
        "pos": 12,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -10963,16 +10873,6 @@
       },
       {
        "pos": 22,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 23,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -10982,7 +10882,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -10992,7 +10892,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -11002,7 +10902,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -11012,7 +10912,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -11022,7 +10922,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -11032,7 +10932,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -11042,7 +10942,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -11052,7 +10952,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -11062,7 +10962,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -11072,7 +10972,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -11082,7 +10982,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -11092,7 +10992,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -11102,7 +11002,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -11112,7 +11012,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -11122,7 +11022,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -11132,7 +11032,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -11142,7 +11042,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -11152,7 +11052,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -11162,7 +11062,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -11172,7 +11072,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -11182,7 +11082,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -11192,7 +11092,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -11202,7 +11102,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -11212,7 +11112,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -11222,7 +11122,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -11232,7 +11132,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Patrick Tambay",
        "number": 23,
        "nationality": "FR",
@@ -11242,7 +11142,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Vern Schuppan",
        "number": 18,
        "nationality": "AU",
@@ -11284,7 +11184,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 19.0,
        "champion": false
       },
@@ -11406,7 +11306,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:18.77",
        "status": "finished"
       },
@@ -11456,7 +11356,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:19.16",
        "status": "finished"
       },
@@ -11738,7 +11638,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -11918,7 +11818,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -11960,7 +11860,7 @@
        "team": "Penske-Ford",
        "team_nationality": "US",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -12066,7 +11966,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -12092,11 +11992,11 @@
       },
       {
        "pos": 13,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -12202,16 +12102,6 @@
       },
       {
        "pos": 24,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 25,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -12221,7 +12111,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -12231,7 +12121,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -12241,7 +12131,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -12251,7 +12141,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -12261,7 +12151,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -12271,7 +12161,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -12281,7 +12171,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -12291,7 +12181,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -12301,7 +12191,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -12311,7 +12201,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Rupert Keegan",
        "number": 24,
        "nationality": "GB",
@@ -12321,7 +12211,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -12331,7 +12221,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -12341,7 +12231,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -12351,7 +12241,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -12361,7 +12251,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -12371,7 +12261,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -12381,7 +12271,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -12391,7 +12281,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -12401,7 +12291,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -12411,7 +12301,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -12421,7 +12311,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -12431,7 +12321,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -12441,7 +12331,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -12451,7 +12341,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -12461,7 +12351,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -12503,7 +12393,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -12625,7 +12515,7 @@
        "number": null,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:53.34",
        "status": "finished"
       },
@@ -12655,7 +12545,7 @@
        "number": null,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:53.91",
        "status": "finished"
       },
@@ -12965,7 +12855,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -13015,7 +12905,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13323,7 +13213,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -13339,11 +13229,11 @@
       },
       {
        "pos": 14,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -13449,16 +13339,6 @@
       },
       {
        "pos": 25,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 26,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -13468,7 +13348,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -13478,7 +13358,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -13488,7 +13368,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Hans Binder",
        "number": 18,
        "nationality": "AT",
@@ -13498,7 +13378,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -13508,7 +13388,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -13518,7 +13398,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -13528,7 +13408,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -13538,7 +13418,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -13548,7 +13428,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -13558,7 +13438,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -13568,7 +13448,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -13578,7 +13458,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -13588,7 +13468,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -13598,7 +13478,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -13608,7 +13488,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -13618,7 +13498,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -13628,7 +13508,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -13638,7 +13518,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -13648,7 +13528,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -13658,7 +13538,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -13668,7 +13548,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -13678,7 +13558,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -13688,7 +13568,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -13698,7 +13578,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -13740,7 +13620,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 27.0,
        "champion": false
       },
@@ -13881,7 +13761,7 @@
        "driver": "Hans-Joachim Stuck",
        "number": 4,
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:39",
        "status": "finished"
       },
@@ -13960,7 +13840,7 @@
        "number": 12,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:40",
        "status": "finished"
       },
@@ -14240,7 +14120,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -14312,7 +14192,7 @@
        "team": "Boro-Ford",
        "team_nationality": "NL",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 15,
@@ -14420,7 +14300,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -14568,17 +14448,17 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
       {
        "pos": 14,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -14694,16 +14574,6 @@
       },
       {
        "pos": 26,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 27,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -14713,7 +14583,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -14723,7 +14593,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Patrick Nève",
        "number": 27,
        "nationality": "BE",
@@ -14733,7 +14603,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -14743,7 +14613,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -14753,7 +14623,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -14763,7 +14633,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -14773,7 +14643,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -14783,7 +14653,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -14793,7 +14663,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -14803,7 +14673,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -14813,7 +14683,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -14823,7 +14693,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -14833,7 +14703,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -14843,7 +14713,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -14853,7 +14723,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -14863,7 +14733,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -14873,7 +14743,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -14883,7 +14753,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -14893,7 +14763,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -14903,7 +14773,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -14913,7 +14783,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -14923,7 +14793,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -14933,7 +14803,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -14975,7 +14845,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 27.0,
        "champion": false
       },
@@ -15157,7 +15027,7 @@
        "number": null,
        "nationality": "GB",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -15267,7 +15137,7 @@
        "number": null,
        "nationality": "DE",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -15587,7 +15457,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -15687,7 +15557,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -15825,7 +15695,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -15841,11 +15711,11 @@
       },
       {
        "pos": 15,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -15961,16 +15831,6 @@
       },
       {
        "pos": 27,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 28,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -15980,7 +15840,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -15990,7 +15850,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -16000,7 +15860,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -16010,7 +15870,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -16020,7 +15880,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -16030,7 +15890,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -16040,7 +15900,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -16050,7 +15910,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -16060,7 +15920,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -16070,7 +15930,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -16080,7 +15940,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -16090,7 +15950,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -16100,7 +15960,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -16110,7 +15970,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -16120,7 +15980,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -16130,7 +15990,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -16140,7 +16000,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -16150,7 +16010,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -16160,7 +16020,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -16170,7 +16030,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -16180,7 +16040,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -16190,7 +16050,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -16232,7 +16092,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 27.0,
        "champion": false
       },
@@ -16444,7 +16304,7 @@
        "number": null,
        "nationality": "DE",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:39.05",
        "status": "finished"
       },
@@ -16474,7 +16334,7 @@
        "number": null,
        "nationality": "GB",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:39.21",
        "status": "finished"
       },
@@ -16682,7 +16542,7 @@
        "number": null,
        "nationality": "IT",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:49.67",
        "status": "finished"
       },
@@ -16692,7 +16552,7 @@
        "number": null,
        "nationality": "IT",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:49.67",
        "status": "finished"
       }
@@ -16824,7 +16684,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -16924,7 +16784,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -17102,7 +16962,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -17118,11 +16978,11 @@
       },
       {
        "pos": 15,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -17238,16 +17098,6 @@
       },
       {
        "pos": 27,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 28,
        "driver": "Alex Ribeiro",
        "number": 9,
        "nationality": "BR",
@@ -17257,7 +17107,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -17267,7 +17117,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -17277,7 +17127,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -17287,7 +17137,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -17297,7 +17147,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -17307,7 +17157,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -17317,7 +17167,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -17327,7 +17177,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -17337,7 +17187,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -17347,7 +17197,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -17357,7 +17207,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Danny Ongais",
        "number": 14,
        "nationality": "US",
@@ -17367,7 +17217,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -17377,7 +17227,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -17387,7 +17237,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -17397,7 +17247,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -17407,7 +17257,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -17417,7 +17267,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -17427,7 +17277,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -17437,7 +17287,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -17447,7 +17297,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -17457,7 +17307,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -17467,7 +17317,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -17509,7 +17359,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 27.0,
        "champion": false
       },
@@ -17631,7 +17481,7 @@
        "number": null,
        "nationality": "DE",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -17641,7 +17491,7 @@
        "number": null,
        "nationality": "GB",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -18111,7 +17961,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -18141,7 +17991,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -18163,7 +18013,7 @@
        "team": "Hesketh-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -18299,7 +18149,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -18315,11 +18165,11 @@
       },
       {
        "pos": 15,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -18455,16 +18305,6 @@
       },
       {
        "pos": 29,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 30,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -18474,7 +18314,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -18484,7 +18324,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Riccardo Patrese",
        "number": 16,
        "nationality": "IT",
@@ -18494,7 +18334,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -18504,7 +18344,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -18514,7 +18354,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -18524,7 +18364,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -18534,7 +18374,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -18544,7 +18384,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -18554,7 +18394,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -18564,7 +18404,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -18574,7 +18414,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -18584,7 +18424,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -18594,7 +18434,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -18604,7 +18444,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -18614,7 +18454,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -18624,7 +18464,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -18634,7 +18474,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -18644,7 +18484,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -18654,7 +18494,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -18664,7 +18504,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -18706,7 +18546,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 27.0,
        "champion": false
       },
@@ -18908,7 +18748,7 @@
        "number": 10,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:13.500",
        "status": "finished"
       },
@@ -18938,7 +18778,7 @@
        "number": 13,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:13.953",
        "status": "finished"
       },
@@ -19160,7 +19000,7 @@
        "number": 8,
        "nationality": "DE",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -19240,7 +19080,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -19458,7 +19298,7 @@
        "number": 7,
        "nationality": "GB",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 9,
        "champion": false
       },
@@ -19474,11 +19314,11 @@
       },
       {
        "pos": 15,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 8,
        "nationality": "BR",
        "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -19624,16 +19464,6 @@
       },
       {
        "pos": 30,
-       "driver": "José Carlos Pace",
-       "number": 8,
-       "nationality": "BR",
-       "team": "Brabham-Alfa Romeo",
-       "team_nationality": "IT",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 31,
        "driver": "Tom Pryce",
        "number": 16,
        "nationality": "GB",
@@ -19643,7 +19473,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Brett Lunger",
        "number": 30,
        "nationality": "US",
@@ -19653,7 +19483,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Harald Ertl",
        "number": 25,
        "nationality": "AT",
@@ -19663,7 +19493,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Jackie Oliver",
        "number": 16,
        "nationality": "GB",
@@ -19673,7 +19503,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Kunimitsu Takahashi",
        "number": 50,
        "nationality": "JP",
@@ -19683,7 +19513,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Brian Henton",
        "number": 10,
        "nationality": "GB",
@@ -19693,7 +19523,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jacky Ickx",
        "number": 22,
        "nationality": "BE",
@@ -19703,7 +19533,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Arturo Merzario",
        "number": 37,
        "nationality": "IT",
@@ -19713,7 +19543,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Boy Hayje",
        "number": 33,
        "nationality": "NL",
@@ -19723,7 +19553,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Bruno Giacomelli",
        "number": 14,
        "nationality": "IT",
@@ -19733,7 +19563,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "David Purley",
        "number": 31,
        "nationality": "GB",
@@ -19743,7 +19573,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Emilio de Villota",
        "number": 36,
        "nationality": "ES",
@@ -19753,7 +19583,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Gilles Villeneuve",
        "number": 40,
        "nationality": "CA",
@@ -19763,7 +19593,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Hans Heyer",
        "number": 35,
        "nationality": "DE",
@@ -19773,7 +19603,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Héctor Rebaque",
        "number": 25,
        "nationality": "MX",
@@ -19783,7 +19613,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Ian Ashley",
        "number": 25,
        "nationality": "GB",
@@ -19793,7 +19623,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Jean-Pierre Jabouille",
        "number": 15,
        "nationality": "FR",
@@ -19803,7 +19633,7 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Kazuyoshi Hoshino",
        "number": 52,
        "nationality": "JP",
@@ -19813,7 +19643,7 @@
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Larry Perkins",
        "number": 14,
        "nationality": "AU",
@@ -19823,7 +19653,7 @@
        "champion": false
       },
       {
-       "pos": 50,
+       "pos": 49,
        "driver": "Noritake Takahara",
        "number": 51,
        "nationality": "JP",
@@ -19865,7 +19695,7 @@
       {
        "pos": 5,
        "constructor": "Brabham-Alfa Romeo",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 27.0,
        "champion": false
       },
@@ -19997,7 +19827,7 @@
        "number": null,
        "nationality": "GB",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },
@@ -20007,7 +19837,7 @@
        "number": null,
        "nationality": "DE",
        "team": "Brabham–Alfa Romeo",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": null,
        "status": "no_time"
       },

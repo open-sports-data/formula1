@@ -184,13 +184,13 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
       {
        "pos": 17,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -204,7 +204,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -246,7 +246,7 @@
        "team": "Stewart-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -368,16 +368,6 @@
       },
       {
        "pos": 12,
-       "driver": "Alex Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 13,
        "driver": "Alexander Wurz",
        "number": 10,
        "nationality": "AT",
@@ -387,7 +377,7 @@
        "champion": false
       },
       {
-       "pos": 14,
+       "pos": 13,
        "driver": "Damon Hill",
        "number": 7,
        "nationality": "GB",
@@ -397,17 +387,17 @@
        "champion": false
       },
       {
-       "pos": 15,
+       "pos": 14,
        "driver": "David Coulthard",
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 16,
+       "pos": 15,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -417,7 +407,7 @@
        "champion": false
       },
       {
-       "pos": 17,
+       "pos": 16,
        "driver": "Jarno Trulli",
        "number": 19,
        "nationality": "IT",
@@ -427,7 +417,7 @@
        "champion": false
       },
       {
-       "pos": 18,
+       "pos": 17,
        "driver": "Jean Alesi",
        "number": 11,
        "nationality": "FR",
@@ -437,7 +427,7 @@
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "Johnny Herbert",
        "number": 17,
        "nationality": "GB",
@@ -447,7 +437,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Marc Gené",
        "number": 21,
        "nationality": "ES",
@@ -457,17 +447,17 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Mika Häkkinen",
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Mika Salo",
        "number": 23,
        "nationality": "FI",
@@ -477,7 +467,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Olivier Panis",
        "number": 18,
        "nationality": "FR",
@@ -487,7 +477,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Pedro Diniz",
        "number": 12,
        "nationality": "BR",
@@ -497,7 +487,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -567,7 +557,7 @@
       {
        "pos": 9,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -595,7 +585,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:30.462",
        "status": "finished"
       },
@@ -605,7 +595,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:30.946",
        "status": "finished"
       },
@@ -731,7 +721,7 @@
       },
       {
        "pos": 15,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -827,7 +817,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -933,7 +923,7 @@
       },
       {
        "pos": 12,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -997,7 +987,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1055,7 +1045,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -1191,16 +1181,6 @@
       },
       {
        "pos": 16,
-       "driver": "Alex Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 17,
        "driver": "Damon Hill",
        "number": 7,
        "nationality": "GB",
@@ -1210,17 +1190,17 @@
        "champion": false
       },
       {
-       "pos": 18,
+       "pos": 17,
        "driver": "David Coulthard",
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -1230,7 +1210,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Jarno Trulli",
        "number": 19,
        "nationality": "IT",
@@ -1240,7 +1220,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Jean Alesi",
        "number": 11,
        "nationality": "FR",
@@ -1250,7 +1230,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Johnny Herbert",
        "number": 17,
        "nationality": "GB",
@@ -1260,7 +1240,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Mika Salo",
        "number": 23,
        "nationality": "FI",
@@ -1270,7 +1250,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Pedro Diniz",
        "number": 12,
        "nationality": "BR",
@@ -1280,7 +1260,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -1301,7 +1281,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 10.0,
        "champion": false
       },
@@ -1378,7 +1358,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.568",
        "status": "finished"
       },
@@ -1388,7 +1368,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.715",
        "status": "finished"
       },
@@ -1534,7 +1514,7 @@
       },
       {
        "pos": 17,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -1620,7 +1600,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -1706,7 +1686,7 @@
       },
       {
        "pos": 11,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -1780,7 +1760,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1858,7 +1838,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -1888,7 +1868,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -2034,16 +2014,6 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 22,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -2053,7 +2023,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Jarno Trulli",
        "number": 19,
        "nationality": "IT",
@@ -2063,7 +2033,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Pedro Diniz",
        "number": 12,
        "nationality": "BR",
@@ -2073,7 +2043,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -2094,7 +2064,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 16.0,
        "champion": false
       },
@@ -2171,7 +2141,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:26.362",
        "status": "finished"
       },
@@ -2181,7 +2151,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:26.384",
        "status": "finished"
       },
@@ -2423,7 +2393,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -2469,7 +2439,7 @@
       },
       {
        "pos": 8,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -2533,7 +2503,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -2651,7 +2621,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 14,
        "champion": false
       },
@@ -2691,7 +2661,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -2797,7 +2767,7 @@
       },
       {
        "pos": 18,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -2837,16 +2807,6 @@
       },
       {
        "pos": 22,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 23,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -2856,7 +2816,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Pedro Diniz",
        "number": 12,
        "nationality": "BR",
@@ -2866,7 +2826,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -2887,7 +2847,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 20.0,
        "champion": false
       },
@@ -2964,7 +2924,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:20.547",
        "status": "finished"
       },
@@ -2984,7 +2944,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:20.956",
        "status": "finished"
       },
@@ -3060,7 +3020,7 @@
       },
       {
        "pos": 11,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -3196,7 +3156,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -3206,7 +3166,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -3372,7 +3332,7 @@
       },
       {
        "pos": 19,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -3408,7 +3368,7 @@
        "team": "Stewart-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -3434,7 +3394,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 24,
        "champion": false
       },
@@ -3464,7 +3424,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -3590,7 +3550,7 @@
       },
       {
        "pos": 18,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -3630,16 +3590,6 @@
       },
       {
        "pos": 22,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 23,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -3649,7 +3599,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Pedro Diniz",
        "number": 12,
        "nationality": "BR",
@@ -3659,7 +3609,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -3680,7 +3630,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 36.0,
        "champion": false
       },
@@ -3757,7 +3707,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.088",
        "status": "finished"
       },
@@ -3777,7 +3727,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.244",
        "status": "finished"
       },
@@ -3989,7 +3939,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -4049,7 +3999,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -4095,7 +4045,7 @@
       },
       {
        "pos": 12,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -4217,7 +4167,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 34,
        "champion": false
       },
@@ -4267,7 +4217,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -4413,7 +4363,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -4433,16 +4383,6 @@
       },
       {
        "pos": 23,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 24,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -4452,7 +4392,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -4473,7 +4413,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 46.0,
        "champion": false
       },
@@ -4560,7 +4500,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.327",
        "status": "finished"
       },
@@ -4580,7 +4520,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.729",
        "status": "finished"
       },
@@ -4792,7 +4732,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -4908,7 +4848,7 @@
       },
       {
        "pos": 14,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -4962,7 +4902,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -4994,7 +4934,7 @@
        "team": "Arrows",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -5010,7 +4950,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 40,
        "champion": false
       },
@@ -5070,7 +5010,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -5206,7 +5146,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -5226,16 +5166,6 @@
       },
       {
        "pos": 23,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 24,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -5245,7 +5175,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -5266,7 +5196,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 52.0,
        "champion": false
       },
@@ -5373,7 +5303,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:40.403",
        "status": "finished"
       },
@@ -5473,13 +5403,13 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:44.368",
        "status": "finished"
       },
       {
        "pos": 15,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -5575,7 +5505,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -5671,7 +5601,7 @@
       },
       {
        "pos": 11,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -5745,7 +5675,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5787,7 +5717,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -5803,7 +5733,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 40,
        "champion": false
       },
@@ -5843,7 +5773,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 22,
        "champion": false
       },
@@ -5999,7 +5929,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -6019,16 +5949,6 @@
       },
       {
        "pos": 23,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 24,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -6038,7 +5958,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -6059,7 +5979,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 62.0,
        "champion": false
       },
@@ -6136,7 +6056,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:24.804",
        "status": "finished"
       },
@@ -6156,7 +6076,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:25.594",
        "status": "finished"
       },
@@ -6378,7 +6298,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -6388,7 +6308,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -6544,7 +6464,7 @@
       },
       {
        "pos": 19,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -6596,7 +6516,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 44,
        "champion": false
       },
@@ -6636,7 +6556,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 28,
        "champion": false
       },
@@ -6792,7 +6712,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -6812,16 +6732,6 @@
       },
       {
        "pos": 23,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 24,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -6831,7 +6741,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -6852,7 +6762,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 72.0,
        "champion": false
       },
@@ -6929,7 +6839,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:10.954",
        "status": "finished"
       },
@@ -6939,7 +6849,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:11.153",
        "status": "finished"
       },
@@ -7201,7 +7111,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -7281,13 +7191,13 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
       {
        "pos": 14,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -7399,7 +7309,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 44,
        "champion": false
       },
@@ -7429,7 +7339,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 30,
        "champion": false
       },
@@ -7585,7 +7495,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -7605,16 +7515,6 @@
       },
       {
        "pos": 23,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 24,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -7624,7 +7524,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -7645,7 +7545,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 74.0,
        "champion": false
       },
@@ -7722,7 +7622,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:42.950",
        "status": "finished"
       },
@@ -7742,7 +7642,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:43.288",
        "status": "finished"
       },
@@ -7848,7 +7748,7 @@
       },
       {
        "pos": 14,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -7954,7 +7854,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -7964,7 +7864,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -8192,7 +8092,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 54,
        "champion": false
       },
@@ -8202,7 +8102,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 36,
        "champion": false
       },
@@ -8378,7 +8278,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -8398,16 +8298,6 @@
       },
       {
        "pos": 23,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 24,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -8417,7 +8307,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -8438,7 +8328,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 90.0,
        "champion": false
       },
@@ -8515,7 +8405,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:18.156",
        "status": "finished"
       },
@@ -8535,7 +8425,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:18.384",
        "status": "finished"
       },
@@ -8651,7 +8541,7 @@
       },
       {
        "pos": 15,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -8747,7 +8637,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -8757,7 +8647,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -8813,7 +8703,7 @@
       },
       {
        "pos": 8,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -8975,7 +8865,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 60,
        "champion": false
       },
@@ -8995,7 +8885,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 46,
        "champion": false
       },
@@ -9151,7 +9041,7 @@
       },
       {
        "pos": 19,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -9191,16 +9081,6 @@
       },
       {
        "pos": 23,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 24,
        "driver": "Jacques Villeneuve",
        "number": 22,
        "nationality": "CA",
@@ -9210,7 +9090,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -9224,7 +9104,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 106.0,
        "champion": false
       },
@@ -9308,7 +9188,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:50.329",
        "status": "finished"
       },
@@ -9318,7 +9198,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:50.484",
        "status": "finished"
       },
@@ -9580,7 +9460,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -9596,7 +9476,7 @@
       },
       {
        "pos": 7,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -9680,7 +9560,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -9768,7 +9648,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 60,
        "champion": false
       },
@@ -9798,7 +9678,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -9934,7 +9814,7 @@
       },
       {
        "pos": 18,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -9994,16 +9874,6 @@
       },
       {
        "pos": 24,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 25,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -10017,7 +9887,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 108.0,
        "champion": false
       },
@@ -10101,7 +9971,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.432",
        "status": "finished"
       },
@@ -10121,13 +9991,13 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.177",
        "status": "finished"
       },
       {
        "pos": 4,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -10373,7 +10243,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -10483,7 +10353,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10509,7 +10379,7 @@
       },
       {
        "pos": 19,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -10561,7 +10431,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 62,
        "champion": false
       },
@@ -10591,7 +10461,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -10737,7 +10607,7 @@
       },
       {
        "pos": 19,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -10787,16 +10657,6 @@
       },
       {
        "pos": 24,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 25,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -10810,7 +10670,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 110.0,
        "champion": false
       },
@@ -10904,7 +10764,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:20.176",
        "status": "finished"
       },
@@ -10914,7 +10774,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:20.376",
        "status": "finished"
       },
@@ -11060,7 +10920,7 @@
       },
       {
        "pos": 18,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -11146,7 +11006,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -11212,7 +11072,7 @@
       },
       {
        "pos": 10,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -11276,7 +11136,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -11338,7 +11198,7 @@
        "team": "Prost-Peugeot",
        "team_nationality": "FR",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -11364,7 +11224,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 66,
        "champion": false
       },
@@ -11384,7 +11244,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -11530,7 +11390,7 @@
       },
       {
        "pos": 19,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -11580,16 +11440,6 @@
       },
       {
        "pos": 24,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 25,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -11610,7 +11460,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 114.0,
        "champion": false
       },
@@ -11707,7 +11557,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:40.806",
        "status": "finished"
       },
@@ -11717,7 +11567,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:40.866",
        "status": "finished"
       },
@@ -11833,7 +11683,7 @@
       },
       {
        "pos": 16,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -11919,7 +11769,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -12079,7 +11929,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -12147,7 +11997,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 76,
        "champion": true
       },
@@ -12177,7 +12027,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -12323,7 +12173,7 @@
       },
       {
        "pos": 19,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 5,
        "nationality": "IT",
        "team": "Williams-Supertec",
@@ -12373,16 +12223,6 @@
       },
       {
        "pos": 24,
-       "driver": "Alessandro Zanardi",
-       "number": 5,
-       "nationality": "IT",
-       "team": "Williams-Supertec",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 25,
        "driver": "Stéphane Sarrazin",
        "number": 20,
        "nationality": "FR",
@@ -12403,7 +12243,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 124.0,
        "champion": false
       },
@@ -12490,7 +12330,7 @@
        "number": 1,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:37.820",
        "status": "finished"
       },
@@ -12500,7 +12340,7 @@
        "number": 2,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:38.239",
        "status": "finished"
       },

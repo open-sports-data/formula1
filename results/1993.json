@@ -114,7 +114,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -224,7 +224,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -240,7 +240,7 @@
       },
       {
        "pos": 22,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -382,7 +382,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -408,7 +408,7 @@
       },
       {
        "pos": 12,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -522,7 +522,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -700,7 +700,7 @@
       {
        "pos": 8,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -989,7 +989,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:21.893",
        "status": "finished"
       },
@@ -999,7 +999,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:24.737",
        "status": "finished"
       }
@@ -1067,7 +1067,7 @@
       },
       {
        "pos": 6,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -1121,7 +1121,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -1131,7 +1131,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -1365,7 +1365,7 @@
       },
       {
        "pos": 10,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -1419,7 +1419,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1519,7 +1519,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1698,7 +1698,7 @@
       {
        "pos": 11,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -1926,7 +1926,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:20.908",
        "status": "finished"
       },
@@ -1966,7 +1966,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:21.488",
        "status": "finished"
       },
@@ -2064,7 +2064,7 @@
       },
       {
        "pos": 8,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -2098,7 +2098,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -2342,7 +2342,7 @@
       },
       {
        "pos": 10,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -2426,7 +2426,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2516,7 +2516,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2675,7 +2675,7 @@
       {
        "pos": 11,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -2819,7 +2819,7 @@
       },
       {
        "pos": 13,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -2933,7 +2933,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:15.322",
        "status": "finished"
       },
@@ -2953,7 +2953,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:15.641",
        "status": "finished"
       }
@@ -3035,7 +3035,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3061,7 +3061,7 @@
       },
       {
        "pos": 10,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -3349,7 +3349,7 @@
       },
       {
        "pos": 13,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -3383,7 +3383,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3413,7 +3413,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3652,7 +3652,7 @@
       {
        "pos": 11,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -3910,7 +3910,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:27.388",
        "status": "finished"
       },
@@ -3930,7 +3930,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:27.771",
        "status": "finished"
       }
@@ -4078,7 +4078,7 @@
       },
       {
        "pos": 14,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -4102,7 +4102,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -4194,7 +4194,7 @@
        "team": "Tyrrell-Yamaha",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -4346,7 +4346,7 @@
       },
       {
        "pos": 15,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -4370,7 +4370,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4410,7 +4410,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4629,7 +4629,7 @@
       {
        "pos": 11,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -4867,7 +4867,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:24.268",
        "status": "finished"
       },
@@ -4907,7 +4907,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:25.396",
        "status": "finished"
       }
@@ -4985,7 +4985,7 @@
       },
       {
        "pos": 7,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -5139,7 +5139,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5333,7 +5333,7 @@
       },
       {
        "pos": 16,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -5357,7 +5357,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5397,7 +5397,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5606,7 +5606,7 @@
       {
        "pos": 11,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -5864,7 +5864,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:26.444",
        "status": "finished"
       },
@@ -5884,7 +5884,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:29.613",
        "status": "finished"
       }
@@ -6002,7 +6002,7 @@
       },
       {
        "pos": 11,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -6046,7 +6046,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6310,7 +6310,7 @@
       },
       {
        "pos": 16,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -6344,7 +6344,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6384,7 +6384,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6583,7 +6583,7 @@
       {
        "pos": 11,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -6807,7 +6807,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -6851,7 +6851,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:24.357",
        "status": "finished"
       },
@@ -6861,7 +6861,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:24.391",
        "status": "finished"
       }
@@ -7053,7 +7053,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -7119,7 +7119,7 @@
       },
       {
        "pos": 25,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -7287,7 +7287,7 @@
       },
       {
        "pos": 16,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -7331,7 +7331,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7361,7 +7361,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7567,7 +7567,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -7744,7 +7744,7 @@
       },
       {
        "pos": 17,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -7798,7 +7798,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:19.493",
        "status": "finished"
       },
@@ -7838,7 +7838,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:20.130",
        "status": "finished"
       }
@@ -8016,7 +8016,7 @@
       },
       {
        "pos": 17,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -8040,7 +8040,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -8264,7 +8264,7 @@
       },
       {
        "pos": 16,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -8308,7 +8308,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8338,7 +8338,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8544,7 +8544,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -8805,7 +8805,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:26.239",
        "status": "finished"
       },
@@ -8815,7 +8815,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:26.520",
        "status": "finished"
       }
@@ -8987,7 +8987,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -9033,7 +9033,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -9067,7 +9067,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -9251,7 +9251,7 @@
       },
       {
        "pos": 16,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -9295,7 +9295,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9325,7 +9325,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9531,7 +9531,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -9688,7 +9688,7 @@
       },
       {
        "pos": 15,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -9792,7 +9792,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:44.641",
        "status": "finished"
       },
@@ -9802,7 +9802,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:44.166",
        "status": "finished"
       }
@@ -9960,7 +9960,7 @@
       },
       {
        "pos": 15,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -9984,7 +9984,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10004,7 +10004,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10258,7 +10258,7 @@
       },
       {
        "pos": 18,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -10282,7 +10282,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -10312,7 +10312,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -10518,7 +10518,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -10735,7 +10735,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -10779,7 +10779,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:21.502",
        "status": "finished"
       },
@@ -10789,7 +10789,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:22.655",
        "status": "finished"
       }
@@ -10931,7 +10931,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -10941,7 +10941,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -11235,7 +11235,7 @@
       },
       {
        "pos": 18,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -11259,7 +11259,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -11289,7 +11289,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -11495,7 +11495,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -11746,7 +11746,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:54.978",
        "status": "finished"
       },
@@ -11756,7 +11756,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:55.965",
        "status": "finished"
       },
@@ -11878,7 +11878,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -11928,7 +11928,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -12222,7 +12222,7 @@
       },
       {
        "pos": 18,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -12256,7 +12256,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -12286,7 +12286,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -12482,7 +12482,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -12703,7 +12703,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:25.368",
        "status": "finished"
       },
@@ -12743,7 +12743,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:25.957",
        "status": "finished"
       },
@@ -12905,7 +12905,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -12965,7 +12965,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -13209,7 +13209,7 @@
       },
       {
        "pos": 18,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -13253,7 +13253,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -13273,7 +13273,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -13469,7 +13469,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -13730,7 +13730,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:17.118",
        "status": "finished"
       },
@@ -13740,7 +13740,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:17.739",
        "status": "finished"
       }
@@ -14196,7 +14196,7 @@
       },
       {
        "pos": 20,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -14240,7 +14240,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -14260,7 +14260,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -14436,7 +14436,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -15143,7 +15143,7 @@
       },
       {
        "pos": 20,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Ford",
@@ -15197,7 +15197,7 @@
        "number": 22,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -15207,7 +15207,7 @@
        "number": 21,
        "nationality": "IT",
        "team": "Lola-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -15383,7 +15383,7 @@
       {
        "pos": 12,
        "constructor": "Lola-Ferrari",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },

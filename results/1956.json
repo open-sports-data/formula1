@@ -1020,7 +1020,7 @@
       },
       {
        "pos": 83,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
@@ -2259,7 +2259,7 @@
       },
       {
        "pos": 84,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
@@ -3703,7 +3703,7 @@
       },
       {
        "pos": 84,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
@@ -4050,7 +4050,7 @@
        "team": "Maserati",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -4892,7 +4892,7 @@
       },
       {
        "pos": 84,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
@@ -5359,7 +5359,7 @@
        "team": "Vanwall",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -6201,7 +6201,7 @@
       },
       {
        "pos": 84,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
@@ -7629,7 +7629,7 @@
       },
       {
        "pos": 84,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
@@ -8056,7 +8056,7 @@
        "team": "Maserati",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 7,
@@ -8216,7 +8216,7 @@
        "team": "Maserati",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 21,
@@ -8226,7 +8226,7 @@
        "team": "Gordini",
        "team_nationality": "FR",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 22,
@@ -8236,7 +8236,7 @@
        "team": "Maserati",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -9078,7 +9078,7 @@
       },
       {
        "pos": 84,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
@@ -9669,13 +9669,13 @@
       },
       {
        "pos": 25,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -10517,7 +10517,7 @@
       },
       {
        "pos": 84,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",
@@ -10835,7 +10835,7 @@
       },
       {
        "pos": 25,
-       "driver": "Wolfgang Graf Berghe von Trips",
+       "driver": "Wolfgang von Trips",
        "number": 50,
        "nationality": "DE",
        "team": "Ferrari",

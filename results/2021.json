@@ -70,7 +70,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 12,
        "status": "finished"
       },
@@ -100,7 +100,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -170,7 +170,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -190,7 +190,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -210,7 +210,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -230,7 +230,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "DNF"
       }
@@ -278,7 +278,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -308,7 +308,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -378,7 +378,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -398,7 +398,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -408,7 +408,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -418,7 +418,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -471,7 +471,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 18.0,
        "champion": false
       },
@@ -513,14 +513,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -584,7 +584,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:29.927",
        "status": "finished"
       },
@@ -594,7 +594,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:29.974",
        "status": "finished"
       },
@@ -714,7 +714,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:32.449",
        "status": "finished"
       },
@@ -724,7 +724,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:33.273",
        "status": "finished"
       }
@@ -766,7 +766,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 15,
        "status": "finished"
       },
@@ -796,7 +796,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -896,7 +896,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -906,7 +906,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -926,7 +926,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -936,7 +936,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -974,7 +974,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 27,
        "champion": false
       },
@@ -1014,7 +1014,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 14,
        "champion": false
       },
@@ -1094,7 +1094,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1114,7 +1114,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -1124,7 +1124,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1134,7 +1134,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -1177,7 +1177,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 41.0,
        "champion": false
       },
@@ -1219,14 +1219,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -1290,7 +1290,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:14.826",
        "status": "finished"
       },
@@ -1300,7 +1300,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:14.875",
        "status": "finished"
       },
@@ -1410,7 +1410,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:16.279",
        "status": "finished"
       },
@@ -1420,7 +1420,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:16.797",
        "status": "finished"
       },
@@ -1492,7 +1492,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -1532,7 +1532,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -1602,7 +1602,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -1612,7 +1612,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -1622,7 +1622,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -1632,7 +1632,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -1680,7 +1680,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 37,
        "champion": false
       },
@@ -1720,7 +1720,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -1800,7 +1800,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1820,7 +1820,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -1830,7 +1830,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1840,7 +1840,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -1883,7 +1883,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 53.0,
        "champion": false
       },
@@ -1925,14 +1925,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -2006,7 +2006,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.116",
        "status": "finished"
       },
@@ -2096,7 +2096,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.839",
        "status": "finished"
       },
@@ -2126,7 +2126,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:20.452",
        "status": "finished"
       },
@@ -2136,7 +2136,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:20.912",
        "status": "finished"
       }
@@ -2208,7 +2208,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -2228,7 +2228,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -2288,7 +2288,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -2308,7 +2308,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -2328,7 +2328,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -2338,7 +2338,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -2396,7 +2396,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 41,
        "champion": false
       },
@@ -2426,7 +2426,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 24,
        "champion": false
       },
@@ -2506,7 +2506,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2526,7 +2526,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -2536,7 +2536,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2546,7 +2546,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -2589,7 +2589,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 65.0,
        "champion": false
       },
@@ -2631,14 +2631,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -2712,7 +2712,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:17.622",
        "status": "finished"
       },
@@ -2732,7 +2732,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:18.010",
        "status": "finished"
       },
@@ -2822,7 +2822,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:19.117",
        "status": "finished"
       },
@@ -2842,7 +2842,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:19.807",
        "status": "finished"
       }
@@ -2884,7 +2884,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 15,
        "status": "finished"
       },
@@ -2974,7 +2974,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -2994,7 +2994,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3004,7 +3004,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3024,7 +3024,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -3034,7 +3034,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -3056,7 +3056,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -3092,7 +3092,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 56,
        "champion": false
       },
@@ -3142,7 +3142,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 24,
        "champion": false
       },
@@ -3222,7 +3222,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3242,7 +3242,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -3252,7 +3252,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3262,7 +3262,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -3295,7 +3295,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 80.0,
        "champion": false
       },
@@ -3337,14 +3337,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -3398,7 +3398,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:10.620",
        "status": "finished"
       },
@@ -3468,7 +3468,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:11.598",
        "status": "finished"
       },
@@ -3538,7 +3538,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:12.958",
        "status": "finished"
       },
@@ -3548,7 +3548,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": null,
        "status": "no_time"
       }
@@ -3610,7 +3610,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -3650,7 +3650,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -3690,7 +3690,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -3700,7 +3700,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -3720,7 +3720,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3730,7 +3730,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3808,7 +3808,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 66,
        "champion": false
       },
@@ -3868,7 +3868,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 26,
        "champion": false
       },
@@ -3938,7 +3938,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3948,7 +3948,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -3958,7 +3958,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3968,7 +3968,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -4008,7 +4008,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 92.0,
        "champion": false
       },
@@ -4043,14 +4043,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -4114,7 +4114,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:41.747",
        "status": "finished"
       },
@@ -4184,7 +4184,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:42.558",
        "status": "finished"
       },
@@ -4224,7 +4224,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:44.158",
        "status": "finished"
       },
@@ -4234,7 +4234,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:44.238",
        "status": "finished"
       },
@@ -4316,7 +4316,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -4326,7 +4326,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -4386,7 +4386,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -4446,7 +4446,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -4456,7 +4456,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -4466,7 +4466,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       }
@@ -4514,7 +4514,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 76,
        "champion": false
       },
@@ -4564,7 +4564,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 34,
        "champion": false
       },
@@ -4644,7 +4644,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4654,7 +4654,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -4664,7 +4664,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4674,7 +4674,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -4707,7 +4707,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 110.0,
        "champion": false
       },
@@ -4749,14 +4749,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -4840,7 +4840,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:31.252",
        "status": "finished"
       },
@@ -4860,7 +4860,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:31.382",
        "status": "finished"
       },
@@ -4910,7 +4910,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:32.942",
        "status": "finished"
       },
@@ -4940,7 +4940,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:33.554",
        "status": "finished"
       },
@@ -5022,7 +5022,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -5102,7 +5102,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -5132,7 +5132,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -5142,7 +5142,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -5152,7 +5152,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -5162,7 +5162,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5220,7 +5220,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 86,
        "champion": false
       },
@@ -5270,7 +5270,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 34,
        "champion": false
       },
@@ -5350,7 +5350,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5360,7 +5360,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -5370,7 +5370,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5380,7 +5380,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -5413,7 +5413,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 120.0,
        "champion": false
       },
@@ -5455,14 +5455,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -5506,7 +5506,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:04.120",
        "status": "finished"
       },
@@ -5596,7 +5596,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:04.808",
        "status": "finished"
       },
@@ -5656,7 +5656,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:06.041",
        "status": "finished"
       },
@@ -5666,7 +5666,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:06.192",
        "status": "finished"
       }
@@ -5708,7 +5708,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 15,
        "status": "finished"
       },
@@ -5748,7 +5748,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -5788,7 +5788,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -5838,7 +5838,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -5858,7 +5858,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -5868,7 +5868,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -5926,7 +5926,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 101,
        "champion": false
       },
@@ -5966,7 +5966,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 40,
        "champion": false
       },
@@ -6056,7 +6056,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6066,7 +6066,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -6076,7 +6076,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6086,7 +6086,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -6119,7 +6119,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 141.0,
        "champion": false
       },
@@ -6161,14 +6161,14 @@
       {
        "pos": 9,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       }
@@ -6192,7 +6192,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:03.768",
        "status": "finished"
       },
@@ -6302,7 +6302,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:04.719",
        "status": "finished"
       },
@@ -6362,7 +6362,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:05.427",
        "status": "finished"
       },
@@ -6372,7 +6372,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:05.951",
        "status": "finished"
       }
@@ -6424,7 +6424,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 12,
        "status": "finished"
       },
@@ -6434,7 +6434,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -6504,7 +6504,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6524,7 +6524,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6554,7 +6554,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -6564,7 +6564,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -6622,7 +6622,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 113,
        "champion": false
       },
@@ -6672,7 +6672,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 50,
        "champion": false
       },
@@ -6762,7 +6762,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6772,7 +6772,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -6782,7 +6782,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6792,7 +6792,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -6825,7 +6825,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 163.0,
        "champion": false
       },
@@ -6867,14 +6867,14 @@
       {
        "pos": 9,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -6928,7 +6928,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6938,7 +6938,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6968,7 +6968,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -7048,7 +7048,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -7058,7 +7058,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -7068,7 +7068,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -7126,7 +7126,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 101,
        "champion": false
       },
@@ -7166,7 +7166,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 40,
        "champion": false
       },
@@ -7256,7 +7256,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7266,7 +7266,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -7276,7 +7276,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7286,7 +7286,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -7319,7 +7319,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 141.0,
        "champion": false
       },
@@ -7361,14 +7361,14 @@
       {
        "pos": 9,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -7432,7 +7432,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:26.897",
        "status": "finished"
       },
@@ -7442,7 +7442,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:26.899",
        "status": "finished"
       },
@@ -7562,7 +7562,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:28.738",
        "status": "finished"
       },
@@ -7572,7 +7572,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:29.051",
        "status": "finished"
       }
@@ -7654,7 +7654,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -7664,7 +7664,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -7694,7 +7694,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -7704,7 +7704,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -7724,7 +7724,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "DNF"
       },
@@ -7734,7 +7734,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -7786,7 +7786,7 @@
        "team": "Aston Martin-Mercedes",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -7822,7 +7822,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 113,
        "champion": false
       },
@@ -7882,7 +7882,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 50,
        "champion": false
       },
@@ -7942,7 +7942,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -7952,7 +7952,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -7982,7 +7982,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -7992,7 +7992,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -8032,7 +8032,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 163.0,
        "champion": false
       },
@@ -8060,7 +8060,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 10.0,
        "champion": false
       },
@@ -8074,7 +8074,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -8138,7 +8138,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.489",
        "status": "finished"
       },
@@ -8188,7 +8188,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.871",
        "status": "finished"
       },
@@ -8268,7 +8268,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:18.922",
        "status": "finished"
       },
@@ -8278,7 +8278,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": null,
        "status": "no_time"
       }
@@ -8310,7 +8310,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 9,
        "status": "finished"
       },
@@ -8330,7 +8330,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -8380,7 +8380,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -8430,7 +8430,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -8450,7 +8450,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -8460,7 +8460,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -8523,7 +8523,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 113,
        "champion": false
       },
@@ -8573,7 +8573,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 56,
        "champion": false
       },
@@ -8643,7 +8643,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 13,
        "champion": false
       },
@@ -8653,7 +8653,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -8683,7 +8683,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -8693,7 +8693,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -8726,7 +8726,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 169.0,
        "champion": false
       },
@@ -8761,7 +8761,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 20.0,
        "champion": false
       },
@@ -8775,7 +8775,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -8819,7 +8819,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "2:00.864",
        "status": "finished"
       },
@@ -8879,7 +8879,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:56.025",
        "status": "finished"
       },
@@ -8959,7 +8959,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "2:03.973",
        "status": "finished"
       },
@@ -8979,7 +8979,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "2:04.939",
        "status": "finished"
       }
@@ -9091,7 +9091,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -9101,7 +9101,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -9151,7 +9151,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -9161,7 +9161,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -9171,7 +9171,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -9191,7 +9191,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       }
@@ -9239,7 +9239,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 114,
        "champion": false
       },
@@ -9289,7 +9289,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 56,
        "champion": false
       },
@@ -9349,7 +9349,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 13,
        "champion": false
       },
@@ -9359,7 +9359,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -9389,7 +9389,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -9399,7 +9399,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -9439,7 +9439,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 170.0,
        "champion": false
       },
@@ -9467,7 +9467,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 20.0,
        "champion": false
       },
@@ -9481,7 +9481,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -9585,7 +9585,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:10.166",
        "status": "finished"
       },
@@ -9615,7 +9615,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:10.406",
        "status": "finished"
       },
@@ -9675,7 +9675,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:11.387",
        "status": "finished"
       },
@@ -9685,7 +9685,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:11.875",
        "status": "finished"
       }
@@ -9707,7 +9707,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 26,
        "status": "finished"
       },
@@ -9717,7 +9717,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 18,
        "status": "finished"
       },
@@ -9787,7 +9787,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -9807,7 +9807,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -9847,7 +9847,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -9857,7 +9857,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "DNF"
       },
@@ -9899,7 +9899,7 @@
        "team": "AlphaTauri-Honda",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -9945,7 +9945,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 132,
        "champion": false
       },
@@ -9985,7 +9985,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 83,
        "champion": false
       },
@@ -10055,7 +10055,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 15,
        "champion": false
       },
@@ -10065,7 +10065,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -10095,7 +10095,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -10105,7 +10105,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -10138,7 +10138,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 214.0,
        "champion": false
       },
@@ -10173,7 +10173,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 22.0,
        "champion": false
       },
@@ -10187,7 +10187,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -10221,7 +10221,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -10231,7 +10231,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -10331,7 +10331,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -10341,7 +10341,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -10361,7 +10361,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -10381,7 +10381,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -10439,7 +10439,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 114,
        "champion": false
       },
@@ -10489,7 +10489,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 57,
        "champion": false
       },
@@ -10549,7 +10549,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 13,
        "champion": false
       },
@@ -10559,7 +10559,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -10589,7 +10589,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -10599,7 +10599,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -10639,7 +10639,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 171.0,
        "champion": false
       },
@@ -10667,7 +10667,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 20.0,
        "champion": false
       },
@@ -10681,7 +10681,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -10725,7 +10725,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.989",
        "status": "finished"
       },
@@ -10735,7 +10735,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.995",
        "status": "finished"
       },
@@ -10865,7 +10865,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:22.248",
        "status": "finished"
       },
@@ -10885,7 +10885,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:22.716",
        "status": "finished"
       }
@@ -10937,7 +10937,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 12,
        "status": "finished"
       },
@@ -10967,7 +10967,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "status": "finished"
       },
@@ -10997,7 +10997,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -11077,7 +11077,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -11087,7 +11087,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -11097,7 +11097,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "DNF"
       }
@@ -11145,7 +11145,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 139,
        "champion": false
       },
@@ -11185,7 +11185,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 95,
        "champion": false
       },
@@ -11255,7 +11255,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -11265,7 +11265,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -11295,7 +11295,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -11305,7 +11305,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -11338,7 +11338,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 232.0,
        "champion": false
       },
@@ -11373,7 +11373,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -11387,7 +11387,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -11401,7 +11401,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:41.993",
        "status": "finished"
       },
@@ -11441,7 +11441,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:44.156",
        "status": "finished"
       },
@@ -11561,7 +11561,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:49.830",
        "status": "finished"
       },
@@ -11581,7 +11581,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:53.764",
        "status": "finished"
       },
@@ -11673,7 +11673,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -11733,7 +11733,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -11753,7 +11753,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -11773,7 +11773,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -11793,7 +11793,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -11803,7 +11803,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       }
@@ -11851,7 +11851,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 145,
        "champion": false
       },
@@ -11891,7 +11891,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 95,
        "champion": false
       },
@@ -11961,7 +11961,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -11971,7 +11971,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -12001,7 +12001,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -12011,7 +12011,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -12044,7 +12044,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 238.0,
        "champion": false
       },
@@ -12079,7 +12079,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -12093,7 +12093,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -12177,7 +12177,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.954",
        "status": "finished"
       },
@@ -12237,7 +12237,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:25.200",
        "status": "finished"
       },
@@ -12257,7 +12257,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:25.881",
        "status": "finished"
       },
@@ -12297,7 +12297,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:28.449",
        "status": "finished"
       }
@@ -12359,7 +12359,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -12389,7 +12389,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -12449,7 +12449,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -12459,7 +12459,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -12469,7 +12469,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -12479,7 +12479,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -12567,7 +12567,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 149,
        "champion": false
       },
@@ -12597,7 +12597,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 105,
        "champion": false
       },
@@ -12667,7 +12667,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -12677,7 +12677,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -12707,7 +12707,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -12717,7 +12717,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -12750,7 +12750,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 252.0,
        "champion": false
       },
@@ -12785,7 +12785,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -12799,7 +12799,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -12873,7 +12873,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:33.808",
        "status": "finished"
       },
@@ -12883,7 +12883,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:33.887",
        "status": "finished"
       },
@@ -12993,7 +12993,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:36.499",
        "status": "finished"
       },
@@ -13003,7 +13003,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:36.796",
        "status": "finished"
       }
@@ -13115,7 +13115,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -13135,7 +13135,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13175,7 +13175,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13185,7 +13185,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13195,7 +13195,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -13205,7 +13205,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "DNF"
       },
@@ -13273,7 +13273,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 150,
        "champion": false
       },
@@ -13303,7 +13303,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 105,
        "champion": false
       },
@@ -13373,7 +13373,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -13393,7 +13393,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -13413,7 +13413,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -13423,7 +13423,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -13463,7 +13463,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 253.0,
        "champion": false
       },
@@ -13491,7 +13491,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -13505,7 +13505,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -13579,7 +13579,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.763",
        "status": "finished"
       },
@@ -13609,7 +13609,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:36.830",
        "status": "finished"
       },
@@ -13689,7 +13689,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:18.858",
        "status": "finished"
       },
@@ -13699,7 +13699,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:19.303",
        "status": "finished"
       },
@@ -13821,7 +13821,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -13851,7 +13851,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13881,7 +13881,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13891,7 +13891,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -13901,7 +13901,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -13911,7 +13911,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -13979,7 +13979,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 151,
        "champion": false
       },
@@ -14009,7 +14009,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 105,
        "champion": false
       },
@@ -14079,7 +14079,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -14099,7 +14099,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -14119,7 +14119,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -14129,7 +14129,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -14169,7 +14169,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 254.0,
        "champion": false
       },
@@ -14197,7 +14197,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -14211,7 +14211,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -14275,7 +14275,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -14325,7 +14325,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -14375,7 +14375,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -14385,7 +14385,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -14405,7 +14405,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -14415,7 +14415,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       }
@@ -14473,7 +14473,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 150,
        "champion": false
       },
@@ -14503,7 +14503,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 105,
        "champion": false
       },
@@ -14573,7 +14573,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -14593,7 +14593,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -14613,7 +14613,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -14623,7 +14623,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -14663,7 +14663,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 253.0,
        "champion": false
       },
@@ -14691,7 +14691,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -14705,7 +14705,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -14779,7 +14779,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:08.980",
        "status": "finished"
       },
@@ -14789,7 +14789,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:09.039",
        "status": "finished"
       },
@@ -14889,7 +14889,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:10.329",
        "status": "finished"
       },
@@ -14899,7 +14899,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:10.589",
        "status": "finished"
       },
@@ -15011,7 +15011,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -15041,7 +15041,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -15081,7 +15081,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -15091,7 +15091,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -15101,7 +15101,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -15111,7 +15111,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -15179,7 +15179,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 153,
        "champion": false
       },
@@ -15209,7 +15209,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 105,
        "champion": false
       },
@@ -15279,7 +15279,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -15299,7 +15299,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -15319,7 +15319,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -15329,7 +15329,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -15369,7 +15369,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 256.0,
        "champion": false
       },
@@ -15397,7 +15397,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -15411,7 +15411,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -15475,7 +15475,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.732",
        "status": "finished"
       },
@@ -15555,7 +15555,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.597",
        "status": "finished"
       },
@@ -15605,7 +15605,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:23.407",
        "status": "finished"
       },
@@ -15615,7 +15615,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:25.589",
        "status": "finished"
       }
@@ -15677,7 +15677,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -15727,7 +15727,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -15747,7 +15747,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -15807,7 +15807,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "DNF"
       },
@@ -15817,7 +15817,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -15827,7 +15827,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "DNF"
       }
@@ -15895,7 +15895,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 154,
        "champion": false
       },
@@ -15915,7 +15915,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 115,
        "champion": false
       },
@@ -15985,7 +15985,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -16005,7 +16005,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -16025,7 +16025,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -16035,7 +16035,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -16075,7 +16075,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 267.0,
        "champion": false
       },
@@ -16103,7 +16103,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -16117,7 +16117,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -16191,7 +16191,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:28.180",
        "status": "finished"
       },
@@ -16231,7 +16231,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:28.668",
        "status": "finished"
       },
@@ -16311,7 +16311,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:29.464",
        "status": "finished"
       },
@@ -16321,7 +16321,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:30.473",
        "status": "finished"
       }
@@ -16403,7 +16403,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -16453,7 +16453,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -16473,7 +16473,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "status": "finished"
       },
@@ -16493,7 +16493,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -16513,7 +16513,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -16591,7 +16591,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 160,
        "champion": false
       },
@@ -16611,7 +16611,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 115,
        "champion": false
       },
@@ -16681,7 +16681,7 @@
        "number": 63,
        "nationality": "GB",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -16701,7 +16701,7 @@
        "number": 6,
        "nationality": "CA",
        "team": "Williams-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 7,
        "champion": false
       },
@@ -16721,7 +16721,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -16731,7 +16731,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "points": 0,
        "champion": false
       },
@@ -16771,7 +16771,7 @@
       {
        "pos": 4,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 273.0,
        "champion": false
       },
@@ -16799,7 +16799,7 @@
       {
        "pos": 8,
        "constructor": "Williams-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 23.0,
        "champion": false
       },
@@ -16813,7 +16813,7 @@
       {
        "pos": 10,
        "constructor": "Haas-Ferrari",
-       "nationality": "IT",
+       "nationality": "US",
        "points": 0.0,
        "champion": false
       }
@@ -16847,7 +16847,7 @@
        "number": 4,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.931",
        "status": "finished"
       },
@@ -16917,7 +16917,7 @@
        "number": 3,
        "nationality": "AU",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.409",
        "status": "finished"
       },
@@ -17007,7 +17007,7 @@
        "number": 47,
        "nationality": "DE",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:24.906",
        "status": "finished"
       },
@@ -17017,7 +17017,7 @@
        "number": 9,
        "nationality": "RU",
        "team": "Haas-Ferrari",
-       "team_nationality": "IT",
+       "team_nationality": "US",
        "time": "1:25.685",
        "status": "finished"
       }

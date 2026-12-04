@@ -246,7 +246,7 @@
        "team": "Minardi-Motori Moderni",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 23,
@@ -256,7 +256,7 @@
        "team": "March-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1204,7 +1204,7 @@
        "team": "Ligier-Megatron",
        "team_nationality": "FR",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 27,
@@ -1214,7 +1214,7 @@
        "team": "Williams-Honda",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -3170,7 +3170,7 @@
        "team": "Minardi-Motori Moderni",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -8914,7 +8914,7 @@
        "team": "Zakspeed",
        "team_nationality": "DE",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 14,
@@ -13989,7 +13989,7 @@
        "team": "Williams-Honda",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -14817,7 +14817,7 @@
        "team": "Lotus-Honda",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 11,

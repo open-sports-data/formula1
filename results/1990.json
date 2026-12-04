@@ -104,7 +104,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -184,7 +184,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -286,7 +286,7 @@
        "team": "Lotus-Lamborghini",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -372,7 +372,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -402,7 +402,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -693,7 +693,7 @@
       {
        "pos": 7,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -787,7 +787,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:32.711",
        "status": "finished"
       },
@@ -807,7 +807,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:33.331",
        "status": "finished"
       },
@@ -1089,7 +1089,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1119,7 +1119,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1252,7 +1252,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1292,7 +1292,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1550,7 +1550,7 @@
       {
        "pos": 8,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -1627,7 +1627,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:23.763",
        "status": "finished"
       },
@@ -1637,7 +1637,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:23.982",
        "status": "finished"
       },
@@ -1859,7 +1859,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -1939,7 +1939,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -2001,7 +2001,7 @@
        "team": "Minardi-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -2147,7 +2147,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2197,7 +2197,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2422,7 +2422,7 @@
       {
        "pos": 9,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -2492,7 +2492,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:26.475",
        "status": "finished"
       },
@@ -2502,7 +2502,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:27.344",
        "status": "finished"
       },
@@ -2654,7 +2654,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -2804,7 +2804,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -2856,7 +2856,7 @@
        "team": "Benetton-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -2992,7 +2992,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -3082,7 +3082,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3270,7 +3270,7 @@
       {
        "pos": 8,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 1.0,
        "champion": false
       },
@@ -3347,7 +3347,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:27.134",
        "status": "finished"
       },
@@ -3357,7 +3357,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:27.548",
        "status": "finished"
       },
@@ -3539,7 +3539,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3569,7 +3569,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3847,7 +3847,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -3947,7 +3947,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4132,7 +4132,7 @@
       {
        "pos": 9,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 1.0,
        "champion": false
       },
@@ -4222,7 +4222,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:29.372",
        "status": "finished"
       },
@@ -4232,7 +4232,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:29.844",
        "status": "finished"
       },
@@ -4524,7 +4524,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -4534,7 +4534,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -4702,7 +4702,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -4802,7 +4802,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4987,7 +4987,7 @@
       {
        "pos": 9,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 1.0,
        "champion": false
       },
@@ -5067,7 +5067,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:25.456",
        "status": "finished"
       },
@@ -5087,7 +5087,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:27.511",
        "status": "finished"
       },
@@ -5229,7 +5229,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -5239,7 +5239,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -5351,7 +5351,7 @@
        "team": "Dallara-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 20,
@@ -5567,7 +5567,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -5607,7 +5607,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5849,7 +5849,7 @@
       {
        "pos": 10,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 1.0,
        "champion": false
       },
@@ -5912,7 +5912,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:05.165",
        "status": "finished"
       },
@@ -5922,7 +5922,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:06.505",
        "status": "finished"
       },
@@ -6054,7 +6054,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -6074,7 +6074,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -6276,7 +6276,7 @@
        "team": "Leyton House-Judd",
        "team_nationality": null,
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -6392,7 +6392,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -6432,7 +6432,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -6683,7 +6683,7 @@
       {
        "pos": 7,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 5.0,
        "champion": false
       },
@@ -6767,7 +6767,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:10.254",
        "status": "finished"
       },
@@ -6777,7 +6777,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:11.128",
        "status": "finished"
       },
@@ -6999,7 +6999,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -7009,7 +7009,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -7131,7 +7131,7 @@
        "team": "Ligier-Ford",
        "team_nationality": "FR",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -7247,7 +7247,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "champion": false
       },
@@ -7287,7 +7287,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -7538,7 +7538,7 @@
       {
        "pos": 7,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 5.0,
        "champion": false
       },
@@ -7784,7 +7784,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -7924,7 +7924,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -8102,7 +8102,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -8142,7 +8142,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -8393,7 +8393,7 @@
       {
        "pos": 7,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -8669,7 +8669,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -8829,7 +8829,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -8957,7 +8957,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -8997,7 +8997,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -9248,7 +9248,7 @@
       {
        "pos": 7,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -9574,7 +9574,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -9654,7 +9654,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -9792,7 +9792,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -9842,7 +9842,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -10083,7 +10083,7 @@
       {
        "pos": 7,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -10389,7 +10389,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -10449,7 +10449,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10511,7 +10511,7 @@
        "team": "Tyrrell-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -10627,7 +10627,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -10677,7 +10677,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "champion": false
       },
@@ -10918,7 +10918,7 @@
       {
        "pos": 7,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -11144,7 +11144,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -11284,7 +11284,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -11346,7 +11346,7 @@
        "team": "Lotus-Lamborghini",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -11462,7 +11462,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -11502,7 +11502,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 2,
        "champion": false
       },
@@ -11753,7 +11753,7 @@
       {
        "pos": 7,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 7.0,
        "champion": false
       },
@@ -11949,7 +11949,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -12079,7 +12079,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -12181,7 +12181,7 @@
        "team": "Tyrrell-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -12307,7 +12307,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -12317,7 +12317,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -12581,7 +12581,7 @@
       {
        "pos": 6,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 11.0,
        "champion": false
       },
@@ -12762,7 +12762,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:40.888",
        "status": "finished"
       },
@@ -12832,7 +12832,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:41.709",
        "status": "finished"
       },
@@ -13214,7 +13214,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -13244,7 +13244,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -13372,7 +13372,7 @@
        "number": 30,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -13382,7 +13382,7 @@
        "number": 29,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 5,
        "champion": false
       },
@@ -13646,7 +13646,7 @@
       {
        "pos": 6,
        "constructor": "Lola-Lamborghini",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 11.0,
        "champion": false
       },
@@ -13957,7 +13957,7 @@
        "number": null,
        "nationality": "FR",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:19.858",
        "status": "finished"
       },
@@ -13967,7 +13967,7 @@
        "number": null,
        "nationality": "JP",
        "team": "Lola-Lamborghini",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:20.235",
        "status": "finished"
       },

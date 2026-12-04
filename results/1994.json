@@ -84,7 +84,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 1,
        "status": "finished"
       },
@@ -224,7 +224,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -352,7 +352,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 1,
        "champion": false
       },
@@ -409,16 +409,6 @@
       {
        "pos": 12,
        "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 13,
-       "driver": "Alex Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -427,7 +417,7 @@
        "champion": false
       },
       {
-       "pos": 14,
+       "pos": 13,
        "driver": "Andrea de Cesaris",
        "number": 15,
        "nationality": "IT",
@@ -437,7 +427,7 @@
        "champion": false
       },
       {
-       "pos": 15,
+       "pos": 14,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -447,7 +437,7 @@
        "champion": false
       },
       {
-       "pos": 16,
+       "pos": 15,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -457,7 +447,7 @@
        "champion": false
       },
       {
-       "pos": 17,
+       "pos": 16,
        "driver": "Christian Fittipaldi",
        "number": 9,
        "nationality": "BR",
@@ -467,7 +457,7 @@
        "champion": false
       },
       {
-       "pos": 18,
+       "pos": 17,
        "driver": "David Brabham",
        "number": 31,
        "nationality": "AU",
@@ -477,7 +467,7 @@
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "David Coulthard",
        "number": 2,
        "nationality": "GB",
@@ -487,7 +477,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -497,7 +487,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Eddie Irvine",
        "number": 15,
        "nationality": "GB",
@@ -507,7 +497,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -517,7 +507,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Gerhard Berger",
        "number": 28,
        "nationality": "AT",
@@ -527,7 +517,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Gianni Morbidelli",
        "number": 10,
        "nationality": "IT",
@@ -537,17 +527,17 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Heinz-Harald Frentzen",
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -557,7 +547,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "JJ Lehto",
        "number": 6,
        "nationality": "FI",
@@ -567,7 +557,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -577,7 +567,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Jean-Marc Gounon",
        "number": 32,
        "nationality": "FR",
@@ -587,7 +577,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Jos Verstappen",
        "number": 6,
        "nationality": "NL",
@@ -597,7 +587,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Mark Blundell",
        "number": 4,
        "nationality": "GB",
@@ -607,7 +597,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Martin Brundle",
        "number": 8,
        "nationality": "GB",
@@ -617,7 +607,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Michele Alboreto",
        "number": 24,
        "nationality": "IT",
@@ -627,7 +617,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Mika Häkkinen",
        "number": 7,
        "nationality": "FI",
@@ -637,7 +627,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -647,7 +637,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Nicola Larini",
        "number": 27,
        "nationality": "IT",
@@ -657,7 +647,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -667,7 +657,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Olivier Beretta",
        "number": 19,
        "nationality": "MC",
@@ -677,7 +667,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Olivier Panis",
        "number": 26,
        "nationality": "FR",
@@ -687,7 +677,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -697,7 +687,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -707,7 +697,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -717,7 +707,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -727,7 +717,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -737,7 +727,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -747,7 +737,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Éric Bernard",
        "number": 25,
        "nationality": "FR",
@@ -796,7 +786,7 @@
       {
        "pos": 6,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 1.0,
        "champion": false
       },
@@ -906,7 +896,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:17.806",
        "status": "finished"
       },
@@ -926,7 +916,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:17.927",
        "status": "finished"
       },
@@ -1198,7 +1188,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 2,
        "status": "finished"
       },
@@ -1278,7 +1268,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -1496,7 +1486,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 2,
        "champion": false
       },
@@ -1516,7 +1506,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 1,
        "champion": false
       },
@@ -1583,16 +1573,6 @@
       {
        "pos": 17,
        "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 18,
-       "driver": "Alex Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -1601,7 +1581,7 @@
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "Andrea de Cesaris",
        "number": 15,
        "nationality": "IT",
@@ -1611,7 +1591,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -1621,7 +1601,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -1631,7 +1611,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "David Brabham",
        "number": 31,
        "nationality": "AU",
@@ -1641,7 +1621,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "David Coulthard",
        "number": 2,
        "nationality": "GB",
@@ -1651,7 +1631,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -1661,7 +1641,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Eddie Irvine",
        "number": 15,
        "nationality": "GB",
@@ -1671,7 +1651,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -1681,7 +1661,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Gianni Morbidelli",
        "number": 10,
        "nationality": "IT",
@@ -1691,7 +1671,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -1701,7 +1681,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "JJ Lehto",
        "number": 6,
        "nationality": "FI",
@@ -1711,7 +1691,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -1721,7 +1701,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Jean-Marc Gounon",
        "number": 32,
        "nationality": "FR",
@@ -1731,7 +1711,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Jos Verstappen",
        "number": 6,
        "nationality": "NL",
@@ -1741,7 +1721,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Mark Blundell",
        "number": 4,
        "nationality": "GB",
@@ -1751,7 +1731,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Martin Brundle",
        "number": 8,
        "nationality": "GB",
@@ -1761,7 +1741,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Michele Alboreto",
        "number": 24,
        "nationality": "IT",
@@ -1771,7 +1751,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Mika Häkkinen",
        "number": 7,
        "nationality": "FI",
@@ -1781,7 +1761,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -1791,7 +1771,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Nicola Larini",
        "number": 27,
        "nationality": "IT",
@@ -1801,7 +1781,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -1811,7 +1791,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Olivier Beretta",
        "number": 19,
        "nationality": "MC",
@@ -1821,7 +1801,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -1831,7 +1811,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -1841,7 +1821,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -1851,7 +1831,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -1861,7 +1841,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -1871,7 +1851,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -1920,7 +1900,7 @@
       {
        "pos": 6,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 3.0,
        "champion": false
       },
@@ -2090,7 +2070,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:12.797",
        "status": "finished"
       },
@@ -2170,7 +2150,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:14.163",
        "status": "finished"
       },
@@ -2312,7 +2292,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 3,
        "status": "finished"
       },
@@ -2342,7 +2322,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "finished"
       },
@@ -2610,7 +2590,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -2640,7 +2620,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 2,
        "champion": false
       },
@@ -2737,16 +2717,6 @@
       {
        "pos": 21,
        "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 22,
-       "driver": "Alex Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -2755,7 +2725,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Andrea de Cesaris",
        "number": 15,
        "nationality": "IT",
@@ -2765,7 +2735,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -2775,7 +2745,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -2785,7 +2755,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "David Brabham",
        "number": 31,
        "nationality": "AU",
@@ -2795,7 +2765,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "David Coulthard",
        "number": 2,
        "nationality": "GB",
@@ -2805,7 +2775,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -2815,7 +2785,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Eddie Irvine",
        "number": 15,
        "nationality": "GB",
@@ -2825,7 +2795,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -2835,7 +2805,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Gianni Morbidelli",
        "number": 10,
        "nationality": "IT",
@@ -2845,7 +2815,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -2855,7 +2825,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "JJ Lehto",
        "number": 6,
        "nationality": "FI",
@@ -2865,7 +2835,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -2875,7 +2845,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jean-Marc Gounon",
        "number": 32,
        "nationality": "FR",
@@ -2885,7 +2855,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jos Verstappen",
        "number": 6,
        "nationality": "NL",
@@ -2895,7 +2865,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Michele Alboreto",
        "number": 24,
        "nationality": "IT",
@@ -2905,7 +2875,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -2915,7 +2885,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -2925,7 +2895,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Olivier Beretta",
        "number": 19,
        "nationality": "MC",
@@ -2935,7 +2905,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -2945,7 +2915,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -2955,7 +2925,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -2965,7 +2935,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -2975,7 +2945,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -2985,7 +2955,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -3027,7 +2997,7 @@
       {
        "pos": 5,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 6.0,
        "champion": false
       },
@@ -3164,7 +3134,7 @@
        "number": null,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:23.119",
        "status": "finished"
       },
@@ -3194,7 +3164,7 @@
        "number": null,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:23.347",
        "status": "finished"
       },
@@ -3636,9 +3606,9 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -3734,7 +3704,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -3774,7 +3744,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 2,
        "champion": false
       },
@@ -3891,16 +3861,6 @@
       {
        "pos": 25,
        "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 26,
-       "driver": "Alex Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -3909,7 +3869,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -3919,7 +3879,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -3929,7 +3889,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "David Brabham",
        "number": 31,
        "nationality": "AU",
@@ -3939,7 +3899,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "David Coulthard",
        "number": 2,
        "nationality": "GB",
@@ -3949,7 +3909,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -3959,7 +3919,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Eddie Irvine",
        "number": 15,
        "nationality": "GB",
@@ -3969,7 +3929,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -3979,7 +3939,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Gianni Morbidelli",
        "number": 10,
        "nationality": "IT",
@@ -3989,7 +3949,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -3999,7 +3959,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -4009,7 +3969,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jean-Marc Gounon",
        "number": 32,
        "nationality": "FR",
@@ -4019,7 +3979,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jos Verstappen",
        "number": 6,
        "nationality": "NL",
@@ -4029,7 +3989,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -4039,7 +3999,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -4049,7 +4009,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -4059,7 +4019,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -4069,7 +4029,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -4079,7 +4039,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -4089,7 +4049,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -4099,7 +4059,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -4148,7 +4108,7 @@
       {
        "pos": 6,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 6.0,
        "champion": false
       },
@@ -4458,7 +4418,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": null,
        "status": "no_time"
       },
@@ -4468,7 +4428,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": null,
        "status": "no_time"
       }
@@ -4566,7 +4526,7 @@
       },
       {
        "pos": 9,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -4690,7 +4650,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -4742,7 +4702,7 @@
        "team": "Larrousse-Ford",
        "team_nationality": "FR",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -4848,7 +4808,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -4888,7 +4848,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 2,
        "champion": false
       },
@@ -4994,7 +4954,7 @@
       },
       {
        "pos": 25,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -5024,16 +4984,6 @@
       },
       {
        "pos": 28,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 29,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -5043,7 +4993,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -5053,7 +5003,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "David Coulthard",
        "number": 2,
        "nationality": "GB",
@@ -5063,7 +5013,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -5073,7 +5023,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -5083,7 +5033,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Gianni Morbidelli",
        "number": 10,
        "nationality": "IT",
@@ -5093,7 +5043,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -5103,7 +5053,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -5113,7 +5063,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jean-Marc Gounon",
        "number": 32,
        "nationality": "FR",
@@ -5123,7 +5073,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jos Verstappen",
        "number": 6,
        "nationality": "NL",
@@ -5133,7 +5083,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -5143,7 +5093,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -5153,7 +5103,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -5163,7 +5113,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -5173,7 +5123,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -5183,7 +5133,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -5193,7 +5143,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -5203,7 +5153,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -5259,7 +5209,7 @@
       {
        "pos": 7,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 6.0,
        "champion": false
       },
@@ -5432,7 +5382,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:24.254",
        "status": "finished"
       },
@@ -5740,7 +5690,7 @@
       },
       {
        "pos": 15,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -5824,7 +5774,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -5834,7 +5784,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -5856,7 +5806,7 @@
        "team": "Footwork-Ford",
        "team_nationality": null,
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -5962,7 +5912,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -6002,7 +5952,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 2,
        "champion": false
       },
@@ -6118,7 +6068,7 @@
       },
       {
        "pos": 26,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -6148,16 +6098,6 @@
       },
       {
        "pos": 29,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 30,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -6167,7 +6107,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -6177,7 +6117,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -6187,7 +6127,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -6197,7 +6137,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Gianni Morbidelli",
        "number": 10,
        "nationality": "IT",
@@ -6207,7 +6147,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -6217,7 +6157,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -6227,7 +6167,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jean-Marc Gounon",
        "number": 32,
        "nationality": "FR",
@@ -6237,7 +6177,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jos Verstappen",
        "number": 6,
        "nationality": "NL",
@@ -6247,7 +6187,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -6257,7 +6197,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -6267,7 +6207,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -6277,7 +6217,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -6287,7 +6227,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -6297,7 +6237,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -6307,7 +6247,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -6317,7 +6257,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -6373,7 +6313,7 @@
       {
        "pos": 7,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 6.0,
        "champion": false
       },
@@ -6526,7 +6466,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:27.977",
        "status": "finished"
       },
@@ -6566,7 +6506,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:28.694",
        "status": "finished"
       },
@@ -6652,7 +6592,7 @@
       },
       {
        "pos": 23,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -6748,7 +6688,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 3,
        "status": "finished"
       },
@@ -6768,7 +6708,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 1,
        "status": "finished"
       },
@@ -6964,7 +6904,7 @@
       },
       {
        "pos": 26,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -7056,7 +6996,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 5,
        "champion": false
       },
@@ -7086,7 +7026,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -7232,7 +7172,7 @@
       },
       {
        "pos": 26,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -7272,16 +7212,6 @@
       },
       {
        "pos": 30,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 31,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -7291,7 +7221,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -7301,7 +7231,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -7311,7 +7241,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -7321,7 +7251,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Gianni Morbidelli",
        "number": 10,
        "nationality": "IT",
@@ -7331,7 +7261,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -7341,7 +7271,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -7351,7 +7281,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jos Verstappen",
        "number": 6,
        "nationality": "NL",
@@ -7361,7 +7291,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -7371,7 +7301,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -7381,7 +7311,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -7391,7 +7321,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -7401,7 +7331,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -7411,7 +7341,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -7421,7 +7351,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -7431,7 +7361,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -7480,7 +7410,7 @@
       {
        "pos": 6,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 10.0,
        "champion": false
       },
@@ -7639,7 +7569,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:17.830",
        "status": "finished"
       },
@@ -7649,7 +7579,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:17.866",
        "status": "finished"
       },
@@ -7901,7 +7831,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "finished"
       },
@@ -8041,7 +7971,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -8057,7 +7987,7 @@
       },
       {
        "pos": 23,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -8083,7 +8013,7 @@
        "team": "Jordan-Hart",
        "team_nationality": "IE",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 26,
@@ -8093,7 +8023,7 @@
        "team": "Benetton-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -8189,7 +8119,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 5,
        "champion": false
       },
@@ -8219,7 +8149,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -8365,7 +8295,7 @@
       },
       {
        "pos": 27,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -8405,16 +8335,6 @@
       },
       {
        "pos": 31,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 32,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -8424,7 +8344,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -8434,7 +8354,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -8444,7 +8364,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -8454,7 +8374,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Gianni Morbidelli",
        "number": 10,
        "nationality": "IT",
@@ -8464,7 +8384,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -8474,7 +8394,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -8484,7 +8404,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -8494,7 +8414,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -8504,7 +8424,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -8514,7 +8434,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -8524,7 +8444,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -8534,7 +8454,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -8544,7 +8464,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -8554,7 +8474,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -8603,7 +8523,7 @@
       {
        "pos": 6,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 10.0,
        "champion": false
       },
@@ -8792,7 +8712,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:28.231",
        "status": "finished"
       },
@@ -8842,7 +8762,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:28.212",
        "status": "finished"
       },
@@ -9144,7 +9064,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -9184,7 +9104,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -9200,7 +9120,7 @@
       },
       {
        "pos": 25,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -9332,7 +9252,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 5,
        "champion": false
       },
@@ -9372,7 +9292,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -9508,7 +9428,7 @@
       },
       {
        "pos": 29,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -9538,16 +9458,6 @@
       },
       {
        "pos": 32,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -9557,7 +9467,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -9567,7 +9477,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -9577,7 +9487,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -9587,7 +9497,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -9597,7 +9507,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -9607,7 +9517,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -9617,7 +9527,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -9627,7 +9537,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -9637,7 +9547,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -9647,7 +9557,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -9657,7 +9567,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -9667,7 +9577,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -9677,7 +9587,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -9733,7 +9643,7 @@
       {
        "pos": 7,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 10.0,
        "champion": false
       },
@@ -9876,7 +9786,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:45.893",
        "status": "finished"
       },
@@ -9966,7 +9876,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:47.235",
        "status": "finished"
       },
@@ -9992,7 +9902,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -10204,7 +10114,7 @@
       },
       {
        "pos": 13,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -10258,7 +10168,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -10278,7 +10188,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -10466,7 +10376,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 5,
        "champion": false
       },
@@ -10506,7 +10416,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -10632,7 +10542,7 @@
       },
       {
        "pos": 29,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -10662,16 +10572,6 @@
       },
       {
        "pos": 32,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -10681,7 +10581,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -10691,7 +10591,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -10701,7 +10601,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -10711,7 +10611,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -10721,7 +10621,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -10731,7 +10631,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -10741,7 +10641,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -10751,7 +10651,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -10761,7 +10661,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -10771,7 +10671,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -10781,7 +10681,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -10791,7 +10691,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -10801,7 +10701,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -10864,7 +10764,7 @@
       {
        "pos": 8,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 10.0,
        "champion": false
       },
@@ -10990,7 +10890,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:20.858",
        "status": "finished"
       },
@@ -11080,7 +10980,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:21.946",
        "status": "finished"
       },
@@ -11126,7 +11026,7 @@
       },
       {
        "pos": 22,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -11362,7 +11262,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -11432,7 +11332,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "finished"
       },
@@ -11464,7 +11364,7 @@
        "team": "Benetton-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -11610,7 +11510,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 5,
        "champion": false
       },
@@ -11640,7 +11540,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -11756,7 +11656,7 @@
       },
       {
        "pos": 29,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -11786,16 +11686,6 @@
       },
       {
        "pos": 32,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -11805,7 +11695,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -11815,7 +11705,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -11825,7 +11715,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -11835,7 +11725,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -11845,7 +11735,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -11855,7 +11745,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -11865,7 +11755,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -11875,7 +11765,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -11885,7 +11775,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -11895,7 +11785,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -11905,7 +11795,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -11915,7 +11805,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -11925,7 +11815,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -11988,7 +11878,7 @@
       {
        "pos": 8,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 10.0,
        "champion": false
       },
@@ -12124,7 +12014,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "2:28.026",
        "status": "finished"
       },
@@ -12184,7 +12074,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "2:30.475",
        "status": "finished"
       },
@@ -12506,7 +12396,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -12516,7 +12406,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -12572,7 +12462,7 @@
       },
       {
        "pos": 25,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -12734,7 +12624,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 5,
        "champion": false
       },
@@ -12764,7 +12654,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -12880,7 +12770,7 @@
       },
       {
        "pos": 29,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -12910,16 +12800,6 @@
       },
       {
        "pos": 32,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -12929,7 +12809,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -12939,7 +12819,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -12949,7 +12829,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -12959,7 +12839,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -12969,7 +12849,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -12979,7 +12859,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -12989,7 +12869,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -12999,7 +12879,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -13009,7 +12889,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -13019,7 +12899,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -13029,7 +12909,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -13039,7 +12919,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -13049,7 +12929,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -13112,7 +12992,7 @@
       {
        "pos": 8,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 10.0,
        "champion": false
       },
@@ -13238,7 +13118,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:25.540",
        "status": "finished"
       },
@@ -13268,7 +13148,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:25.628",
        "status": "finished"
       },
@@ -13640,7 +13520,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -13670,7 +13550,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -13712,7 +13592,7 @@
        "team": "Ligier-Renault",
        "team_nationality": "FR",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       }
      ],
      "fastest_lap": {
@@ -13858,7 +13738,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 5,
        "champion": false
       },
@@ -13888,7 +13768,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -14004,7 +13884,7 @@
       },
       {
        "pos": 29,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -14034,16 +13914,6 @@
       },
       {
        "pos": 32,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -14053,7 +13923,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -14063,7 +13933,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -14073,7 +13943,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -14083,7 +13953,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -14093,7 +13963,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -14103,7 +13973,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -14113,7 +13983,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -14123,7 +13993,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -14133,7 +14003,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -14143,7 +14013,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -14153,7 +14023,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -14163,7 +14033,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -14173,7 +14043,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -14236,7 +14106,7 @@
       {
        "pos": 8,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 10.0,
        "champion": false
       },
@@ -14372,7 +14242,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:21.921",
        "status": "finished"
       },
@@ -14452,7 +14322,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:22.888",
        "status": "finished"
       },
@@ -14634,7 +14504,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 1,
        "status": "finished"
       },
@@ -14730,7 +14600,7 @@
       },
       {
        "pos": 16,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 12,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -14794,7 +14664,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -14982,7 +14852,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 6,
        "champion": false
       },
@@ -15022,7 +14892,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -15128,7 +14998,7 @@
       },
       {
        "pos": 29,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -15158,16 +15028,6 @@
       },
       {
        "pos": 32,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -15177,7 +15037,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -15187,7 +15047,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -15197,7 +15057,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -15207,7 +15067,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -15217,7 +15077,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -15227,7 +15087,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mika Salo",
        "number": 11,
        "nationality": "FI",
@@ -15237,7 +15097,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nigel Mansell",
        "number": 2,
        "nationality": "GB",
@@ -15247,7 +15107,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -15257,7 +15117,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -15267,7 +15127,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -15277,7 +15137,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -15287,7 +15147,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -15297,7 +15157,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -15360,7 +15220,7 @@
       {
        "pos": 8,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 11.0,
        "champion": false
       },
@@ -15446,7 +15306,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:23.431",
        "status": "finished"
       },
@@ -15586,7 +15446,7 @@
        "number": 29,
        "nationality": "IT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:25.411",
        "status": "finished"
       },
@@ -15612,7 +15472,7 @@
       },
       {
        "pos": 21,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 12,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -15758,7 +15618,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 1,
        "status": "finished"
       },
@@ -15824,7 +15684,7 @@
       },
       {
        "pos": 13,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 12,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -15948,7 +15808,7 @@
        "number": 29,
        "nationality": "FI",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "DNF"
       },
@@ -16086,7 +15946,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 7,
        "champion": false
       },
@@ -16146,7 +16006,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -16262,7 +16122,7 @@
       },
       {
        "pos": 30,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -16302,16 +16162,6 @@
       },
       {
        "pos": 34,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 35,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -16321,7 +16171,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -16331,7 +16181,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -16341,7 +16191,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -16351,7 +16201,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -16361,7 +16211,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -16371,7 +16221,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -16381,7 +16231,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -16391,7 +16241,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -16401,7 +16251,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -16411,7 +16261,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -16421,7 +16271,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -16477,7 +16327,7 @@
       {
        "pos": 7,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 12.0,
        "champion": false
       },
@@ -16560,7 +16410,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:56.935",
        "status": "finished"
       },
@@ -16680,7 +16530,7 @@
        "number": 29,
        "nationality": "FI",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:59.943",
        "status": "finished"
       },
@@ -16696,7 +16546,7 @@
       },
       {
        "pos": 17,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 12,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -16892,7 +16742,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "finished"
       },
@@ -16922,7 +16772,7 @@
        "number": 29,
        "nationality": "FI",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 0,
        "status": "finished"
       },
@@ -17220,7 +17070,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 7,
        "champion": false
       },
@@ -17280,7 +17130,7 @@
        "number": 29,
        "nationality": "AT",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "points": 4,
        "champion": false
       },
@@ -17386,7 +17236,7 @@
       },
       {
        "pos": 30,
-       "driver": "Alex Zanardi",
+       "driver": "Alessandro Zanardi",
        "number": 11,
        "nationality": "IT",
        "team": "Lotus-Mugen-Honda",
@@ -17426,16 +17276,6 @@
       },
       {
        "pos": 34,
-       "driver": "Alessandro Zanardi",
-       "number": 12,
-       "nationality": "IT",
-       "team": "Lotus-Mugen-Honda",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 35,
        "driver": "Ayrton Senna",
        "number": 2,
        "nationality": "BR",
@@ -17445,7 +17285,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Bertrand Gachot",
        "number": 34,
        "nationality": "FR",
@@ -17455,7 +17295,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Domenico Schiattarella",
        "number": 32,
        "nationality": "IT",
@@ -17465,7 +17305,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Franck Lagorce",
        "number": 25,
        "nationality": "FR",
@@ -17475,7 +17315,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Hideki Noda",
        "number": 19,
        "nationality": "JP",
@@ -17485,7 +17325,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Jean-Denis Délétraz",
        "number": 20,
        "nationality": null,
@@ -17495,7 +17335,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paul Belmondo",
        "number": 33,
        "nationality": "FR",
@@ -17505,7 +17345,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Philippe Adams",
        "number": 11,
        "nationality": "BE",
@@ -17515,7 +17355,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Philippe Alliot",
        "number": 7,
        "nationality": "FR",
@@ -17525,7 +17365,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Roland Ratzenberger",
        "number": 32,
        "nationality": "AT",
@@ -17535,7 +17375,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Taki Inoue",
        "number": 32,
        "nationality": "JP",
@@ -17545,7 +17385,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Yannick Dalmas",
        "number": 19,
        "nationality": "FR",
@@ -17608,7 +17448,7 @@
       {
        "pos": 8,
        "constructor": "Sauber-Mercedes",
-       "nationality": "DE",
+       "nationality": "CH",
        "points": 12.0,
        "champion": false
       },
@@ -17754,7 +17594,7 @@
        "number": 30,
        "nationality": "DE",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:35.623",
        "status": "finished"
       },
@@ -17824,7 +17664,7 @@
        "number": 29,
        "nationality": "FI",
        "team": "Sauber-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "CH",
        "time": "1:36.245",
        "status": "finished"
       },

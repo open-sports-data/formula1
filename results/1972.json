@@ -212,7 +212,7 @@
        "team": "Lotus-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 20,
@@ -242,7 +242,7 @@
        "team": "Matra",
        "team_nationality": "FR",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -404,16 +404,6 @@
       },
       {
        "pos": 16,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 17,
        "driver": "Chris Amon",
        "number": 16,
        "nationality": "NZ",
@@ -423,7 +413,7 @@
        "champion": false
       },
       {
-       "pos": 18,
+       "pos": 17,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -433,7 +423,7 @@
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -443,7 +433,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -453,7 +443,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Emerson Fittipaldi",
        "number": 11,
        "nationality": "BR",
@@ -463,7 +453,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "François Cevert",
        "number": 22,
        "nationality": "FR",
@@ -473,7 +463,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -483,7 +473,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Graham Hill",
        "number": 1,
        "nationality": "GB",
@@ -493,7 +483,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -503,7 +493,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Jean-Pierre Beltoise",
        "number": 10,
        "nationality": "FR",
@@ -513,7 +503,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -523,7 +513,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -533,7 +523,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -543,9 +533,9 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "José Carlos Pace",
-       "number": 23,
+       "number": 22,
        "nationality": "BR",
        "team": "March-Ford",
        "team_nationality": "GB",
@@ -553,7 +543,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Mario Andretti",
        "number": 10,
        "nationality": "US",
@@ -563,7 +553,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -573,7 +563,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Mike Hailwood",
        "number": 17,
        "nationality": "GB",
@@ -583,7 +573,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -593,7 +583,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -603,7 +593,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -613,7 +603,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -623,7 +613,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Peter Revson",
        "number": 18,
        "nationality": "US",
@@ -633,7 +623,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -643,7 +633,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -653,7 +643,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -663,7 +653,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -673,7 +663,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -683,7 +673,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -693,7 +683,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -703,7 +693,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -1203,7 +1193,7 @@
       },
       {
        "pos": 17,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 22,
        "nationality": "BR",
        "team": "March-Ford",
@@ -1309,7 +1299,7 @@
        "team": "Brabham-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1541,16 +1531,6 @@
       },
       {
        "pos": 23,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 24,
        "driver": "Chris Amon",
        "number": 16,
        "nationality": "NZ",
@@ -1560,7 +1540,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -1570,7 +1550,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -1580,7 +1560,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -1590,7 +1570,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -1600,7 +1580,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Jean-Pierre Beltoise",
        "number": 10,
        "nationality": "FR",
@@ -1610,7 +1590,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -1620,7 +1600,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -1630,7 +1610,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -1640,9 +1620,9 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "José Carlos Pace",
-       "number": 23,
+       "number": 22,
        "nationality": "BR",
        "team": "March-Ford",
        "team_nationality": "GB",
@@ -1650,7 +1630,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -1660,7 +1640,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Mike Hailwood",
        "number": 17,
        "nationality": "GB",
@@ -1670,7 +1650,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -1680,7 +1660,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -1690,7 +1670,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -1700,7 +1680,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -1710,7 +1690,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -1720,7 +1700,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -1730,7 +1710,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -1740,7 +1720,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -1750,7 +1730,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -1760,7 +1740,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -1770,7 +1750,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -2108,7 +2088,7 @@
       },
       {
        "pos": 24,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 22,
        "nationality": "BR",
        "team": "March–Ford",
@@ -2208,7 +2188,7 @@
       },
       {
        "pos": 6,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 29,
        "nationality": "BR",
        "team": "March-Ford",
@@ -2526,7 +2506,7 @@
       },
       {
        "pos": 12,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 22,
        "nationality": "BR",
        "team": "March-Ford",
@@ -2746,16 +2726,6 @@
       },
       {
        "pos": 34,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 35,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -2765,7 +2735,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Mike Hailwood",
        "number": 17,
        "nationality": "GB",
@@ -2775,7 +2745,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -2785,7 +2755,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -2795,7 +2765,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -2805,7 +2775,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -2815,7 +2785,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -2825,7 +2795,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -2835,7 +2805,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -2845,7 +2815,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -2855,7 +2825,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -2865,7 +2835,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -3123,7 +3093,7 @@
       },
       {
        "pos": 16,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 29,
        "nationality": "BR",
        "team": "March-Ford",
@@ -3632,7 +3602,7 @@
       },
       {
        "pos": 14,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 22,
        "nationality": "BR",
        "team": "March-Ford",
@@ -3852,16 +3822,6 @@
       },
       {
        "pos": 36,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 37,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -3871,7 +3831,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mike Hailwood",
        "number": 17,
        "nationality": "GB",
@@ -3881,7 +3841,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -3891,7 +3851,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -3901,7 +3861,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -3911,7 +3871,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -3921,7 +3881,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -3931,7 +3891,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -3941,7 +3901,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -3951,7 +3911,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -4289,7 +4249,7 @@
       },
       {
        "pos": 24,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 23,
        "nationality": "BR",
        "team": "March-Ford",
@@ -4585,7 +4545,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -4717,6 +4677,16 @@
       },
       {
        "pos": 13,
+       "driver": "José Carlos Pace",
+       "number": 22,
+       "nationality": "BR",
+       "team": "March-Ford",
+       "team_nationality": "GB",
+       "points": 3,
+       "champion": false
+      },
+      {
+       "pos": 14,
        "driver": "Tim Schenken",
        "number": 19,
        "nationality": "AU",
@@ -4726,21 +4696,11 @@
        "champion": false
       },
       {
-       "pos": 14,
+       "pos": 15,
        "driver": "Brian Redman",
        "number": 15,
        "nationality": "GB",
        "team": "McLaren-Ford",
-       "team_nationality": "GB",
-       "points": 2,
-       "champion": false
-      },
-      {
-       "pos": 15,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
        "team_nationality": "GB",
        "points": 2,
        "champion": false
@@ -4767,16 +4727,6 @@
       },
       {
        "pos": 18,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 1,
-       "champion": false
-      },
-      {
-       "pos": 19,
        "driver": "Carlos Reutemann",
        "number": 2,
        "nationality": "AR",
@@ -4786,7 +4736,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -4796,7 +4746,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -4806,7 +4756,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Howden Ganley",
        "number": 3,
        "nationality": "NZ",
@@ -4816,7 +4766,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Helmut Marko",
        "number": 7,
        "nationality": "AT",
@@ -4826,7 +4776,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Henri Pescarolo",
        "number": 23,
        "nationality": "FR",
@@ -4836,7 +4786,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -4846,7 +4796,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -4856,7 +4806,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -4866,7 +4816,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Alex Soler-Roig",
        "number": 6,
        "nationality": "ES",
@@ -4876,7 +4826,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Arturo Merzario",
        "number": 6,
        "nationality": "IT",
@@ -4886,7 +4836,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Bill Brack",
        "number": 17,
        "nationality": "CA",
@@ -4896,7 +4846,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -4906,7 +4856,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -4916,7 +4866,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -4926,7 +4876,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -4936,7 +4886,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -4946,7 +4896,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -4956,7 +4906,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -4966,7 +4916,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -4976,7 +4926,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -4986,7 +4936,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -4996,7 +4946,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -5006,7 +4956,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -5016,7 +4966,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -5026,7 +4976,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -5036,7 +4986,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -5046,7 +4996,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -5254,7 +5204,7 @@
       },
       {
        "pos": 11,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 16,
        "nationality": "BR",
        "team": "March-Ford",
@@ -5645,7 +5595,7 @@
       },
       {
        "pos": 22,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 17,
        "nationality": "BR",
        "team": "March-Ford",
@@ -5681,7 +5631,7 @@
        "team": "March-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 26,
@@ -5691,7 +5641,7 @@
        "team": "Tecno",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 27,
@@ -5701,7 +5651,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 28,
@@ -5711,7 +5661,7 @@
        "team": "BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -5853,6 +5803,16 @@
       },
       {
        "pos": 14,
+       "driver": "José Carlos Pace",
+       "number": 22,
+       "nationality": "BR",
+       "team": "March-Ford",
+       "team_nationality": "GB",
+       "points": 3,
+       "champion": false
+      },
+      {
+       "pos": 15,
        "driver": "Tim Schenken",
        "number": 19,
        "nationality": "AU",
@@ -5862,21 +5822,11 @@
        "champion": false
       },
       {
-       "pos": 15,
+       "pos": 16,
        "driver": "Brian Redman",
        "number": 15,
        "nationality": "GB",
        "team": "McLaren-Ford",
-       "team_nationality": "GB",
-       "points": 2,
-       "champion": false
-      },
-      {
-       "pos": 16,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
        "team_nationality": "GB",
        "points": 2,
        "champion": false
@@ -5893,16 +5843,6 @@
       },
       {
        "pos": 18,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 1,
-       "champion": false
-      },
-      {
-       "pos": 19,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -5912,7 +5852,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Carlos Reutemann",
        "number": 2,
        "nationality": "AR",
@@ -5922,7 +5862,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -5932,7 +5872,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Howden Ganley",
        "number": 3,
        "nationality": "NZ",
@@ -5942,7 +5882,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Helmut Marko",
        "number": 7,
        "nationality": "AT",
@@ -5952,7 +5892,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Henri Pescarolo",
        "number": 23,
        "nationality": "FR",
@@ -5962,7 +5902,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -5972,7 +5912,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -5982,7 +5922,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -5992,7 +5932,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Alex Soler-Roig",
        "number": 6,
        "nationality": "ES",
@@ -6002,7 +5942,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Arturo Merzario",
        "number": 6,
        "nationality": "IT",
@@ -6012,7 +5952,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Bill Brack",
        "number": 17,
        "nationality": "CA",
@@ -6022,7 +5962,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -6032,7 +5972,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -6042,7 +5982,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -6052,7 +5992,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -6062,7 +6002,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -6072,7 +6012,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -6082,7 +6022,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -6092,7 +6032,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -6102,7 +6042,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -6112,7 +6052,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -6122,7 +6062,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -6132,7 +6072,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -6142,7 +6082,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -6152,7 +6092,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -6162,7 +6102,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -6172,7 +6112,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -6380,7 +6320,7 @@
       },
       {
        "pos": 11,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 17,
        "nationality": "BR",
        "team": "March-Ford",
@@ -6771,7 +6711,7 @@
       },
       {
        "pos": 19,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 25,
        "nationality": "BR",
        "team": "March-Ford",
@@ -6857,7 +6797,7 @@
        "team": "Connew-Ford",
        "team_nationality": null,
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -6999,6 +6939,16 @@
       },
       {
        "pos": 14,
+       "driver": "José Carlos Pace",
+       "number": 22,
+       "nationality": "BR",
+       "team": "March-Ford",
+       "team_nationality": "GB",
+       "points": 3,
+       "champion": false
+      },
+      {
+       "pos": 15,
        "driver": "Tim Schenken",
        "number": 19,
        "nationality": "AU",
@@ -7008,21 +6958,11 @@
        "champion": false
       },
       {
-       "pos": 15,
+       "pos": 16,
        "driver": "Brian Redman",
        "number": 15,
        "nationality": "GB",
        "team": "McLaren-Ford",
-       "team_nationality": "GB",
-       "points": 2,
-       "champion": false
-      },
-      {
-       "pos": 16,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
        "team_nationality": "GB",
        "points": 2,
        "champion": false
@@ -7039,16 +6979,6 @@
       },
       {
        "pos": 18,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 1,
-       "champion": false
-      },
-      {
-       "pos": 19,
        "driver": "Arturo Merzario",
        "number": 6,
        "nationality": "IT",
@@ -7058,7 +6988,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Carlos Reutemann",
        "number": 2,
        "nationality": "AR",
@@ -7068,7 +6998,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -7078,7 +7008,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -7088,7 +7018,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Howden Ganley",
        "number": 3,
        "nationality": "NZ",
@@ -7098,7 +7028,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Helmut Marko",
        "number": 7,
        "nationality": "AT",
@@ -7108,7 +7038,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Henri Pescarolo",
        "number": 23,
        "nationality": "FR",
@@ -7118,7 +7048,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -7128,7 +7058,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -7138,7 +7068,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -7148,7 +7078,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Alex Soler-Roig",
        "number": 6,
        "nationality": "ES",
@@ -7158,7 +7088,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Bill Brack",
        "number": 17,
        "nationality": "CA",
@@ -7168,7 +7098,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -7178,7 +7108,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -7188,7 +7118,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -7198,7 +7128,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -7208,7 +7138,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -7218,7 +7148,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -7228,7 +7158,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -7238,7 +7168,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -7248,7 +7178,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -7258,7 +7188,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -7268,7 +7198,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -7278,7 +7208,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -7288,7 +7218,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -7298,7 +7228,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -7308,7 +7238,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -7318,7 +7248,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -7546,7 +7476,7 @@
       },
       {
        "pos": 13,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 25,
        "nationality": "BR",
        "team": "March-Ford",
@@ -7864,7 +7794,7 @@
       },
       {
        "pos": 16,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 21,
        "nationality": "BR",
        "team": "March-Ford",
@@ -8142,20 +8072,20 @@
       },
       {
        "pos": 16,
-       "driver": "Tim Schenken",
-       "number": 19,
-       "nationality": "AU",
-       "team": "Surtees-Ford",
+       "driver": "José Carlos Pace",
+       "number": 22,
+       "nationality": "BR",
+       "team": "March-Ford",
        "team_nationality": "GB",
-       "points": 2,
+       "points": 3,
        "champion": false
       },
       {
        "pos": 17,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
+       "driver": "Tim Schenken",
+       "number": 19,
+       "nationality": "AU",
+       "team": "Surtees-Ford",
        "team_nationality": "GB",
        "points": 2,
        "champion": false
@@ -8172,16 +8102,6 @@
       },
       {
        "pos": 19,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 1,
-       "champion": false
-      },
-      {
-       "pos": 20,
        "driver": "Arturo Merzario",
        "number": 6,
        "nationality": "IT",
@@ -8191,7 +8111,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -8201,7 +8121,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Carlos Reutemann",
        "number": 2,
        "nationality": "AR",
@@ -8211,7 +8131,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -8221,7 +8141,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Helmut Marko",
        "number": 7,
        "nationality": "AT",
@@ -8231,7 +8151,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Henri Pescarolo",
        "number": 23,
        "nationality": "FR",
@@ -8241,7 +8161,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -8251,7 +8171,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -8261,7 +8181,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -8271,7 +8191,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -8281,7 +8201,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Alex Soler-Roig",
        "number": 6,
        "nationality": "ES",
@@ -8291,7 +8211,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Bill Brack",
        "number": 17,
        "nationality": "CA",
@@ -8301,7 +8221,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -8311,7 +8231,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -8321,7 +8241,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -8331,7 +8251,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -8341,7 +8261,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -8351,7 +8271,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -8361,7 +8281,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -8371,7 +8291,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -8381,7 +8301,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -8391,7 +8311,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -8401,7 +8321,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -8411,7 +8331,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -8421,7 +8341,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -8431,7 +8351,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -8441,7 +8361,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -8649,7 +8569,7 @@
       },
       {
        "pos": 11,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 21,
        "nationality": "BR",
        "team": "March-Ford",
@@ -9096,7 +9016,7 @@
        "team": "March-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -9258,20 +9178,20 @@
       },
       {
        "pos": 16,
-       "driver": "Tim Schenken",
-       "number": 19,
-       "nationality": "AU",
-       "team": "Surtees-Ford",
+       "driver": "José Carlos Pace",
+       "number": 22,
+       "nationality": "BR",
+       "team": "March-Ford",
        "team_nationality": "GB",
-       "points": 2,
+       "points": 3,
        "champion": false
       },
       {
        "pos": 17,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
+       "driver": "Tim Schenken",
+       "number": 19,
+       "nationality": "AU",
+       "team": "Surtees-Ford",
        "team_nationality": "GB",
        "points": 2,
        "champion": false
@@ -9288,16 +9208,6 @@
       },
       {
        "pos": 19,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 1,
-       "champion": false
-      },
-      {
-       "pos": 20,
        "driver": "Arturo Merzario",
        "number": 6,
        "nationality": "IT",
@@ -9307,7 +9217,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -9317,7 +9227,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Carlos Reutemann",
        "number": 2,
        "nationality": "AR",
@@ -9327,7 +9237,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -9337,7 +9247,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Helmut Marko",
        "number": 7,
        "nationality": "AT",
@@ -9347,7 +9257,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Henri Pescarolo",
        "number": 23,
        "nationality": "FR",
@@ -9357,7 +9267,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -9367,7 +9277,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -9377,7 +9287,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -9387,7 +9297,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -9397,7 +9307,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Alex Soler-Roig",
        "number": 6,
        "nationality": "ES",
@@ -9407,7 +9317,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Bill Brack",
        "number": 17,
        "nationality": "CA",
@@ -9417,7 +9327,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -9427,7 +9337,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -9437,7 +9347,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -9447,7 +9357,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -9457,7 +9367,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -9467,7 +9377,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -9477,7 +9387,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -9487,7 +9397,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -9497,7 +9407,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -9507,7 +9417,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -9517,7 +9427,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -9527,7 +9437,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -9537,7 +9447,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -9547,7 +9457,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -9557,7 +9467,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -9834,7 +9744,7 @@
       },
       {
        "pos": 18,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 23,
        "nationality": "BR",
        "team": "March-Ford",
@@ -10144,7 +10054,7 @@
       },
       {
        "pos": 21,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 26,
        "nationality": "BR",
        "team": "March-Ford",
@@ -10362,6 +10272,16 @@
       },
       {
        "pos": 17,
+       "driver": "José Carlos Pace",
+       "number": 22,
+       "nationality": "BR",
+       "team": "March-Ford",
+       "team_nationality": "GB",
+       "points": 3,
+       "champion": false
+      },
+      {
+       "pos": 18,
        "driver": "Tim Schenken",
        "number": 19,
        "nationality": "AU",
@@ -10371,27 +10291,7 @@
        "champion": false
       },
       {
-       "pos": 18,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 2,
-       "champion": false
-      },
-      {
        "pos": 19,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 1,
-       "champion": false
-      },
-      {
-       "pos": 20,
        "driver": "Arturo Merzario",
        "number": 6,
        "nationality": "IT",
@@ -10401,7 +10301,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -10411,7 +10311,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -10421,7 +10321,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Carlos Reutemann",
        "number": 2,
        "nationality": "AR",
@@ -10431,7 +10331,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -10441,7 +10341,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Helmut Marko",
        "number": 7,
        "nationality": "AT",
@@ -10451,7 +10351,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -10461,7 +10361,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Henri Pescarolo",
        "number": 23,
        "nationality": "FR",
@@ -10471,7 +10371,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -10481,7 +10381,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -10491,7 +10391,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -10501,7 +10401,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Alex Soler-Roig",
        "number": 6,
        "nationality": "ES",
@@ -10511,7 +10411,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Bill Brack",
        "number": 17,
        "nationality": "CA",
@@ -10521,7 +10421,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -10531,7 +10431,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -10541,7 +10441,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -10551,7 +10451,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -10561,7 +10461,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -10571,7 +10471,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -10581,7 +10481,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -10591,7 +10491,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -10601,7 +10501,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -10611,7 +10511,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -10621,7 +10521,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -10631,7 +10531,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -10641,7 +10541,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -10651,7 +10551,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -10929,7 +10829,7 @@
       },
       {
        "pos": 18,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 26,
        "nationality": "BR",
        "team": "March–Ford",
@@ -11187,7 +11087,7 @@
        "team": "March-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 16,
@@ -11197,7 +11097,7 @@
        "team": "March-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DSQ"
       },
       {
        "pos": 17,
@@ -11287,7 +11187,7 @@
        "team": "Tecno",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -11469,6 +11369,16 @@
       },
       {
        "pos": 18,
+       "driver": "José Carlos Pace",
+       "number": 22,
+       "nationality": "BR",
+       "team": "March-Ford",
+       "team_nationality": "GB",
+       "points": 3,
+       "champion": false
+      },
+      {
+       "pos": 19,
        "driver": "Tim Schenken",
        "number": 19,
        "nationality": "AU",
@@ -11478,27 +11388,7 @@
        "champion": false
       },
       {
-       "pos": 19,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 2,
-       "champion": false
-      },
-      {
        "pos": 20,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 1,
-       "champion": false
-      },
-      {
-       "pos": 21,
        "driver": "Arturo Merzario",
        "number": 6,
        "nationality": "IT",
@@ -11508,7 +11398,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -11518,7 +11408,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -11528,7 +11418,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -11538,7 +11428,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Helmut Marko",
        "number": 7,
        "nationality": "AT",
@@ -11548,7 +11438,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -11558,7 +11448,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Henri Pescarolo",
        "number": 23,
        "nationality": "FR",
@@ -11568,7 +11458,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -11578,7 +11468,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -11588,7 +11478,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -11598,7 +11488,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Alex Soler-Roig",
        "number": 6,
        "nationality": "ES",
@@ -11608,7 +11498,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Bill Brack",
        "number": 17,
        "nationality": "CA",
@@ -11618,7 +11508,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -11628,7 +11518,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -11638,7 +11528,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -11648,7 +11538,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -11658,7 +11548,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -11668,7 +11558,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -11678,7 +11568,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -11688,7 +11578,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -11698,7 +11588,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -11708,7 +11598,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -11718,7 +11608,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -11728,7 +11618,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -11738,7 +11628,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -11748,7 +11638,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -12026,7 +11916,7 @@
       },
       {
        "pos": 18,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 29,
        "nationality": "BR",
        "team": "March–Ford",
@@ -12308,7 +12198,7 @@
       },
       {
        "pos": 20,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 27,
        "nationality": "BR",
        "team": "March-Ford",
@@ -12434,7 +12324,7 @@
        "team": "Surtees-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -12616,6 +12506,16 @@
       },
       {
        "pos": 18,
+       "driver": "José Carlos Pace",
+       "number": 22,
+       "nationality": "BR",
+       "team": "March-Ford",
+       "team_nationality": "GB",
+       "points": 3,
+       "champion": false
+      },
+      {
+       "pos": 19,
        "driver": "Tim Schenken",
        "number": 19,
        "nationality": "AU",
@@ -12625,27 +12525,7 @@
        "champion": false
       },
       {
-       "pos": 19,
-       "driver": "José Carlos Pace",
-       "number": 23,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 2,
-       "champion": false
-      },
-      {
        "pos": 20,
-       "driver": "Carlos Pace",
-       "number": 22,
-       "nationality": "BR",
-       "team": "March-Ford",
-       "team_nationality": "GB",
-       "points": 1,
-       "champion": false
-      },
-      {
-       "pos": 21,
        "driver": "Arturo Merzario",
        "number": 6,
        "nationality": "IT",
@@ -12655,7 +12535,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Peter Gethin",
        "number": 5,
        "nationality": "GB",
@@ -12665,7 +12545,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Wilson Fittipaldi Júnior",
        "number": 22,
        "nationality": "BR",
@@ -12675,7 +12555,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Niki Lauda",
        "number": 15,
        "nationality": "AT",
@@ -12685,7 +12565,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Patrick Depailler",
        "number": 8,
        "nationality": "FR",
@@ -12695,7 +12575,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Helmut Marko",
        "number": 7,
        "nationality": "AT",
@@ -12705,7 +12585,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Mike Beuttler",
        "number": 5,
        "nationality": "GB",
@@ -12715,7 +12595,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Henri Pescarolo",
        "number": 23,
        "nationality": "FR",
@@ -12725,7 +12605,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "David Walker",
        "number": 12,
        "nationality": "AU",
@@ -12735,7 +12615,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Wilson Fittipaldi",
        "number": 21,
        "nationality": "BR",
@@ -12745,7 +12625,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Jody Scheckter",
        "number": 21,
        "nationality": "ZA",
@@ -12755,7 +12635,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Rolf Stommelen",
        "number": 25,
        "nationality": "DE",
@@ -12765,7 +12645,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Reine Wisell",
        "number": 4,
        "nationality": "SE",
@@ -12775,7 +12655,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Alex Soler-Roig",
        "number": 6,
        "nationality": "ES",
@@ -12785,7 +12665,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Bill Brack",
        "number": 17,
        "nationality": "CA",
@@ -12795,7 +12675,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Dave Charlton",
        "number": 26,
        "nationality": "ZA",
@@ -12805,7 +12685,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Derek Bell",
        "number": 21,
        "nationality": "GB",
@@ -12815,7 +12695,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "François Migault",
        "number": 34,
        "nationality": "FR",
@@ -12825,7 +12705,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Jackie Oliver",
        "number": 14,
        "nationality": "GB",
@@ -12835,7 +12715,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "John Love",
        "number": 27,
        "nationality": null,
@@ -12845,7 +12725,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "John Surtees",
        "number": 7,
        "nationality": "GB",
@@ -12855,7 +12735,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Nanni Galli",
        "number": 22,
        "nationality": "IT",
@@ -12865,7 +12745,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Sam Posey",
        "number": 34,
        "nationality": "US",
@@ -12875,7 +12755,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Skip Barber",
        "number": 33,
        "nationality": "US",
@@ -12885,7 +12765,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Vern Schuppan",
        "number": 26,
        "nationality": "AU",
@@ -12895,7 +12775,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "William Ferguson",
        "number": 28,
        "nationality": "ZA",
@@ -13143,7 +13023,7 @@
       },
       {
        "pos": 15,
-       "driver": "Carlos Pace",
+       "driver": "José Carlos Pace",
        "number": 27,
        "nationality": "BR",
        "team": "March–Ford",

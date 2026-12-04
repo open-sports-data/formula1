@@ -34,7 +34,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -54,7 +54,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -114,7 +114,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -124,7 +124,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -242,7 +242,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -262,7 +262,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -322,7 +322,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -332,7 +332,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -462,7 +462,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -481,7 +481,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 16.0,
        "champion": false
       },
@@ -516,7 +516,7 @@
       {
        "pos": 6,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -608,7 +608,7 @@
        "number": null,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:28.420",
        "status": "finished"
       },
@@ -628,7 +628,7 @@
        "number": null,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:28.682",
        "status": "finished"
       },
@@ -658,7 +658,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:29.105",
        "status": "finished"
       },
@@ -698,7 +698,7 @@
        "number": null,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:29.470",
        "status": "finished"
       },
@@ -770,7 +770,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "status": "finished"
       },
@@ -830,7 +830,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -940,7 +940,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -960,9 +960,9 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -978,7 +978,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 16,
        "champion": false
       },
@@ -988,7 +988,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -1068,7 +1068,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 2,
        "champion": false
       },
@@ -1088,7 +1088,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1198,7 +1198,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1217,7 +1217,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 26.0,
        "champion": false
       },
@@ -1252,7 +1252,7 @@
       {
        "pos": 6,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 2.0,
        "champion": false
       },
@@ -1324,7 +1324,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:37.454",
        "status": "finished"
       },
@@ -1354,7 +1354,7 @@
        "number": null,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:37.858",
        "status": "finished"
       },
@@ -1374,7 +1374,7 @@
        "number": null,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:38.073",
        "status": "finished"
       },
@@ -1404,7 +1404,7 @@
        "number": null,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:38.289",
        "status": "finished"
       },
@@ -1515,7 +1515,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -1535,7 +1535,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "status": "finished"
       },
@@ -1555,7 +1555,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -1615,7 +1615,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1713,7 +1713,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 24,
        "champion": false
       },
@@ -1723,7 +1723,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 15,
        "champion": false
       },
@@ -1813,7 +1813,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -1823,7 +1823,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 2,
        "champion": false
       },
@@ -1933,7 +1933,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1952,7 +1952,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 39.0,
        "champion": false
       },
@@ -1994,7 +1994,7 @@
       {
        "pos": 7,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 5.0,
        "champion": false
       },
@@ -2039,7 +2039,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:13.818",
        "status": "finished"
       },
@@ -2059,7 +2059,7 @@
        "number": null,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:13.866",
        "status": "finished"
       },
@@ -2129,7 +2129,7 @@
        "number": null,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:14.504",
        "status": "finished"
       },
@@ -2149,7 +2149,7 @@
        "number": null,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:14.668",
        "status": "finished"
       },
@@ -2250,7 +2250,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -2280,7 +2280,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -2310,7 +2310,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -2430,7 +2430,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -2448,7 +2448,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 32,
        "champion": false
       },
@@ -2458,7 +2458,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 19,
        "champion": false
       },
@@ -2548,7 +2548,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -2558,7 +2558,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -2668,7 +2668,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2687,7 +2687,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 51.0,
        "champion": false
       },
@@ -2729,7 +2729,7 @@
       {
        "pos": 7,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -2814,7 +2814,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.148",
        "status": "finished"
       },
@@ -2824,7 +2824,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:23.160",
        "status": "finished"
       },
@@ -2844,7 +2844,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:23.381",
        "status": "finished"
       },
@@ -2874,7 +2874,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.818",
        "status": "finished"
       },
@@ -3056,7 +3056,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3126,7 +3126,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -3136,7 +3136,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -3166,7 +3166,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -3184,7 +3184,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 32,
        "champion": false
       },
@@ -3224,7 +3224,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 19,
        "champion": false
       },
@@ -3284,7 +3284,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -3304,7 +3304,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -3404,7 +3404,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3423,7 +3423,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 51.0,
        "champion": false
       },
@@ -3465,7 +3465,7 @@
       {
        "pos": 7,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -3540,7 +3540,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:18.704",
        "status": "finished"
       },
@@ -3570,7 +3570,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:19.128",
        "status": "finished"
       },
@@ -3600,7 +3600,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:19.563",
        "status": "finished"
       },
@@ -3690,7 +3690,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:17.862",
        "status": "finished"
       }
@@ -3722,7 +3722,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -3742,7 +3742,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 5,
        "status": "finished"
       },
@@ -3752,7 +3752,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -3822,7 +3822,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -3904,7 +3904,7 @@
        "team": "Sauber-Petronas",
        "team_nationality": "CH",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -3920,7 +3920,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 40,
        "champion": false
       },
@@ -3960,7 +3960,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 23,
        "champion": false
       },
@@ -4010,7 +4010,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 8,
        "champion": false
       },
@@ -4040,7 +4040,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -4140,7 +4140,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4166,7 +4166,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 63.0,
        "champion": false
       },
@@ -4194,7 +4194,7 @@
       {
        "pos": 6,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 11.0,
        "champion": false
       },
@@ -4246,7 +4246,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:09.189",
        "status": "finished"
       },
@@ -4296,7 +4296,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:09.935",
        "status": "finished"
       },
@@ -4346,7 +4346,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:10.618",
        "status": "finished"
       },
@@ -4366,7 +4366,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:10.893",
        "status": "finished"
       },
@@ -4457,7 +4457,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -4507,7 +4507,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -4577,7 +4577,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -4637,9 +4637,9 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -4655,7 +4655,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -4705,7 +4705,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 25,
        "champion": false
       },
@@ -4745,7 +4745,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 8,
        "champion": false
       },
@@ -4785,7 +4785,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -4875,7 +4875,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4894,7 +4894,7 @@
       {
        "pos": 1,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 73.0,
        "champion": false
       },
@@ -4929,7 +4929,7 @@
       {
        "pos": 6,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 11.0,
        "champion": false
       },
@@ -4981,7 +4981,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.295",
        "status": "finished"
       },
@@ -5021,7 +5021,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.700",
        "status": "finished"
       },
@@ -5071,7 +5071,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:16.755",
        "status": "finished"
       },
@@ -5160,7 +5160,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:16.685",
        "status": "finished"
       }
@@ -5232,7 +5232,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -5302,7 +5302,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5312,7 +5312,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5362,7 +5362,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5400,7 +5400,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 51,
        "champion": false
       },
@@ -5450,7 +5450,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 25,
        "champion": false
       },
@@ -5480,7 +5480,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 8,
        "champion": false
       },
@@ -5520,7 +5520,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -5610,7 +5610,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5636,7 +5636,7 @@
       {
        "pos": 2,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 76.0,
        "champion": false
       },
@@ -5664,7 +5664,7 @@
       {
        "pos": 6,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 11.0,
        "champion": false
       },
@@ -5806,7 +5806,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:17.024",
        "status": "finished"
       },
@@ -5836,7 +5836,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:17.347",
        "status": "finished"
       },
@@ -5866,7 +5866,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:18.205",
        "status": "finished"
       },
@@ -5895,7 +5895,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:35.373",
        "status": "finished"
       }
@@ -5977,7 +5977,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -6057,7 +6057,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6077,7 +6077,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -6107,7 +6107,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -6135,7 +6135,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 51,
        "champion": false
       },
@@ -6185,7 +6185,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 25,
        "champion": false
       },
@@ -6215,7 +6215,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -6255,7 +6255,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -6345,7 +6345,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6378,7 +6378,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 76.0,
        "champion": false
       },
@@ -6392,7 +6392,7 @@
       {
        "pos": 5,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 13.0,
        "champion": false
       },
@@ -6441,7 +6441,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:31.523",
        "status": "finished"
       },
@@ -6521,7 +6521,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:32.742",
        "status": "finished"
       },
@@ -6551,7 +6551,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:33.395",
        "status": "finished"
       },
@@ -6600,7 +6600,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:34.596",
        "status": "finished"
       },
@@ -6682,7 +6682,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "status": "finished"
       },
@@ -6692,7 +6692,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -6732,7 +6732,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6842,7 +6842,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -6870,7 +6870,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 56,
        "champion": false
       },
@@ -6920,7 +6920,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 29,
        "champion": false
       },
@@ -6960,7 +6960,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 10,
        "champion": false
       },
@@ -6980,7 +6980,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -7080,7 +7080,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7113,7 +7113,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 85.0,
        "champion": false
       },
@@ -7127,7 +7127,7 @@
       {
        "pos": 5,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 13.0,
        "champion": false
       },
@@ -7206,7 +7206,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.533",
        "status": "finished"
       },
@@ -7216,7 +7216,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.628",
        "status": "finished"
       },
@@ -7286,7 +7286,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:16.990",
        "status": "finished"
       },
@@ -7306,7 +7306,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:17.077",
        "status": "finished"
       },
@@ -7408,7 +7408,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -7428,7 +7428,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -7458,7 +7458,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -7478,7 +7478,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -7606,7 +7606,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 62,
        "champion": false
       },
@@ -7656,7 +7656,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 33,
        "champion": false
       },
@@ -7686,7 +7686,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 11,
        "champion": false
       },
@@ -7726,7 +7726,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -7816,7 +7816,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7849,7 +7849,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 95.0,
        "champion": false
       },
@@ -7863,7 +7863,7 @@
       {
        "pos": 5,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 14.0,
        "champion": false
       },
@@ -7932,7 +7932,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.695",
        "status": "finished"
       },
@@ -7992,7 +7992,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:22.591",
        "status": "finished"
       },
@@ -8022,7 +8022,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.811",
        "status": "finished"
       },
@@ -8101,7 +8101,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:20.569",
        "status": "finished"
       }
@@ -8133,7 +8133,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -8193,7 +8193,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -8203,7 +8203,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -8303,7 +8303,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -8351,7 +8351,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 62,
        "champion": false
       },
@@ -8391,7 +8391,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 41,
        "champion": false
       },
@@ -8411,7 +8411,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -8471,7 +8471,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -8551,7 +8551,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8584,7 +8584,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 103.0,
        "champion": false
       },
@@ -8598,7 +8598,7 @@
       {
        "pos": 5,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 15.0,
        "champion": false
       },
@@ -8687,7 +8687,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:15.874",
        "status": "finished"
       },
@@ -8737,7 +8737,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:16.666",
        "status": "finished"
       },
@@ -8767,7 +8767,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:17.090",
        "status": "finished"
       },
@@ -8807,7 +8807,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:18.085",
        "status": "finished"
       },
@@ -8868,7 +8868,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -8898,7 +8898,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -8948,7 +8948,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -9048,7 +9048,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -9086,7 +9086,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 70,
        "champion": false
       },
@@ -9126,7 +9126,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 45,
        "champion": false
       },
@@ -9156,7 +9156,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -9206,7 +9206,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -9286,7 +9286,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9319,7 +9319,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 115.0,
        "champion": false
       },
@@ -9333,7 +9333,7 @@
       {
        "pos": 5,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 15.0,
        "champion": false
       },
@@ -9442,7 +9442,7 @@
        "number": null,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.742",
        "status": "finished"
       },
@@ -9462,7 +9462,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:23.060",
        "status": "finished"
       },
@@ -9512,7 +9512,7 @@
        "number": null,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:23.847",
        "status": "finished"
       },
@@ -9532,7 +9532,7 @@
        "number": null,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:24.100",
        "status": "finished"
       },
@@ -9623,7 +9623,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 5,
        "status": "finished"
       },
@@ -9643,7 +9643,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -9723,7 +9723,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -9753,7 +9753,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -9821,7 +9821,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 75,
        "champion": false
       },
@@ -9861,7 +9861,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 45,
        "champion": false
       },
@@ -9891,7 +9891,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -9941,7 +9941,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -10021,7 +10021,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -10054,7 +10054,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 120.0,
        "champion": false
       },
@@ -10068,7 +10068,7 @@
       {
        "pos": 5,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 18.0,
        "champion": false
       },
@@ -10147,7 +10147,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:21.466",
        "status": "finished"
       },
@@ -10177,7 +10177,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:22.301",
        "status": "finished"
       },
@@ -10187,7 +10187,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:22.471",
        "status": "finished"
       },
@@ -10207,7 +10207,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:22.717",
        "status": "finished"
       },
@@ -10349,7 +10349,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -10449,7 +10449,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10469,7 +10469,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10489,7 +10489,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10557,7 +10557,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 83,
        "champion": false
       },
@@ -10607,7 +10607,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 45,
        "champion": false
       },
@@ -10657,7 +10657,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 12,
        "champion": false
       },
@@ -10697,7 +10697,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -10767,7 +10767,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -10800,7 +10800,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 128.0,
        "champion": false
       },
@@ -10821,7 +10821,7 @@
       {
        "pos": 6,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 18.0,
        "champion": false
       },
@@ -10863,7 +10863,7 @@
        "number": null,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:11.670",
        "status": "finished"
       },
@@ -10933,7 +10933,7 @@
        "number": null,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:12.297",
        "status": "finished"
       },
@@ -10963,7 +10963,7 @@
        "number": null,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:12.695",
        "status": "finished"
       },
@@ -10973,7 +10973,7 @@
        "number": null,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:13.050",
        "status": "finished"
       },
@@ -11085,7 +11085,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 8,
        "status": "finished"
       },
@@ -11095,7 +11095,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -11105,7 +11105,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 5,
        "status": "finished"
       },
@@ -11125,7 +11125,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -11293,7 +11293,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 91,
        "champion": false
       },
@@ -11343,7 +11343,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "points": 51,
        "champion": false
       },
@@ -11363,7 +11363,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 17,
        "champion": false
       },
@@ -11433,7 +11433,7 @@
        "number": 16,
        "nationality": "CA",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -11453,7 +11453,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -11536,7 +11536,7 @@
       {
        "pos": 3,
        "constructor": "McLaren-Mercedes",
-       "nationality": "DE",
+       "nationality": "GB",
        "points": 142.0,
        "champion": false
       },
@@ -11550,7 +11550,7 @@
       {
        "pos": 5,
        "constructor": "BAR-Honda",
-       "nationality": "JP",
+       "nationality": "GB",
        "points": 26.0,
        "champion": false
       },
@@ -11659,7 +11659,7 @@
        "number": 5,
        "nationality": "GB",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:33.137",
        "status": "finished"
       },
@@ -11669,7 +11669,7 @@
        "number": 6,
        "nationality": "FI",
        "team": "McLaren-Mercedes",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "1:33.272",
        "status": "finished"
       },
@@ -11679,7 +11679,7 @@
        "number": 17,
        "nationality": "GB",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:33.474",
        "status": "finished"
       },
@@ -11719,7 +11719,7 @@
        "number": 16,
        "nationality": "JP",
        "team": "BAR-Honda",
-       "team_nationality": "JP",
+       "team_nationality": "GB",
        "time": "1:33.924",
        "status": "finished"
       },

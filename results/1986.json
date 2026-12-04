@@ -44,7 +44,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -114,7 +114,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -302,7 +302,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 6,
        "champion": false
       },
@@ -372,7 +372,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -625,7 +625,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 6.0,
        "champion": false
       },
@@ -723,7 +723,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:25.501",
        "status": "finished"
       },
@@ -823,7 +823,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:29.503",
        "status": "finished"
       },
@@ -995,7 +995,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 9,
        "status": "finished"
       },
@@ -1075,7 +1075,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -1237,7 +1237,7 @@
        "team": "Minardi-Motori Moderni",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1253,7 +1253,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 15,
        "champion": false
       },
@@ -1393,7 +1393,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1572,7 +1572,7 @@
       {
        "pos": 1,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 15.0,
        "champion": false
       },
@@ -1684,7 +1684,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:21.924",
        "status": "finished"
       },
@@ -1774,7 +1774,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:25.107",
        "status": "finished"
       },
@@ -2155,7 +2155,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -2175,7 +2175,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -2233,7 +2233,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 15,
        "champion": false
       },
@@ -2383,7 +2383,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2556,7 +2556,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 15.0,
        "champion": false
       },
@@ -2654,7 +2654,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:25.286",
        "status": "finished"
       },
@@ -2813,7 +2813,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:26.607",
        "status": "finished"
       },
@@ -2955,7 +2955,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -3153,7 +3153,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 19,
        "champion": false
       },
@@ -3303,7 +3303,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3476,7 +3476,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 19.0,
        "champion": false
       },
@@ -3594,7 +3594,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:23.175",
        "status": "finished"
       },
@@ -3784,7 +3784,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:27.826",
        "status": "finished"
       },
@@ -3866,7 +3866,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -4056,7 +4056,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -4114,7 +4114,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 25,
        "champion": false
       },
@@ -4294,7 +4294,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4447,7 +4447,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 25.0,
        "champion": false
       },
@@ -4575,7 +4575,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:54.576",
        "status": "finished"
       },
@@ -4665,7 +4665,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:57.462",
        "status": "finished"
       },
@@ -4856,7 +4856,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -4996,7 +4996,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -5058,7 +5058,7 @@
        "team": "Lola-Ford",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -5094,7 +5094,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 27,
        "champion": false
       },
@@ -5254,7 +5254,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5407,7 +5407,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 27.0,
        "champion": false
       },
@@ -5515,7 +5515,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:24.188",
        "status": "finished"
       },
@@ -5655,7 +5655,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:28.521",
        "status": "finished"
       },
@@ -5777,7 +5777,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 9,
        "status": "finished"
       },
@@ -5837,7 +5837,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -6029,7 +6029,7 @@
        "team": "Zakspeed",
        "team_nationality": "DE",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -6045,7 +6045,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 36,
        "champion": false
       },
@@ -6185,7 +6185,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6378,7 +6378,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 36.0,
        "champion": false
       },
@@ -6476,7 +6476,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:38.301",
        "status": "finished"
       },
@@ -6606,7 +6606,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:42.511",
        "status": "finished"
       },
@@ -6888,7 +6888,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -6968,7 +6968,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -7046,7 +7046,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 36,
        "champion": false
       },
@@ -7166,7 +7166,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7359,7 +7359,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 36.0,
        "champion": false
       },
@@ -7457,7 +7457,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:06.807",
        "status": "finished"
       },
@@ -7567,7 +7567,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:08.544",
        "status": "finished"
       },
@@ -7799,7 +7799,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -7889,7 +7889,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -8027,7 +8027,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 36,
        "champion": false
       },
@@ -8157,7 +8157,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8340,7 +8340,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 36.0,
        "champion": false
       },
@@ -8458,7 +8458,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:07.524",
        "status": "finished"
       },
@@ -8528,7 +8528,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:10.583",
        "status": "finished"
       },
@@ -8730,7 +8730,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -8910,7 +8910,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -9008,7 +9008,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 42,
        "champion": false
       },
@@ -9138,7 +9138,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9321,7 +9321,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 42.0,
        "champion": false
       },
@@ -9439,7 +9439,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:42.329",
        "status": "finished"
       },
@@ -9529,7 +9529,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:44.768",
        "status": "finished"
       },
@@ -9711,7 +9711,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 6,
        "status": "finished"
       },
@@ -9741,7 +9741,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 2,
        "status": "finished"
       },
@@ -9979,7 +9979,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -10079,7 +10079,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 2,
        "champion": false
       },
@@ -10302,7 +10302,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 50.0,
        "champion": false
       },
@@ -10400,7 +10400,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:29.450",
        "status": "finished"
       },
@@ -10470,7 +10470,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:31.886",
        "status": "finished"
       },
@@ -10862,7 +10862,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10892,7 +10892,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -10934,7 +10934,7 @@
        "team": "Brabham-BMW",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -10970,7 +10970,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -11070,7 +11070,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 2,
        "champion": false
       },
@@ -11283,7 +11283,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 50.0,
        "champion": false
       },
@@ -11451,7 +11451,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:25.249",
        "status": "finished"
       },
@@ -11521,7 +11521,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:27.833",
        "status": "finished"
       },
@@ -11835,7 +11835,7 @@
        "team": "McLaren-TAG",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 19,
@@ -11853,7 +11853,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -11923,7 +11923,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       }
@@ -11971,7 +11971,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 48,
        "champion": false
       },
@@ -12061,7 +12061,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 2,
        "champion": false
       },
@@ -12274,7 +12274,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 50.0,
        "champion": false
       },
@@ -12412,7 +12412,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:24.916",
        "status": "finished"
       },
@@ -12532,7 +12532,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:28.024",
        "status": "finished"
       },
@@ -12694,7 +12694,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 3,
        "status": "finished"
       },
@@ -12744,7 +12744,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -12972,7 +12972,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 51,
        "champion": false
       },
@@ -13062,7 +13062,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 2,
        "champion": false
       },
@@ -13275,7 +13275,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 53.0,
        "champion": false
       },
@@ -13373,7 +13373,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:16.673",
        "status": "finished"
       },
@@ -13513,7 +13513,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:21.594",
        "status": "finished"
       },
@@ -13685,7 +13685,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 4,
        "status": "finished"
       },
@@ -13825,7 +13825,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -13917,7 +13917,7 @@
        "team": "Zakspeed",
        "team_nationality": "DE",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -13963,7 +13963,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 55,
        "champion": false
       },
@@ -14053,7 +14053,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 2,
        "champion": false
       },
@@ -14266,7 +14266,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 57.0,
        "champion": false
       },
@@ -14364,7 +14364,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:16.990",
        "status": "finished"
       },
@@ -14524,7 +14524,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:21.491",
        "status": "finished"
       },
@@ -14696,7 +14696,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 1,
        "status": "finished"
       },
@@ -14826,7 +14826,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 0,
        "status": "DNF"
       },
@@ -14944,7 +14944,7 @@
        "number": 12,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 55,
        "champion": false
       },
@@ -15034,7 +15034,7 @@
        "number": 11,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -15247,7 +15247,7 @@
       {
        "pos": 3,
        "constructor": "Lotus-Renault",
-       "nationality": "FR",
+       "nationality": "GB",
        "points": 58.0,
        "champion": false
       },
@@ -15365,7 +15365,7 @@
        "number": null,
        "nationality": "BR",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:18.906",
        "status": "finished"
       },
@@ -15475,7 +15475,7 @@
        "number": null,
        "nationality": "GB",
        "team": "Lotus-Renault",
-       "team_nationality": "FR",
+       "team_nationality": "GB",
        "time": "1:22.664",
        "status": "finished"
       },

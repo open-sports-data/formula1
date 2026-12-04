@@ -84,7 +84,7 @@
       },
       {
        "pos": 7,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -180,7 +180,7 @@
        "team": "Lola-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -252,7 +252,7 @@
       },
       {
        "pos": 7,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -452,16 +452,6 @@
       },
       {
        "pos": 27,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 28,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -471,7 +461,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -481,7 +471,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Lorenzo Bandini",
        "number": 46,
        "nationality": "IT",
@@ -491,7 +481,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -501,7 +491,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Ludovico Scarfiotti",
        "number": 4,
        "nationality": "IT",
@@ -511,7 +501,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -521,7 +511,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Maurice Trintignant",
        "number": 17,
        "nationality": "FR",
@@ -531,7 +521,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Mike Hailwood",
        "number": 20,
        "nationality": "GB",
@@ -541,7 +531,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -551,7 +541,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -561,7 +551,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -571,7 +561,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -581,7 +571,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -591,7 +581,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -601,7 +591,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -611,7 +601,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -621,7 +611,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -631,7 +621,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -641,7 +631,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -651,7 +641,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Tony Settember",
        "number": 24,
        "nationality": "US",
@@ -661,17 +651,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -755,7 +745,7 @@
       {
        "pos": 11,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -914,7 +904,7 @@
       },
       {
        "pos": 11,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -1036,7 +1026,7 @@
       },
       {
        "pos": 5,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 12,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -1274,7 +1264,7 @@
       },
       {
        "pos": 8,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -1474,16 +1464,6 @@
       },
       {
        "pos": 28,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 29,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -1493,7 +1473,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -1503,7 +1483,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Lorenzo Bandini",
        "number": 46,
        "nationality": "IT",
@@ -1513,7 +1493,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -1523,7 +1503,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Ludovico Scarfiotti",
        "number": 4,
        "nationality": "IT",
@@ -1533,7 +1513,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -1543,7 +1523,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Maurice Trintignant",
        "number": 17,
        "nationality": "FR",
@@ -1553,7 +1533,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Mike Hailwood",
        "number": 20,
        "nationality": "GB",
@@ -1563,7 +1543,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -1573,7 +1553,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -1583,7 +1563,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -1593,7 +1573,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -1603,7 +1583,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -1613,7 +1593,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -1623,7 +1603,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -1633,7 +1613,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -1643,7 +1623,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -1653,7 +1633,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -1663,7 +1643,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -1673,17 +1653,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -1781,7 +1761,7 @@
       {
        "pos": 13,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1946,7 +1926,7 @@
       },
       {
        "pos": 13,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 12,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -2138,7 +2118,7 @@
       },
       {
        "pos": 11,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 28,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -2316,7 +2296,7 @@
       },
       {
        "pos": 9,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -2516,16 +2496,6 @@
       },
       {
        "pos": 29,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 30,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -2535,7 +2505,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -2545,7 +2515,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Lorenzo Bandini",
        "number": 46,
        "nationality": "IT",
@@ -2555,7 +2525,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -2565,7 +2535,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -2575,7 +2545,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Maurice Trintignant",
        "number": 17,
        "nationality": "FR",
@@ -2585,7 +2555,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Mike Hailwood",
        "number": 20,
        "nationality": "GB",
@@ -2595,7 +2565,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -2605,7 +2575,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -2615,7 +2585,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -2625,7 +2595,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -2635,7 +2605,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -2645,7 +2615,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -2655,7 +2625,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -2665,7 +2635,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -2675,7 +2645,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -2685,7 +2655,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -2695,7 +2665,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -2705,17 +2675,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -2813,7 +2783,7 @@
       {
        "pos": 13,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2928,7 +2898,7 @@
       },
       {
        "pos": 8,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 28,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -3200,7 +3170,7 @@
       },
       {
        "pos": 15,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 44,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -3256,7 +3226,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 21,
@@ -3266,7 +3236,7 @@
        "team": "Lotus-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -3368,7 +3338,7 @@
       },
       {
        "pos": 10,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -3578,16 +3548,6 @@
       },
       {
        "pos": 31,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 32,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -3597,7 +3557,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -3607,7 +3567,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -3617,7 +3577,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -3627,7 +3587,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Mike Hailwood",
        "number": 20,
        "nationality": "GB",
@@ -3637,7 +3597,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -3647,7 +3607,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -3657,7 +3617,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -3667,7 +3627,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -3677,7 +3637,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -3687,7 +3647,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -3697,7 +3657,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -3707,7 +3667,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -3717,7 +3677,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -3727,7 +3687,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -3737,7 +3697,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -3747,17 +3707,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -3862,7 +3822,7 @@
       {
        "pos": 14,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -4000,7 +3960,7 @@
       },
       {
        "pos": 11,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 44,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -4262,7 +4222,7 @@
       },
       {
        "pos": 15,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 14,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -4450,7 +4410,7 @@
       },
       {
        "pos": 10,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -4670,16 +4630,6 @@
       },
       {
        "pos": 32,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -4689,7 +4639,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -4699,7 +4649,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -4709,7 +4659,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -4719,7 +4669,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -4729,7 +4679,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -4739,7 +4689,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -4749,7 +4699,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -4759,7 +4709,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -4769,7 +4719,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -4779,7 +4729,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -4789,7 +4739,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -4799,7 +4749,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -4809,7 +4759,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -4819,7 +4769,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -4829,17 +4779,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -4944,7 +4894,7 @@
       {
        "pos": 14,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5092,7 +5042,7 @@
       },
       {
        "pos": 12,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 14,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -5274,7 +5224,7 @@
       },
       {
        "pos": 6,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 16,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -5552,7 +5502,7 @@
       },
       {
        "pos": 11,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -5762,16 +5712,6 @@
       },
       {
        "pos": 32,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -5781,7 +5721,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -5791,7 +5731,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -5801,7 +5741,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -5811,7 +5751,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -5821,7 +5761,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -5831,7 +5771,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -5841,7 +5781,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -5851,7 +5791,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -5861,7 +5801,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -5871,7 +5811,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -5881,7 +5821,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -5891,7 +5831,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -5901,7 +5841,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -5911,7 +5851,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -5921,17 +5861,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -6036,7 +5976,7 @@
       {
        "pos": 14,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6184,7 +6124,7 @@
       },
       {
        "pos": 12,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 16,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -6326,7 +6266,7 @@
        "driver": "Kurt Kuhnke",
        "number": 27,
        "team": "Lotus-Borgward",
-       "team_nationality": "DE",
+       "team_nationality": "GB",
        "time": "11:23.5",
        "status": "finished"
       }
@@ -6404,7 +6344,7 @@
       },
       {
        "pos": 7,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 58,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -6550,7 +6490,7 @@
        "team": "Lola-Climax",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -6662,7 +6602,7 @@
       },
       {
        "pos": 11,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -6872,16 +6812,6 @@
       },
       {
        "pos": 32,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 33,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -6891,7 +6821,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -6901,7 +6831,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -6911,7 +6841,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -6921,7 +6851,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -6931,7 +6861,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -6941,7 +6871,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -6951,7 +6881,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -6961,7 +6891,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -6971,7 +6901,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -6981,7 +6911,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -6991,7 +6921,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -7001,7 +6931,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -7011,7 +6941,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -7021,7 +6951,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -7031,17 +6961,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -7146,7 +7076,7 @@
       {
        "pos": 14,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7284,7 +7214,7 @@
       },
       {
        "pos": 11,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 58,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -7438,7 +7368,7 @@
        "number": 62,
        "nationality": "IT",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:50.3",
        "status": "finished"
       },
@@ -7546,7 +7476,7 @@
       },
       {
        "pos": 8,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -7804,7 +7734,7 @@
       },
       {
        "pos": 12,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -8014,16 +7944,6 @@
       },
       {
        "pos": 33,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 0,
-       "champion": false
-      },
-      {
-       "pos": 34,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -8033,7 +7953,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -8043,7 +7963,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -8053,7 +7973,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -8063,7 +7983,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -8073,7 +7993,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -8083,7 +8003,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -8093,7 +8013,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -8103,7 +8023,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -8113,7 +8033,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -8123,7 +8043,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -8133,7 +8053,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -8143,7 +8063,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -8153,7 +8073,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -8163,17 +8083,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -8285,7 +8205,7 @@
       {
        "pos": 15,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -8425,7 +8345,7 @@
       },
       {
        "pos": 12,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -8701,7 +8621,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 18,
@@ -8843,6 +8763,16 @@
       },
       {
        "pos": 10,
+       "driver": "Joakim Bonnier",
+       "number": 11,
+       "nationality": "SE",
+       "team": "Cooper-Climax",
+       "team_nationality": "GB",
+       "points": 5,
+       "champion": false
+      },
+      {
+       "pos": 11,
        "driver": "Lorenzo Bandini",
        "number": 46,
        "nationality": "IT",
@@ -8852,22 +8782,12 @@
        "champion": false
       },
       {
-       "pos": 11,
+       "pos": 12,
        "driver": "Gerhard Mitter",
        "number": 34,
        "nationality": "DE",
        "team": "Porsche",
        "team_nationality": "DE",
-       "points": 3,
-       "champion": false
-      },
-      {
-       "pos": 12,
-       "driver": "Jo Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
        "points": 3,
        "champion": false
       },
@@ -8883,16 +8803,6 @@
       },
       {
        "pos": 14,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 2,
-       "champion": false
-      },
-      {
-       "pos": 15,
        "driver": "Carel Godin de Beaufort",
        "number": 29,
        "nationality": "NL",
@@ -8902,7 +8812,7 @@
        "champion": false
       },
       {
-       "pos": 16,
+       "pos": 15,
        "driver": "Jo Siffert",
        "number": 25,
        "nationality": "CH",
@@ -8912,7 +8822,7 @@
        "champion": false
       },
       {
-       "pos": 17,
+       "pos": 16,
        "driver": "Trevor Taylor",
        "number": 10,
        "nationality": "GB",
@@ -8922,7 +8832,7 @@
        "champion": false
       },
       {
-       "pos": 18,
+       "pos": 17,
        "driver": "Ludovico Scarfiotti",
        "number": 4,
        "nationality": "IT",
@@ -8932,7 +8842,7 @@
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "Chris Amon",
        "number": 15,
        "nationality": "NZ",
@@ -8942,7 +8852,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -8952,7 +8862,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Hap Sharp",
        "number": 22,
        "nationality": "US",
@@ -8962,7 +8872,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Maurice Trintignant",
        "number": 17,
        "nationality": "FR",
@@ -8972,7 +8882,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Mike Hailwood",
        "number": 20,
        "nationality": "GB",
@@ -8982,7 +8892,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Tony Settember",
        "number": 24,
        "nationality": "US",
@@ -8992,7 +8902,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "Bernard Collomb",
        "number": 28,
        "nationality": "FR",
@@ -9002,7 +8912,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Bob Anderson",
        "number": 22,
        "nationality": "GB",
@@ -9012,7 +8922,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Brausch Niemann",
        "number": 21,
        "nationality": "ZA",
@@ -9022,7 +8932,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "David Prophet",
        "number": 22,
        "nationality": "GB",
@@ -9032,7 +8942,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "Doug Serrurier",
        "number": 16,
        "nationality": "ZA",
@@ -9042,7 +8952,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Ernie Pieterse",
        "number": 7,
        "nationality": "ZA",
@@ -9052,7 +8962,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Giancarlo Baghetti",
        "number": 27,
        "nationality": "IT",
@@ -9062,7 +8972,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Ian Burgess",
        "number": 16,
        "nationality": "GB",
@@ -9072,7 +8982,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Ian Raby",
        "number": 26,
        "nationality": "GB",
@@ -9082,7 +8992,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -9092,7 +9002,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -9102,7 +9012,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -9112,7 +9022,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -9122,7 +9032,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -9132,7 +9042,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -9142,7 +9052,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -9152,7 +9062,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -9162,7 +9072,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -9172,7 +9082,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -9182,7 +9092,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -9192,7 +9102,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -9202,7 +9112,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -9212,7 +9122,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -9222,17 +9132,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -9344,7 +9254,7 @@
       {
        "pos": 15,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9655,7 +9565,7 @@
       },
       {
        "pos": 6,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 12,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -9719,7 +9629,7 @@
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -9811,7 +9721,7 @@
        "team": "Lotus-BRM",
        "team_nationality": "GB",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -9923,12 +9833,12 @@
       },
       {
        "pos": 11,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 11,
        "nationality": "SE",
        "team": "Cooper-Climax",
        "team_nationality": "GB",
-       "points": 4,
+       "points": 6,
        "champion": false
       },
       {
@@ -9953,16 +9863,6 @@
       },
       {
        "pos": 14,
-       "driver": "Joakim Bonnier",
-       "number": 11,
-       "nationality": "SE",
-       "team": "Cooper-Climax",
-       "team_nationality": "GB",
-       "points": 2,
-       "champion": false
-      },
-      {
-       "pos": 15,
        "driver": "Carel Godin de Beaufort",
        "number": 29,
        "nationality": "NL",
@@ -9972,7 +9872,7 @@
        "champion": false
       },
       {
-       "pos": 16,
+       "pos": 15,
        "driver": "Jo Siffert",
        "number": 25,
        "nationality": "CH",
@@ -9982,7 +9882,7 @@
        "champion": false
       },
       {
-       "pos": 17,
+       "pos": 16,
        "driver": "Trevor Taylor",
        "number": 10,
        "nationality": "GB",
@@ -9992,7 +9892,7 @@
        "champion": false
       },
       {
-       "pos": 18,
+       "pos": 17,
        "driver": "Ludovico Scarfiotti",
        "number": 4,
        "nationality": "IT",
@@ -10002,7 +9902,7 @@
        "champion": false
       },
       {
-       "pos": 19,
+       "pos": 18,
        "driver": "Chris Amon",
        "number": 15,
        "nationality": "NZ",
@@ -10012,7 +9912,7 @@
        "champion": false
       },
       {
-       "pos": 20,
+       "pos": 19,
        "driver": "Peter Broeker",
        "number": 21,
        "nationality": "CA",
@@ -10022,7 +9922,7 @@
        "champion": false
       },
       {
-       "pos": 21,
+       "pos": 20,
        "driver": "Hap Sharp",
        "number": 22,
        "nationality": "US",
@@ -10032,7 +9932,7 @@
        "champion": false
       },
       {
-       "pos": 22,
+       "pos": 21,
        "driver": "Maurice Trintignant",
        "number": 17,
        "nationality": "FR",
@@ -10042,7 +9942,7 @@
        "champion": false
       },
       {
-       "pos": 23,
+       "pos": 22,
        "driver": "Mike Hailwood",
        "number": 20,
        "nationality": "GB",
@@ -10052,7 +9952,7 @@
        "champion": false
       },
       {
-       "pos": 24,
+       "pos": 23,
        "driver": "Tony Settember",
        "number": 24,
        "nationality": "US",
@@ -10062,7 +9962,7 @@
        "champion": false
       },
       {
-       "pos": 25,
+       "pos": 24,
        "driver": "John Love",
        "number": 19,
        "nationality": null,
@@ -10072,7 +9972,7 @@
        "champion": false
       },
       {
-       "pos": 26,
+       "pos": 25,
        "driver": "Bernard Collomb",
        "number": 28,
        "nationality": "FR",
@@ -10082,7 +9982,7 @@
        "champion": false
       },
       {
-       "pos": 27,
+       "pos": 26,
        "driver": "Bob Anderson",
        "number": 22,
        "nationality": "GB",
@@ -10092,7 +9992,7 @@
        "champion": false
       },
       {
-       "pos": 28,
+       "pos": 27,
        "driver": "Brausch Niemann",
        "number": 21,
        "nationality": "ZA",
@@ -10102,7 +10002,7 @@
        "champion": false
       },
       {
-       "pos": 29,
+       "pos": 28,
        "driver": "David Prophet",
        "number": 22,
        "nationality": "GB",
@@ -10112,7 +10012,7 @@
        "champion": false
       },
       {
-       "pos": 30,
+       "pos": 29,
        "driver": "Doug Serrurier",
        "number": 16,
        "nationality": "ZA",
@@ -10122,7 +10022,7 @@
        "champion": false
       },
       {
-       "pos": 31,
+       "pos": 30,
        "driver": "Ernie Pieterse",
        "number": 7,
        "nationality": "ZA",
@@ -10132,7 +10032,7 @@
        "champion": false
       },
       {
-       "pos": 32,
+       "pos": 31,
        "driver": "Giancarlo Baghetti",
        "number": 27,
        "nationality": "IT",
@@ -10142,7 +10042,7 @@
        "champion": false
       },
       {
-       "pos": 33,
+       "pos": 32,
        "driver": "Ian Burgess",
        "number": 16,
        "nationality": "GB",
@@ -10152,7 +10052,7 @@
        "champion": false
       },
       {
-       "pos": 34,
+       "pos": 33,
        "driver": "Ian Raby",
        "number": 26,
        "nationality": "GB",
@@ -10162,7 +10062,7 @@
        "champion": false
       },
       {
-       "pos": 35,
+       "pos": 34,
        "driver": "John Campbell-Jones",
        "number": 24,
        "nationality": "GB",
@@ -10172,7 +10072,7 @@
        "champion": false
       },
       {
-       "pos": 36,
+       "pos": 35,
        "driver": "Lucien Bianchi",
        "number": 22,
        "nationality": "BE",
@@ -10182,7 +10082,7 @@
        "champion": false
       },
       {
-       "pos": 37,
+       "pos": 36,
        "driver": "Masten Gregory",
        "number": 48,
        "nationality": "US",
@@ -10192,7 +10092,7 @@
        "champion": false
       },
       {
-       "pos": 38,
+       "pos": 37,
        "driver": "Mike Spence",
        "number": 6,
        "nationality": "GB",
@@ -10202,7 +10102,7 @@
        "champion": false
       },
       {
-       "pos": 39,
+       "pos": 38,
        "driver": "Moisés Solana",
        "number": 13,
        "nationality": "MX",
@@ -10212,7 +10112,7 @@
        "champion": false
       },
       {
-       "pos": 40,
+       "pos": 39,
        "driver": "Mário de Araújo Cabral",
        "number": 22,
        "nationality": "PT",
@@ -10222,7 +10122,7 @@
        "champion": false
       },
       {
-       "pos": 41,
+       "pos": 40,
        "driver": "Paddy Driver",
        "number": 15,
        "nationality": "ZA",
@@ -10232,7 +10132,7 @@
        "champion": false
       },
       {
-       "pos": 42,
+       "pos": 41,
        "driver": "Pedro Rodríguez",
        "number": 10,
        "nationality": "MX",
@@ -10242,7 +10142,7 @@
        "champion": false
       },
       {
-       "pos": 43,
+       "pos": 42,
        "driver": "Peter Arundell",
        "number": 22,
        "nationality": "GB",
@@ -10252,7 +10152,7 @@
        "champion": false
       },
       {
-       "pos": 44,
+       "pos": 43,
        "driver": "Peter de Klerk",
        "number": 18,
        "nationality": "ZA",
@@ -10262,7 +10162,7 @@
        "champion": false
       },
       {
-       "pos": 45,
+       "pos": 44,
        "driver": "Phil Hill",
        "number": 26,
        "nationality": "US",
@@ -10272,7 +10172,7 @@
        "champion": false
       },
       {
-       "pos": 46,
+       "pos": 45,
        "driver": "Rodger Ward",
        "number": 18,
        "nationality": "US",
@@ -10282,7 +10182,7 @@
        "champion": false
       },
       {
-       "pos": 47,
+       "pos": 46,
        "driver": "Sam Tingle",
        "number": 20,
        "nationality": null,
@@ -10292,17 +10192,17 @@
        "champion": false
       },
       {
-       "pos": 48,
+       "pos": 47,
        "driver": "Trevor Blokdyk",
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
       {
-       "pos": 49,
+       "pos": 48,
        "driver": "Willy Mairesse",
        "number": 20,
        "nationality": "BE",
@@ -10414,7 +10314,7 @@
       {
        "pos": 15,
        "constructor": "Cooper-Maserati",
-       "nationality": "IT",
+       "nationality": "GB",
        "points": 0.0,
        "champion": false
       },
@@ -10545,7 +10445,7 @@
       },
       {
        "pos": 11,
-       "driver": "Jo Bonnier",
+       "driver": "Joakim Bonnier",
        "number": 12,
        "nationality": "SE",
        "team": "Cooper-Climax",
@@ -10627,7 +10527,7 @@
        "number": 23,
        "nationality": "ZA",
        "team": "Cooper-Maserati",
-       "team_nationality": "IT",
+       "team_nationality": "GB",
        "time": "1:41.7",
        "status": "finished"
       },

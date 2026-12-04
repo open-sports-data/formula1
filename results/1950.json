@@ -573,7 +573,7 @@
        "number": 12,
        "nationality": null,
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -643,7 +643,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -853,7 +853,7 @@
        "number": 2,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -1013,7 +1013,7 @@
        "number": 21,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -1590,7 +1590,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       },
       {
        "pos": 21,
@@ -1600,7 +1600,7 @@
        "team": "Maserati",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -1986,7 +1986,7 @@
        "number": 12,
        "nationality": null,
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -2056,7 +2056,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -2216,7 +2216,7 @@
        "number": 2,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -2366,7 +2366,7 @@
        "number": 21,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -2881,7 +2881,7 @@
        "number": 2,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "status": "finished"
       },
@@ -2971,7 +2971,7 @@
        "number": 21,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "status": "finished"
       },
@@ -3021,7 +3021,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "status": "DNF"
       },
@@ -3031,7 +3031,7 @@
        "number": 12,
        "nationality": null,
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "status": "DNF"
       },
@@ -3594,7 +3594,7 @@
        "number": 12,
        "nationality": null,
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -3654,7 +3654,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -3774,7 +3774,7 @@
        "number": 2,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -3894,7 +3894,7 @@
        "number": 21,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -5051,7 +5051,7 @@
        "number": 12,
        "nationality": null,
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -5101,7 +5101,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -5221,7 +5221,7 @@
        "number": 2,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -5321,7 +5321,7 @@
        "number": 21,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -6353,7 +6353,7 @@
        "number": 12,
        "nationality": null,
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -6393,7 +6393,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -6513,7 +6513,7 @@
        "number": 2,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -6593,7 +6593,7 @@
        "number": 21,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -7079,7 +7079,7 @@
        "team": "Talbot-Lago-Talbot",
        "team_nationality": "FR",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 20,
@@ -7089,7 +7089,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       },
       {
        "pos": 21,
@@ -7099,7 +7099,7 @@
        "team": "Ferrari",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -7655,7 +7655,7 @@
        "number": 12,
        "nationality": null,
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -7695,7 +7695,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -7815,7 +7815,7 @@
        "number": 2,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -7875,7 +7875,7 @@
        "number": 21,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -8522,7 +8522,7 @@
        "team": "Milano-Speluzzi",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -9078,7 +9078,7 @@
        "number": 12,
        "nationality": null,
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -9118,7 +9118,7 @@
        "number": 12,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },
@@ -9238,7 +9238,7 @@
        "number": 2,
        "nationality": "US",
        "team": "Marchese-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "GB",
        "points": 0,
        "champion": false
       },
@@ -9298,7 +9298,7 @@
        "number": 21,
        "nationality": "US",
        "team": "Maserati-Offenhauser",
-       "team_nationality": "US",
+       "team_nationality": "IT",
        "points": 0,
        "champion": false
       },

@@ -196,7 +196,7 @@
        "team": "McLaren-Honda",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 18,
@@ -286,7 +286,7 @@
        "team": "EuroBrun-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -2438,7 +2438,7 @@
        "team": "AGS-Ford",
        "team_nationality": "FR",
        "points": 0,
-       "status": "DNF"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -5661,7 +5661,7 @@
        "team": "March-Judd",
        "team_nationality": "GB",
        "points": 0,
-       "status": "finished"
+       "status": "DNS"
       }
      ],
      "fastest_lap": {
@@ -10896,7 +10896,7 @@
        "team": "Benetton-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 15,
@@ -10906,7 +10906,7 @@
        "team": "Benetton-Ford",
        "team_nationality": "IT",
        "points": 0,
-       "status": "finished"
+       "status": "DSQ"
       },
       {
        "pos": 16,
