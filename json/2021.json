@@ -7,7 +7,7 @@
       "round": 1,
       "grand_prix": "Bahrain Grand Prix",
       "circuit": "Bahrain International Circuit",
-      "location": "",
+      "location": "Sakhir",
       "sprint": false,
       "sessions": [
         {
@@ -52,7 +52,7 @@
       "round": 2,
       "grand_prix": "Emilia Romagna Grand Prix",
       "circuit": "Autodromo Enzo e Dino Ferrari",
-      "location": "",
+      "location": "Imola",
       "sprint": false,
       "sessions": [
         {
@@ -97,7 +97,7 @@
       "round": 3,
       "grand_prix": "Portuguese Grand Prix",
       "circuit": "Autódromo Internacional do Algarve",
-      "location": "",
+      "location": "Portimão",
       "sprint": false,
       "sessions": [
         {
@@ -142,7 +142,7 @@
       "round": 4,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuit de Barcelona-Catalunya",
-      "location": "",
+      "location": "Montmeló",
       "sprint": false,
       "sessions": [
         {
@@ -187,7 +187,7 @@
       "round": 5,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "",
+      "location": "Monte Carlo",
       "sprint": false,
       "sessions": [
         {
@@ -232,7 +232,7 @@
       "round": 6,
       "grand_prix": "Azerbaijan Grand Prix",
       "circuit": "Baku City Circuit",
-      "location": "",
+      "location": "Baku",
       "sprint": false,
       "sessions": [
         {
@@ -277,7 +277,7 @@
       "round": 7,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "",
+      "location": "Le Castellet",
       "sprint": false,
       "sessions": [
         {
@@ -322,7 +322,7 @@
       "round": 8,
       "grand_prix": "Styrian Grand Prix",
       "circuit": "Red Bull Ring",
-      "location": "",
+      "location": "Spielberg",
       "sprint": false,
       "sessions": [
         {
@@ -367,7 +367,7 @@
       "round": 9,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Red Bull Ring",
-      "location": "",
+      "location": "Spielberg",
       "sprint": false,
       "sessions": [
         {
@@ -412,8 +412,8 @@
       "round": 10,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "",
-      "sprint": false,
+      "location": "Silverstone",
+      "sprint": true,
       "sessions": [
         {
           "session": "FP1",
@@ -463,7 +463,7 @@
       "round": 11,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "",
+      "location": "Mogyoród",
       "sprint": false,
       "sessions": [
         {
@@ -508,7 +508,7 @@
       "round": 12,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "",
+      "location": "Stavelot",
       "sprint": false,
       "sessions": [
         {
@@ -553,7 +553,7 @@
       "round": 13,
       "grand_prix": "Dutch Grand Prix",
       "circuit": "CM.com Circuit Zandvoort",
-      "location": "",
+      "location": "Zandvoort",
       "sprint": false,
       "sessions": [
         {
@@ -598,8 +598,8 @@
       "round": 14,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "",
-      "sprint": false,
+      "location": "Monza",
+      "sprint": true,
       "sessions": [
         {
           "session": "FP1",
@@ -643,7 +643,7 @@
       "round": 15,
       "grand_prix": "Russian Grand Prix",
       "circuit": "Sochi Autodrom",
-      "location": "",
+      "location": "Sochi",
       "sprint": false,
       "sessions": [
         {
@@ -688,7 +688,7 @@
       "round": 16,
       "grand_prix": "Turkish Grand Prix",
       "circuit": "Istanbul Park",
-      "location": "",
+      "location": "Tuzla",
       "sprint": false,
       "sessions": [
         {
@@ -733,7 +733,7 @@
       "round": 17,
       "grand_prix": "United States Grand Prix",
       "circuit": "Circuit of the Americas",
-      "location": "",
+      "location": "Austin, Texas",
       "sprint": false,
       "sessions": [
         {
@@ -778,7 +778,7 @@
       "round": 18,
       "grand_prix": "Mexico City Grand Prix",
       "circuit": "Autódromo Hermanos Rodríguez",
-      "location": "",
+      "location": "Mexico City",
       "sprint": false,
       "sessions": [
         {
@@ -823,8 +823,8 @@
       "round": 19,
       "grand_prix": "São Paulo Grand Prix",
       "circuit": "Autódromo José Carlos Pace",
-      "location": "",
-      "sprint": false,
+      "location": "São Paulo",
+      "sprint": true,
       "sessions": [
         {
           "session": "FP1",
@@ -868,7 +868,7 @@
       "round": 20,
       "grand_prix": "Qatar Grand Prix",
       "circuit": "Lusail International Circuit",
-      "location": "",
+      "location": "Lusail",
       "sprint": false,
       "sessions": [
         {
@@ -913,7 +913,7 @@
       "round": 21,
       "grand_prix": "Saudi Arabian Grand Prix",
       "circuit": "Jeddah Corniche Circuit",
-      "location": "",
+      "location": "Jeddah",
       "sprint": false,
       "sessions": [
         {
@@ -958,7 +958,7 @@
       "round": 22,
       "grand_prix": "Abu Dhabi Grand Prix",
       "circuit": "Yas Marina Circuit",
-      "location": "",
+      "location": "Abu Dhabi",
       "sprint": false,
       "sessions": [
         {

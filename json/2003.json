@@ -7,7 +7,7 @@
       "round": 1,
       "grand_prix": "Australian Grand Prix",
       "circuit": "Albert Park Circuit",
-      "location": "",
+      "location": "Melbourne",
       "sprint": false,
       "sessions": [
         {
@@ -29,7 +29,7 @@
       "round": 2,
       "grand_prix": "Malaysian Grand Prix",
       "circuit": "Sepang International Circuit",
-      "location": "",
+      "location": "Kuala Lumpur",
       "sprint": false,
       "sessions": [
         {
@@ -51,7 +51,7 @@
       "round": 3,
       "grand_prix": "Brazilian Grand Prix",
       "circuit": "Autódromo José Carlos Pace",
-      "location": "",
+      "location": "São Paulo",
       "sprint": false,
       "sessions": [
         {
@@ -73,7 +73,7 @@
       "round": 4,
       "grand_prix": "San Marino Grand Prix",
       "circuit": "Autodromo Enzo e Dino Ferrari",
-      "location": "",
+      "location": "Imola",
       "sprint": false,
       "sessions": [
         {
@@ -95,7 +95,7 @@
       "round": 5,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Circuit de Catalunya",
-      "location": "",
+      "location": "Montmeló",
       "sprint": false,
       "sessions": [
         {
@@ -117,7 +117,7 @@
       "round": 6,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "A1-Ring",
-      "location": "",
+      "location": "Spielberg",
       "sprint": false,
       "sessions": [
         {
@@ -139,7 +139,7 @@
       "round": 7,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "",
+      "location": "Monte Carlo",
       "sprint": false,
       "sessions": [
         {
@@ -161,7 +161,7 @@
       "round": 8,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Circuit Gilles Villeneuve",
-      "location": "",
+      "location": "Montreal",
       "sprint": false,
       "sessions": [
         {
@@ -183,7 +183,7 @@
       "round": 9,
       "grand_prix": "European Grand Prix",
       "circuit": "Nürburgring",
-      "location": "",
+      "location": "Nürburg",
       "sprint": false,
       "sessions": [
         {
@@ -205,7 +205,7 @@
       "round": 10,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit de Nevers Magny-Cours",
-      "location": "",
+      "location": "Magny-Cours",
       "sprint": false,
       "sessions": [
         {
@@ -227,7 +227,7 @@
       "round": 11,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "",
+      "location": "Silverstone",
       "sprint": false,
       "sessions": [
         {
@@ -249,7 +249,7 @@
       "round": 12,
       "grand_prix": "German Grand Prix",
       "circuit": "Hockenheimring",
-      "location": "",
+      "location": "Hockenheim",
       "sprint": false,
       "sessions": [
         {
@@ -271,7 +271,7 @@
       "round": 13,
       "grand_prix": "Hungarian Grand Prix",
       "circuit": "Hungaroring",
-      "location": "",
+      "location": "Mogyoród",
       "sprint": false,
       "sessions": [
         {
@@ -293,7 +293,7 @@
       "round": 14,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "",
+      "location": "Monza",
       "sprint": false,
       "sessions": [
         {
@@ -315,7 +315,7 @@
       "round": 15,
       "grand_prix": "United States Grand Prix",
       "circuit": "Indianapolis Motor Speedway",
-      "location": "",
+      "location": "Speedway",
       "sprint": false,
       "sessions": [
         {
@@ -337,7 +337,7 @@
       "round": 16,
       "grand_prix": "Japanese Grand Prix",
       "circuit": "Suzuka International Racing Course",
-      "location": "",
+      "location": "Suzuka",
       "sprint": false,
       "sessions": [
         {

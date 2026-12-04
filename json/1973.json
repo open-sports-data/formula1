@@ -7,7 +7,7 @@
       "round": 1,
       "grand_prix": "Argentine Grand Prix",
       "circuit": "Autódromo de Buenos Aires",
-      "location": "",
+      "location": "Buenos Aires",
       "sprint": false,
       "sessions": [
         {
@@ -29,7 +29,7 @@
       "round": 2,
       "grand_prix": "Brazilian Grand Prix",
       "circuit": "Autódromo de Interlagos",
-      "location": "",
+      "location": "São Paulo",
       "sprint": false,
       "sessions": [
         {
@@ -51,7 +51,7 @@
       "round": 3,
       "grand_prix": "South African Grand Prix",
       "circuit": "Kyalami Grand Prix Circuit",
-      "location": "",
+      "location": "Midrand",
       "sprint": false,
       "sessions": [
         {
@@ -73,7 +73,7 @@
       "round": 4,
       "grand_prix": "Spanish Grand Prix",
       "circuit": "Montjuïc Circuit",
-      "location": "",
+      "location": "Barcelona",
       "sprint": false,
       "sessions": [
         {
@@ -95,7 +95,7 @@
       "round": 5,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit Zolder",
-      "location": "",
+      "location": "Heusden-Zolder",
       "sprint": false,
       "sessions": [
         {
@@ -117,7 +117,7 @@
       "round": 6,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "",
+      "location": "Monte Carlo",
       "sprint": false,
       "sessions": [
         {
@@ -139,7 +139,7 @@
       "round": 7,
       "grand_prix": "Swedish Grand Prix",
       "circuit": "Scandinavian Raceway",
-      "location": "",
+      "location": "Anderstorp",
       "sprint": false,
       "sessions": [
         {
@@ -161,7 +161,7 @@
       "round": 8,
       "grand_prix": "French Grand Prix",
       "circuit": "Circuit Paul Ricard",
-      "location": "",
+      "location": "Le Castellet",
       "sprint": false,
       "sessions": [
         {
@@ -183,7 +183,7 @@
       "round": 9,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "",
+      "location": "Silverstone",
       "sprint": false,
       "sessions": [
         {
@@ -205,7 +205,7 @@
       "round": 10,
       "grand_prix": "Dutch Grand Prix",
       "circuit": "Circuit van Zandvoort",
-      "location": "",
+      "location": "Zandvoort",
       "sprint": false,
       "sessions": [
         {
@@ -227,7 +227,7 @@
       "round": 11,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "",
+      "location": "Nürburg",
       "sprint": false,
       "sessions": [
         {
@@ -249,7 +249,7 @@
       "round": 12,
       "grand_prix": "Austrian Grand Prix",
       "circuit": "Österreichring",
-      "location": "",
+      "location": "Spielberg",
       "sprint": false,
       "sessions": [
         {
@@ -271,7 +271,7 @@
       "round": 13,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo Nazionale di Monza",
-      "location": "",
+      "location": "Monza",
       "sprint": false,
       "sessions": [
         {
@@ -293,7 +293,7 @@
       "round": 14,
       "grand_prix": "Canadian Grand Prix",
       "circuit": "Mosport Park",
-      "location": "",
+      "location": "Bowmanville",
       "sprint": false,
       "sessions": [
         {
@@ -315,7 +315,7 @@
       "round": 15,
       "grand_prix": "United States Grand Prix",
       "circuit": "Watkins Glen Grand Prix Race Course",
-      "location": "",
+      "location": "New York",
       "sprint": false,
       "sessions": [
         {

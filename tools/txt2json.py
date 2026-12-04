@@ -49,16 +49,23 @@ def parse_season(path, year):
                 n = int(parts[0].split()[1])
                 gp = parts[1]
                 circuit = parts[2]
-                if len(parts) == 5:
-                    location, sprint = parts[3], parts[4]
-                else:
-                    location, sprint = "", parts[3]
+                # The parts after the circuit are labelled
+                # ("Sprint: yes|no", "Country: XX", "Official: ...")
+                # except the city, which is the first unlabelled part.
+                # Parse by label, not by position, so the header works
+                # with any number of parts (5-part legacy format and
+                # 7-part format with Country:/Official: alike).
+                location, sprint = "", "no"
                 country, official = "", gp
-                for p in parts[5:]:
-                    if p.startswith("Country:"):
+                for p in parts[3:]:
+                    if p.startswith("Sprint:"):
+                        sprint = p[len("Sprint:"):].strip()
+                    elif p.startswith("Country:"):
                         country = p[len("Country:"):].strip()
                     elif p.startswith("Official:"):
                         official = p[len("Official:"):].strip()
+                    elif not location:
+                        location = p
                 cur = {"round": n, "grand_prix": gp, "circuit": circuit,
                        "location": location,
                        "sprint": sprint.strip().lower().endswith("yes"),

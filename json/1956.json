@@ -7,7 +7,7 @@
       "round": 1,
       "grand_prix": "Argentine Grand Prix",
       "circuit": "Autódromo Oscar Alfredo Gálvez",
-      "location": "",
+      "location": "Buenos Aires",
       "sprint": false,
       "sessions": [
         {
@@ -29,7 +29,7 @@
       "round": 2,
       "grand_prix": "Monaco Grand Prix",
       "circuit": "Circuit de Monaco",
-      "location": "",
+      "location": "Monte Carlo",
       "sprint": false,
       "sessions": [
         {
@@ -51,7 +51,7 @@
       "round": 3,
       "grand_prix": "Indianapolis 500",
       "circuit": "Indianapolis Motor Speedway",
-      "location": "",
+      "location": "Speedway",
       "sprint": false,
       "sessions": [
         {
@@ -73,7 +73,7 @@
       "round": 4,
       "grand_prix": "Belgian Grand Prix",
       "circuit": "Circuit de Spa-Francorchamps",
-      "location": "",
+      "location": "Stavelot",
       "sprint": false,
       "sessions": [
         {
@@ -95,7 +95,7 @@
       "round": 5,
       "grand_prix": "French Grand Prix",
       "circuit": "Reims-Gueux",
-      "location": "",
+      "location": "Gueux",
       "sprint": false,
       "sessions": [
         {
@@ -117,7 +117,7 @@
       "round": 6,
       "grand_prix": "British Grand Prix",
       "circuit": "Silverstone Circuit",
-      "location": "",
+      "location": "Silverstone",
       "sprint": false,
       "sessions": [
         {
@@ -139,7 +139,7 @@
       "round": 7,
       "grand_prix": "German Grand Prix",
       "circuit": "Nürburgring",
-      "location": "",
+      "location": "Nürburg",
       "sprint": false,
       "sessions": [
         {
@@ -161,7 +161,7 @@
       "round": 8,
       "grand_prix": "Italian Grand Prix",
       "circuit": "Autodromo di Monza",
-      "location": "",
+      "location": "Monza",
       "sprint": false,
       "sessions": [
         {
