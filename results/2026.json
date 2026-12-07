@@ -22188,7 +22188,793 @@
    "grand_prix": "Abu Dhabi Grand Prix",
    "date": "2026-12-06",
    "article": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
-   "sessions": {}
+   "sessions": {
+    "RACE": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Max Verstappen",
+       "number": 3,
+       "nationality": "NL",
+       "team": "Red Bull Racing-Red Bull Ford",
+       "team_nationality": "AT",
+       "points": 25,
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Oscar Piastri",
+       "number": 81,
+       "nationality": "AU",
+       "team": "McLaren-Mercedes",
+       "team_nationality": "GB",
+       "points": 18,
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "Kimi Antonelli",
+       "number": 12,
+       "nationality": "IT",
+       "team": "Mercedes",
+       "team_nationality": "DE",
+       "points": 15,
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "George Russell",
+       "number": 63,
+       "nationality": "GB",
+       "team": "Mercedes",
+       "team_nationality": "DE",
+       "points": 12,
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Lando Norris",
+       "number": 1,
+       "nationality": "GB",
+       "team": "McLaren-Mercedes",
+       "team_nationality": "GB",
+       "points": 10,
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Lewis Hamilton",
+       "number": 44,
+       "nationality": "GB",
+       "team": "Ferrari",
+       "team_nationality": "IT",
+       "points": 8,
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Charles Leclerc",
+       "number": 16,
+       "nationality": "MC",
+       "team": "Ferrari",
+       "team_nationality": "IT",
+       "points": 6,
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Isack Hadjar",
+       "number": 6,
+       "nationality": "FR",
+       "team": "Red Bull Racing-Red Bull Ford",
+       "team_nationality": "AT",
+       "points": 4,
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Pierre Gasly",
+       "number": 10,
+       "nationality": "FR",
+       "team": "Alpine-Mercedes",
+       "team_nationality": "FR",
+       "points": 2,
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Oliver Bearman",
+       "number": 87,
+       "nationality": "GB",
+       "team": "Haas-Ferrari",
+       "team_nationality": "US",
+       "points": 1,
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Franco Colapinto",
+       "number": 43,
+       "nationality": "AR",
+       "team": "Alpine-Mercedes",
+       "team_nationality": "FR",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Nico Hülkenberg",
+       "number": 27,
+       "nationality": "DE",
+       "team": "Audi",
+       "team_nationality": "DE",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Liam Lawson",
+       "number": 30,
+       "nationality": "NZ",
+       "team": "Racing Bulls-Red Bull Ford",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Carlos Sainz Jr.",
+       "number": 55,
+       "nationality": "ES",
+       "team": "Atlassian Williams-Mercedes",
+       "team_nationality": "GB",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Rafael Câmara",
+       "number": 51,
+       "nationality": "BR",
+       "team": "Haas-Ferrari",
+       "team_nationality": "US",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Fernando Alonso",
+       "number": 14,
+       "nationality": "ES",
+       "team": "Aston Martin Aramco-Honda",
+       "team_nationality": "GB",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 17,
+       "driver": "Alexander Albon",
+       "number": 23,
+       "nationality": "TH",
+       "team": "Atlassian Williams-Mercedes",
+       "team_nationality": "GB",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 18,
+       "driver": "Lance Stroll",
+       "number": 18,
+       "nationality": "CA",
+       "team": "Aston Martin Aramco-Honda",
+       "team_nationality": "GB",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 19,
+       "driver": "Sergio Pérez",
+       "number": 11,
+       "nationality": "MX",
+       "team": "Cadillac-Ferrari",
+       "team_nationality": "US",
+       "points": 0,
+       "status": "finished"
+      },
+      {
+       "pos": 20,
+       "driver": "Gabriel Bortoleto",
+       "number": 5,
+       "nationality": "BR",
+       "team": "Audi",
+       "team_nationality": "DE",
+       "points": 0,
+       "status": "DNF"
+      },
+      {
+       "pos": 21,
+       "driver": "Valtteri Bottas",
+       "number": 77,
+       "nationality": "FI",
+       "team": "Cadillac-Ferrari",
+       "team_nationality": "US",
+       "points": 0,
+       "status": "DNF"
+      },
+      {
+       "pos": 22,
+       "driver": "Arvid Lindblad",
+       "number": 41,
+       "nationality": "GB",
+       "team": "Racing Bulls-Red Bull Ford",
+       "team_nationality": "IT",
+       "points": 0,
+       "status": "DNF"
+      }
+     ],
+     "fastest_lap": {
+      "driver": "Max Verstappen",
+      "time": "1:27.335",
+      "point": null,
+      "point_note": null
+     },
+     "standings_drivers": [
+      {
+       "pos": 1,
+       "driver": "Kimi Antonelli",
+       "number": 12,
+       "nationality": "IT",
+       "team": "Mercedes",
+       "team_nationality": "DE",
+       "points": 442,
+       "champion": true
+      },
+      {
+       "pos": 2,
+       "driver": "Max Verstappen",
+       "number": 3,
+       "nationality": "NL",
+       "team": "Red Bull Racing-Red Bull Ford",
+       "team_nationality": "AT",
+       "points": 341,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "driver": "George Russell",
+       "number": 63,
+       "nationality": "GB",
+       "team": "Mercedes",
+       "team_nationality": "DE",
+       "points": 294,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "driver": "Lando Norris",
+       "number": 1,
+       "nationality": "GB",
+       "team": "McLaren-Mercedes",
+       "team_nationality": "GB",
+       "points": 284,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "driver": "Lewis Hamilton",
+       "number": 44,
+       "nationality": "GB",
+       "team": "Ferrari",
+       "team_nationality": "IT",
+       "points": 283,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "driver": "Charles Leclerc",
+       "number": 16,
+       "nationality": "MC",
+       "team": "Ferrari",
+       "team_nationality": "IT",
+       "points": 262,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "driver": "Oscar Piastri",
+       "number": 81,
+       "nationality": "AU",
+       "team": "McLaren-Mercedes",
+       "team_nationality": "GB",
+       "points": 200,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "driver": "Isack Hadjar",
+       "number": 6,
+       "nationality": "FR",
+       "team": "Red Bull Racing-Red Bull Ford",
+       "team_nationality": "AT",
+       "points": 130,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "driver": "Liam Lawson",
+       "number": 30,
+       "nationality": "NZ",
+       "team": "Racing Bulls-Red Bull Ford",
+       "team_nationality": "IT",
+       "points": 91,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "driver": "Pierre Gasly",
+       "number": 10,
+       "nationality": "FR",
+       "team": "Alpine-Mercedes",
+       "team_nationality": "FR",
+       "points": 54,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "driver": "Arvid Lindblad",
+       "number": 41,
+       "nationality": "GB",
+       "team": "Racing Bulls-Red Bull Ford",
+       "team_nationality": "IT",
+       "points": 38,
+       "champion": false
+      },
+      {
+       "pos": 12,
+       "driver": "Franco Colapinto",
+       "number": 43,
+       "nationality": "AR",
+       "team": "Alpine-Mercedes",
+       "team_nationality": "FR",
+       "points": 35,
+       "champion": false
+      },
+      {
+       "pos": 13,
+       "driver": "Oliver Bearman",
+       "number": 87,
+       "nationality": "GB",
+       "team": "Haas-Ferrari",
+       "team_nationality": "US",
+       "points": 24,
+       "champion": false
+      },
+      {
+       "pos": 14,
+       "driver": "Gabriel Bortoleto",
+       "number": 5,
+       "nationality": "BR",
+       "team": "Audi",
+       "team_nationality": "DE",
+       "points": 15,
+       "champion": false
+      },
+      {
+       "pos": 15,
+       "driver": "Nico Hülkenberg",
+       "number": 27,
+       "nationality": "DE",
+       "team": "Audi",
+       "team_nationality": "DE",
+       "points": 14,
+       "champion": false
+      },
+      {
+       "pos": 16,
+       "driver": "Carlos Sainz Jr.",
+       "number": 55,
+       "nationality": "ES",
+       "team": "Atlassian Williams-Mercedes",
+       "team_nationality": "GB",
+       "points": 11,
+       "champion": false
+      },
+      {
+       "pos": 17,
+       "driver": "Esteban Ocon",
+       "number": 31,
+       "nationality": "FR",
+       "team": "Haas-Ferrari",
+       "team_nationality": "US",
+       "points": 7,
+       "champion": false
+      },
+      {
+       "pos": 18,
+       "driver": "Fernando Alonso",
+       "number": 14,
+       "nationality": "ES",
+       "team": "Aston Martin Aramco-Honda",
+       "team_nationality": "GB",
+       "points": 7,
+       "champion": false
+      },
+      {
+       "pos": 19,
+       "driver": "Alexander Albon",
+       "number": 23,
+       "nationality": "TH",
+       "team": "Atlassian Williams-Mercedes",
+       "team_nationality": "GB",
+       "points": 5,
+       "champion": false
+      },
+      {
+       "pos": 20,
+       "driver": "Yuki Tsunoda",
+       "number": 22,
+       "nationality": "JP",
+       "team": "Racing Bulls-Red Bull Ford",
+       "team_nationality": "IT",
+       "points": 1,
+       "champion": false
+      },
+      {
+       "pos": 21,
+       "driver": "Ryo Hirakawa",
+       "number": 50,
+       "nationality": "JP",
+       "team": "Haas-Ferrari",
+       "team_nationality": "US",
+       "points": 1,
+       "champion": false
+      },
+      {
+       "pos": 22,
+       "driver": "Lance Stroll",
+       "number": 18,
+       "nationality": "CA",
+       "team": "Aston Martin Aramco-Honda",
+       "team_nationality": "GB",
+       "points": 0,
+       "champion": false
+      },
+      {
+       "pos": 23,
+       "driver": "Rafael Câmara",
+       "number": 51,
+       "nationality": "BR",
+       "team": "Haas-Ferrari",
+       "team_nationality": "US",
+       "points": 0,
+       "champion": false
+      },
+      {
+       "pos": 24,
+       "driver": "Sergio Pérez",
+       "number": 11,
+       "nationality": "MX",
+       "team": "Cadillac-Ferrari",
+       "team_nationality": "US",
+       "points": 0,
+       "champion": false
+      },
+      {
+       "pos": 25,
+       "driver": "Valtteri Bottas",
+       "number": 77,
+       "nationality": "FI",
+       "team": "Cadillac-Ferrari",
+       "team_nationality": "US",
+       "points": 0,
+       "champion": false
+      }
+     ],
+     "standings_constructors": [
+      {
+       "pos": 1,
+       "constructor": "Mercedes",
+       "nationality": "DE",
+       "points": 736.0,
+       "champion": true
+      },
+      {
+       "pos": 2,
+       "constructor": "Ferrari",
+       "nationality": "IT",
+       "points": 545.0,
+       "champion": false
+      },
+      {
+       "pos": 3,
+       "constructor": "Red Bull Racing-Red Bull Ford",
+       "nationality": "AT",
+       "points": 485.0,
+       "champion": false
+      },
+      {
+       "pos": 4,
+       "constructor": "McLaren-Mercedes",
+       "nationality": "GB",
+       "points": 484.0,
+       "champion": false
+      },
+      {
+       "pos": 5,
+       "constructor": "Racing Bulls-Red Bull Ford",
+       "nationality": "IT",
+       "points": 116.0,
+       "champion": false
+      },
+      {
+       "pos": 6,
+       "constructor": "Alpine-Mercedes",
+       "nationality": "FR",
+       "points": 89.0,
+       "champion": false
+      },
+      {
+       "pos": 7,
+       "constructor": "Haas-Ferrari",
+       "nationality": "US",
+       "points": 32.0,
+       "champion": false
+      },
+      {
+       "pos": 8,
+       "constructor": "Audi",
+       "nationality": "DE",
+       "points": 29.0,
+       "champion": false
+      },
+      {
+       "pos": 9,
+       "constructor": "Atlassian Williams-Mercedes",
+       "nationality": "GB",
+       "points": 16.0,
+       "champion": false
+      },
+      {
+       "pos": 10,
+       "constructor": "Aston Martin Aramco-Honda",
+       "nationality": "GB",
+       "points": 7.0,
+       "champion": false
+      },
+      {
+       "pos": 11,
+       "constructor": "Cadillac-Ferrari",
+       "nationality": "US",
+       "points": 0.0,
+       "champion": false
+      }
+     ]
+    },
+    "Q": {
+     "classification": [
+      {
+       "pos": 1,
+       "driver": "Isack Hadjar",
+       "number": 6,
+       "nationality": "FR",
+       "team": "Red Bull Racing-Red Bull Ford",
+       "team_nationality": "AT",
+       "time": "1:23.956",
+       "status": "finished"
+      },
+      {
+       "pos": 2,
+       "driver": "Kimi Antonelli",
+       "number": 12,
+       "nationality": "IT",
+       "team": "Mercedes",
+       "team_nationality": "DE",
+       "time": "1:24.073",
+       "status": "finished"
+      },
+      {
+       "pos": 3,
+       "driver": "George Russell",
+       "number": 63,
+       "nationality": "GB",
+       "team": "Mercedes",
+       "team_nationality": "DE",
+       "time": "1:24.160",
+       "status": "finished"
+      },
+      {
+       "pos": 4,
+       "driver": "Max Verstappen",
+       "number": 3,
+       "nationality": "NL",
+       "team": "Red Bull Racing-Red Bull Ford",
+       "team_nationality": "AT",
+       "time": "1:24.164",
+       "status": "finished"
+      },
+      {
+       "pos": 5,
+       "driver": "Oscar Piastri",
+       "number": 81,
+       "nationality": "AU",
+       "team": "McLaren-Mercedes",
+       "team_nationality": "GB",
+       "time": "1:24.222",
+       "status": "finished"
+      },
+      {
+       "pos": 6,
+       "driver": "Lewis Hamilton",
+       "number": 44,
+       "nationality": "GB",
+       "team": "Ferrari",
+       "team_nationality": "IT",
+       "time": "1:24.225",
+       "status": "finished"
+      },
+      {
+       "pos": 7,
+       "driver": "Lando Norris",
+       "number": 1,
+       "nationality": "GB",
+       "team": "McLaren-Mercedes",
+       "team_nationality": "GB",
+       "time": "1:24.309",
+       "status": "finished"
+      },
+      {
+       "pos": 8,
+       "driver": "Charles Leclerc",
+       "number": 16,
+       "nationality": "MC",
+       "team": "Ferrari",
+       "team_nationality": "IT",
+       "time": "1:24.390",
+       "status": "finished"
+      },
+      {
+       "pos": 9,
+       "driver": "Arvid Lindblad",
+       "number": 41,
+       "nationality": "GB",
+       "team": "Racing Bulls-Red Bull Ford",
+       "team_nationality": "IT",
+       "time": "1:24.966",
+       "status": "finished"
+      },
+      {
+       "pos": 10,
+       "driver": "Liam Lawson",
+       "number": 30,
+       "nationality": "NZ",
+       "team": "Racing Bulls-Red Bull Ford",
+       "team_nationality": "IT",
+       "time": "1:25.219",
+       "status": "finished"
+      },
+      {
+       "pos": 11,
+       "driver": "Pierre Gasly",
+       "number": 10,
+       "nationality": "FR",
+       "team": "Alpine-Mercedes",
+       "team_nationality": "FR",
+       "time": "1:25.169",
+       "status": "finished"
+      },
+      {
+       "pos": 12,
+       "driver": "Nico Hülkenberg",
+       "number": 27,
+       "nationality": "DE",
+       "team": "Audi",
+       "team_nationality": "DE",
+       "time": "1:25.210",
+       "status": "finished"
+      },
+      {
+       "pos": 13,
+       "driver": "Franco Colapinto",
+       "number": 43,
+       "nationality": "AR",
+       "team": "Alpine-Mercedes",
+       "team_nationality": "FR",
+       "time": "1:25.320",
+       "status": "finished"
+      },
+      {
+       "pos": 14,
+       "driver": "Oliver Bearman",
+       "number": 87,
+       "nationality": "GB",
+       "team": "Haas-Ferrari",
+       "team_nationality": "US",
+       "time": "1:25.548",
+       "status": "finished"
+      },
+      {
+       "pos": 15,
+       "driver": "Carlos Sainz Jr.",
+       "number": 55,
+       "nationality": "ES",
+       "team": "Atlassian Williams-Mercedes",
+       "team_nationality": "GB",
+       "time": "1:25.801",
+       "status": "finished"
+      },
+      {
+       "pos": 16,
+       "driver": "Gabriel Bortoleto",
+       "number": 5,
+       "nationality": "BR",
+       "team": "Audi",
+       "team_nationality": "DE",
+       "time": "1:25.476",
+       "status": "finished"
+      },
+      {
+       "pos": 17,
+       "driver": "Alexander Albon",
+       "number": 23,
+       "nationality": "TH",
+       "team": "Atlassian Williams-Mercedes",
+       "team_nationality": "GB",
+       "time": "1:26.102",
+       "status": "finished"
+      },
+      {
+       "pos": 18,
+       "driver": "Rafael Câmara",
+       "number": 51,
+       "nationality": "BR",
+       "team": "Haas-Ferrari",
+       "team_nationality": "US",
+       "time": "1:26.458",
+       "status": "finished"
+      },
+      {
+       "pos": 19,
+       "driver": "Fernando Alonso",
+       "number": 14,
+       "nationality": "ES",
+       "team": "Aston Martin Aramco-Honda",
+       "team_nationality": "GB",
+       "time": "1:26.513",
+       "status": "finished"
+      },
+      {
+       "pos": 20,
+       "driver": "Lance Stroll",
+       "number": 18,
+       "nationality": "CA",
+       "team": "Aston Martin Aramco-Honda",
+       "team_nationality": "GB",
+       "time": "1:26.810",
+       "status": "finished"
+      },
+      {
+       "pos": 21,
+       "driver": "Valtteri Bottas",
+       "number": 77,
+       "nationality": "FI",
+       "team": "Cadillac-Ferrari",
+       "team_nationality": "US",
+       "time": "1:26.851",
+       "status": "finished"
+      },
+      {
+       "pos": 22,
+       "driver": "Sergio Pérez",
+       "number": 11,
+       "nationality": "MX",
+       "team": "Cadillac-Ferrari",
+       "team_nationality": "US",
+       "time": "1:26.994",
+       "status": "finished"
+      }
+     ]
+    }
+   }
   }
  ]
 }
