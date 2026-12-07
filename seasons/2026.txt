@@ -1,7 +1,7 @@
 # 2026 FIA Formula One World Championship
 # License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
 # Sources: as 2021-2025; Abu Dhabi session times from the Wikipedia Grand Prix article.
-# Coverage: 22 finished races with results and session times where published; Abu Dhabi (6 Dec 2026) is the final round, result pending.
+# Coverage: 23 finished races with results and session times where published.
 # Format:
 #   Round <n> | <Grand Prix> | <Circuit> | <City, Country> | Sprint: yes|no | Country: <ISO> | Official: <official name>
 #   YYYY-MM-DD HH:MM UTC | <Session>   (timed session)
@@ -168,4 +168,4 @@ Round 23 | Abu Dhabi Grand Prix | Yas Marina Circuit | Abu Dhabi | Sprint: no | 
 2026-12-04 13:00 UTC | Free Practice 2
 2026-12-05 10:30 UTC | Free Practice 3
 2026-12-05 14:00 UTC | Qualifying
-2026-12-06 13:00 UTC | Race
+2026-12-06 13:00 UTC | Race | Winner: Max Verstappen | Team: Red Bull Racing-Red Bull Ford

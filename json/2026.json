@@ -1031,7 +1031,10 @@
           "time": "13:00"
         }
       ],
-      "result": null,
+      "result": {
+        "winner": "Max Verstappen",
+        "team": "Red Bull Racing-Red Bull Ford"
+      },
       "country": "AE",
       "official_name": "Etihad Airways Abu Dhabi Grand Prix"
     }
