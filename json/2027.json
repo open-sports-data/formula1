@@ -26,19 +26,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-03-13",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-03-13",
-          "time": null
+          "time": "16:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-03-14",
-          "time": null
+          "time": "15:00"
         }
       ],
       "result": null,
@@ -74,13 +74,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-03-20",
-          "time": null
+          "time": "17:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-03-21",
-          "time": null
+          "time": "18:00"
         }
       ],
       "result": null,
@@ -110,19 +110,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-04-03",
-          "time": null
+          "time": "01:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-04-03",
-          "time": null
+          "time": "05:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-04-04",
-          "time": null
+          "time": "05:00"
         }
       ],
       "result": null,
@@ -152,19 +152,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-04-10",
-          "time": null
+          "time": "02:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-04-10",
-          "time": null
+          "time": "06:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-04-11",
-          "time": null
+          "time": "06:00"
         }
       ],
       "result": null,
@@ -200,13 +200,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-04-17",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-04-18",
-          "time": null
+          "time": "07:00"
         }
       ],
       "result": null,
@@ -242,13 +242,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-05-01",
-          "time": null
+          "time": "20:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-05-02",
-          "time": null
+          "time": "20:00"
         }
       ],
       "result": null,
@@ -278,19 +278,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-05-22",
-          "time": null
+          "time": "16:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-05-22",
-          "time": null
+          "time": "20:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-05-23",
-          "time": null
+          "time": "19:00"
         }
       ],
       "result": null,
@@ -320,19 +320,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-06-05",
-          "time": null
+          "time": "10:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-06-05",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-06-06",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": null,
@@ -368,13 +368,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-06-19",
-          "time": null
+          "time": "15:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-06-20",
-          "time": null
+          "time": "14:00"
         }
       ],
       "result": null,
@@ -404,19 +404,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-07-03",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-07-03",
-          "time": null
+          "time": "15:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-07-04",
-          "time": null
+          "time": "14:00"
         }
       ],
       "result": null,
@@ -452,13 +452,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-07-10",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-07-11",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": null,
@@ -494,13 +494,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-07-24",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-07-25",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": null,
@@ -536,13 +536,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-07-31",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-08-01",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": null,
@@ -572,19 +572,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-09-04",
-          "time": null
+          "time": "10:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-09-04",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-09-05",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": null,
@@ -620,13 +620,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-09-11",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-09-12",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": null,
@@ -662,13 +662,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-09-25",
-          "time": null
+          "time": "12:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-09-26",
-          "time": null
+          "time": "11:00"
         }
       ],
       "result": null,
@@ -704,13 +704,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-10-02",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-10-03",
-          "time": null
+          "time": "12:00"
         }
       ],
       "result": null,
@@ -746,13 +746,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-10-09",
-          "time": null
+          "time": "13:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-10-10",
-          "time": null
+          "time": "12:00"
         }
       ],
       "result": null,
@@ -788,13 +788,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-10-23",
-          "time": null
+          "time": "21:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-10-24",
-          "time": null
+          "time": "20:00"
         }
       ],
       "result": null,
@@ -830,13 +830,13 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-10-30",
-          "time": null
+          "time": "21:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-10-31",
-          "time": null
+          "time": "20:00"
         }
       ],
       "result": null,
@@ -866,19 +866,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-11-06",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-11-06",
-          "time": null
+          "time": "18:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-11-07",
-          "time": null
+          "time": "17:00"
         }
       ],
       "result": null,
@@ -913,14 +913,14 @@
         {
           "session": "Q",
           "display": "Qualifying",
-          "date": "2027-11-19",
-          "time": null
+          "date": "2027-11-20",
+          "time": "04:00"
         },
         {
           "session": "RACE",
           "display": "Race",
-          "date": "2027-11-20",
-          "time": null
+          "date": "2027-11-21",
+          "time": "04:00"
         }
       ],
       "result": null,
@@ -950,19 +950,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-12-04",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-12-04",
-          "time": null
+          "time": "18:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-12-05",
-          "time": null
+          "time": "16:00"
         }
       ],
       "result": null,
@@ -992,19 +992,19 @@
           "session": "SPRINT",
           "display": "Sprint",
           "date": "2027-12-11",
-          "time": null
+          "time": "10:00"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2027-12-11",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2027-12-12",
-          "time": null
+          "time": "13:00"
         }
       ],
       "result": null,
